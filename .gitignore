@@ -1,0 +1,5 @@
+﻿.env
+.venv/
+llm_cache.db
+qdrant_data/
+__pycache__/
