@@ -8,6 +8,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Sergei Aleksandrovich Tokarev",
@@ -20,7 +21,7 @@
    "Moscow State University",
    "Sergei Aleksandrovich Tokarev"
   ],
-  "latency": 0.03
+  "latency": 3.4
  },
  {
   "id": "5abc19705542993a06baf86e",
@@ -31,6 +32,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Black Book (film)",
@@ -43,17 +45,18 @@
    "Black Book (film)",
    "Halina Reijn"
   ],
-  "latency": 0.01
+  "latency": 1.91
  },
  {
   "id": "5ac3e0f7554299194317388b",
   "type": "bridge",
   "question": "Which actor does American Beauty and American Beauty have in common?",
   "gold": "Kevin Spacey",
-  "pred": "Unknown",
+  "pred": "unknown",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "American Beauty (1999 film)",
@@ -66,17 +69,18 @@
    "American Beauty (1999 film)",
    "American Beauty (soundtrack)"
   ],
-  "latency": 0.03
+  "latency": 4.01
  },
  {
   "id": "5ae518655542993aec5ec139",
   "type": "bridge",
   "question": "Ken Pruitt  was a Republican member of an upper house of the legislature with how many members ?",
   "gold": "40 members",
-  "pred": "40 members",
+  "pred": "40",
   "model": "gemini-3.1-flash-lite",
-  "em": 1,
-  "f1": 1.0,
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Ken Pruitt",
@@ -89,7 +93,7 @@
    "Florida Senate",
    "Ken Pruitt"
   ],
-  "latency": 0.03
+  "latency": 3.17
  },
  {
   "id": "5ab985eb554299131ca42360",
@@ -100,6 +104,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Greyia",
@@ -112,17 +117,18 @@
    "Calibanus",
    "Greyia"
   ],
-  "latency": 0.01
+  "latency": 2.92
  },
  {
   "id": "5a8753d95542994846c1cd63",
   "type": "comparison",
   "question": "Did John Updike and Tom Clancy both publish more than 15 bestselling novels?",
   "gold": "yes",
-  "pred": "Unknown",
+  "pred": "unknown",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "John Updike",
@@ -135,7 +141,7 @@
    "John Updike",
    "Tom Clancy"
   ],
-  "latency": 0.01
+  "latency": 2.09
  },
  {
   "id": "5ab97d0a5542996be202051e",
@@ -146,6 +152,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "John Andr\u00e9",
@@ -158,7 +165,7 @@
    "Benedict Arnold",
    "John Andr\u00e9"
   ],
-  "latency": 0.01
+  "latency": 4.51
  },
  {
   "id": "5adef1b35542993a75d263af",
@@ -169,6 +176,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.8,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Ethel Houbiers",
@@ -181,7 +189,7 @@
    "Ethel Houbiers",
    "Salma Hayek"
   ],
-  "latency": 0.01
+  "latency": 6.66
  },
  {
   "id": "5a73b55855429978a71e9086",
@@ -192,6 +200,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Gatwick Airport",
@@ -204,7 +213,7 @@
    "Croydon Airport",
    "Gatwick Airport"
   ],
-  "latency": 0.01
+  "latency": 6.9
  },
  {
   "id": "5ae80919554299540e5a56f6",
@@ -215,6 +224,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Isabella Kelly",
@@ -227,17 +237,18 @@
    "Cairnburgh Castle",
    "Isabella Kelly"
   ],
-  "latency": 0.01
+  "latency": 17.25
  },
  {
   "id": "5ae361605542994393b9e69b",
   "type": "bridge",
   "question": "The facility where Robert Croft worked as a navy instructor was also known as?",
   "gold": "\"Home of the Submarine Force\"",
-  "pred": "unknown",
+  "pred": "submarine escape training tank",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
-  "f1": 0.0,
+  "f1": 0.25,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Robert Croft (diver)",
@@ -250,7 +261,7 @@
    "Naval Submarine Base New London",
    "Robert Croft (diver)"
   ],
-  "latency": 0.01
+  "latency": 1.33
  },
  {
   "id": "5ac3a76e554299741d48a2be",
@@ -261,6 +272,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "With or Without You",
@@ -273,7 +285,7 @@
    "Believe (Jai McDowall album)",
    "With or Without You"
   ],
-  "latency": 0.01
+  "latency": 2.66
  },
  {
   "id": "5a7557d75542992d0ec05f68",
@@ -284,6 +296,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Scream 2",
@@ -296,7 +309,7 @@
    "Laurie Metcalf",
    "Scream 2"
   ],
-  "latency": 0.03
+  "latency": 4.85
  },
  {
   "id": "5a8d12ca5542994ba4e3dbe2",
@@ -307,6 +320,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.6666666666666666,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Fastjet Tanzania",
@@ -319,7 +333,7 @@
    "Fastjet Tanzania",
    "Fly540"
   ],
-  "latency": 0.03
+  "latency": 0.99
  },
  {
   "id": "5ab7f6d35542993667794070",
@@ -330,6 +344,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Cyclic Defrost",
@@ -342,17 +357,18 @@
    "Cyclic Defrost",
    "Experimental hip hop"
   ],
-  "latency": 0.03
+  "latency": 4.8
  },
  {
   "id": "5ac3d9135542995c82c4ac4c",
   "type": "bridge",
   "question": "What is the population of the city that Munsonville is in the northwest corner of?",
   "gold": "729 at the 2010 census",
-  "pred": "Unknown",
+  "pred": "unknown",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Munsonville, New Hampshire",
@@ -365,7 +381,7 @@
    "Munsonville, New Hampshire",
    "Nelson, New Hampshire"
   ],
-  "latency": 0.03
+  "latency": 6.18
  },
  {
   "id": "5ae129115542990adbacf722",
@@ -376,6 +392,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "A Pair of Brown Eyes",
@@ -388,7 +405,7 @@
    "A Pair of Brown Eyes",
    "Wild Mountain Thyme"
   ],
-  "latency": 0.01
+  "latency": 1.39
  },
  {
   "id": "5a86769c5542994775f60776",
@@ -399,6 +416,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Armageddon in Retrospect",
@@ -411,7 +429,7 @@
    "Armageddon in Retrospect",
    "Kurt Vonnegut"
   ],
-  "latency": 0.02
+  "latency": 1.94
  },
  {
   "id": "5ab31864554299233954ff06",
@@ -422,6 +440,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Apratim Majumdar",
@@ -434,7 +453,7 @@
    "Apratim Majumdar",
    "Sarod"
   ],
-  "latency": 0.01
+  "latency": 2.87
  },
  {
   "id": "5a7b1023554299042af8f6c2",
@@ -445,6 +464,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Ride a Wild Pony",
@@ -457,17 +477,18 @@
    "Ride a Wild Pony",
    "The Many Adventures of Winnie the Pooh"
   ],
-  "latency": 0.01
+  "latency": 2.88
  },
  {
   "id": "5ac19f405542991316484b5b",
   "type": "comparison",
   "question": "Pandikona and Berger Blanc Suisse are both what kinds of animals?",
   "gold": "dogs",
-  "pred": "Dogs",
+  "pred": "dog",
   "model": "gemini-3.1-flash-lite",
-  "em": 1,
-  "f1": 1.0,
+  "em": 0,
+  "f1": 0.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Berger Blanc Suisse",
@@ -480,7 +501,7 @@
    "Berger Blanc Suisse",
    "Pandikona"
   ],
-  "latency": 0.02
+  "latency": 1.83
  },
  {
   "id": "5ae382ee5542992e3233c430",
@@ -491,6 +512,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.33333333333333337,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Carl von Clausewitz",
@@ -503,17 +525,18 @@
    "Carl von Clausewitz",
    "Classical realism (international relations)"
   ],
-  "latency": 0.02
+  "latency": 93.91
  },
  {
   "id": "5adcdf455542994ed6169c11",
   "type": "bridge",
   "question": "What where both Hawker Hurricane and No. 1455 Flight apart of?",
   "gold": "Royal Air Force",
-  "pred": "The Royal Air Force (RAF)",
+  "pred": "Royal Air Force",
   "model": "gemini-3.1-flash-lite",
-  "em": 0,
-  "f1": 0.8571428571428571,
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "No. 1455 Flight RAF",
@@ -526,7 +549,7 @@
    "Hawker Hurricane",
    "No. 1455 Flight RAF"
   ],
-  "latency": 0.03
+  "latency": 2.24
  },
  {
   "id": "5ac35a7e554299741d48a257",
@@ -537,6 +560,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.6666666666666666,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Torstein Ellingsen",
@@ -549,7 +573,7 @@
    "Norwegians",
    "Torstein Ellingsen"
   ],
-  "latency": 0.03
+  "latency": 2.06
  },
  {
   "id": "5ab2659e554299340b5254b2",
@@ -560,6 +584,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Farrukhzad Khosrow V",
@@ -572,7 +597,7 @@
    "Farrukhzad Khosrow V",
    "Sasanian Empire"
   ],
-  "latency": 0.03
+  "latency": 5.01
  },
  {
   "id": "5adcbb815542994ed6169bde",
@@ -583,6 +608,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.8,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Beer Wars",
@@ -595,7 +621,7 @@
    "Beer Wars",
    "Stone Brewing Co."
   ],
-  "latency": 0.01
+  "latency": 2.06
  },
  {
   "id": "5a74f8bd5542993748c8976a",
@@ -606,6 +632,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "2015\u201316 Iowa State Cyclones men's basketball team",
@@ -618,7 +645,7 @@
    "2015\u201316 Iona Gaels men's basketball team",
    "2015\u201316 Iowa State Cyclones men's basketball team"
   ],
-  "latency": 0.02
+  "latency": 2.15
  },
  {
   "id": "5ade25ed5542997c77aded70",
@@ -629,6 +656,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Russia\u2013United Kingdom relations",
@@ -641,17 +669,18 @@
    "Russian Revolution",
    "Russia\u2013United Kingdom relations"
   ],
-  "latency": 0.03
+  "latency": 1.61
  },
  {
   "id": "5a78ae8b5542990784727730",
   "type": "bridge",
   "question": "How far from Sacramento is the flight school in Atwater?",
   "gold": "about 115 miles (185 km)",
-  "pred": "About 115 miles.",
+  "pred": "115 miles",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
-  "f1": 0.7499999999999999,
+  "f1": 0.5714285714285715,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Sierra Academy of Aeronautics",
@@ -664,7 +693,7 @@
    "Castle Air Force Base",
    "Sierra Academy of Aeronautics"
   ],
-  "latency": 0.03
+  "latency": 9.43
  },
  {
   "id": "5ae12a4b55429920d52342df",
@@ -675,6 +704,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Baraki Barak District",
@@ -687,7 +717,7 @@
    "Baraki Barak District",
    "Logar Province"
   ],
-  "latency": 0.01
+  "latency": 2.85
  },
  {
   "id": "5ae22eae554299495565da30",
@@ -698,6 +728,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Black Crescent Mountain",
@@ -710,7 +741,7 @@
    "Black Crescent Mountain",
    "Randolph, New Hampshire"
   ],
-  "latency": 0.03
+  "latency": 1.63
  },
  {
   "id": "5ab6aa4c55429953192ad359",
@@ -721,6 +752,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 0,
   "retrieved": [
    "Moon tree",
@@ -733,17 +765,18 @@
    "Moon tree",
    "Stuart Roosa"
   ],
-  "latency": 0.01
+  "latency": 1.64
  },
  {
   "id": "5adf3e835542993a75d26442",
   "type": "bridge",
   "question": "Which comic series involves characters such as Nick Fury and Baron von Strucker?",
   "gold": "Marvel",
-  "pred": "Unknown",
+  "pred": "unknown",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 0,
   "retrieved": [
    "List of Nick Fury comics",
@@ -756,7 +789,7 @@
    "Fenris (comics)",
    "Nick Fury: Agent of S.H.I.E.L.D. (film)"
   ],
-  "latency": 0.02
+  "latency": 93.29
  },
  {
   "id": "5a8ee3a755429917b4a5be02",
@@ -767,6 +800,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.5714285714285715,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Bing Crosby",
@@ -779,7 +813,7 @@
    "Bing Crosby",
    "College Humor (film)"
   ],
-  "latency": 0.03
+  "latency": 3.63
  },
  {
   "id": "5ac0dcf25542996f0d89cc2c",
@@ -790,6 +824,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Koch family",
@@ -802,17 +837,18 @@
    "Dark Money (book)",
    "Koch family"
   ],
-  "latency": 0.03
+  "latency": 3.63
  },
  {
   "id": "5a7e618155429949594199b0",
   "type": "bridge",
   "question": "New York State Route 9R rejoins its parent in a hamlet located  in what New York County?",
   "gold": "Albany",
-  "pred": "Albany County",
+  "pred": "Albany",
   "model": "gemini-3.1-flash-lite",
-  "em": 0,
-  "f1": 0.6666666666666666,
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "New York State Route 9R",
@@ -825,7 +861,7 @@
    "Boght Corners, New York",
    "New York State Route 9R"
   ],
-  "latency": 0.01
+  "latency": 3.19
  },
  {
   "id": "5ab916e155429919ba4e23a4",
@@ -836,6 +872,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Chiwetel Ejiofor",
@@ -848,17 +885,18 @@
    "12 Years a Slave (score)",
    "Chiwetel Ejiofor"
   ],
-  "latency": 0.02
+  "latency": 2.64
  },
  {
   "id": "5a713b325542994082a3e6b5",
   "type": "bridge",
   "question": "What was the capital of India when the Taj Mahal was commissioned?",
   "gold": "Agra",
-  "pred": "Unknown",
+  "pred": "Agra",
   "model": "gemini-3.1-flash-lite",
-  "em": 0,
-  "f1": 0.0,
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Taj Mahal",
@@ -871,7 +909,7 @@
    "Agra Fort",
    "Taj Mahal"
   ],
-  "latency": 0.01
+  "latency": 1.63
  },
  {
   "id": "5a87c13f5542996e4f30890c",
@@ -882,6 +920,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Franco Corelli",
@@ -894,7 +933,7 @@
    "Franco Corelli",
    "Tosca (1956 film)"
   ],
-  "latency": 3.81
+  "latency": 92.44
  },
  {
   "id": "5a8843cd5542994846c1ce75",
@@ -905,6 +944,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Mwabvi Wildlife Reserve",
@@ -917,7 +957,7 @@
    "African buffalo",
    "Mwabvi Wildlife Reserve"
   ],
-  "latency": 2.64
+  "latency": 1.9
  },
  {
   "id": "5ab90d8955429916710eb0f1",
@@ -928,6 +968,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Jalen Jones",
@@ -940,7 +981,7 @@
    "Jalen Jones",
    "New Orleans Pelicans"
   ],
-  "latency": 2.82
+  "latency": 3.01
  },
  {
   "id": "5ae788fa55429952e35ea964",
@@ -951,6 +992,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "On Tour Forever",
@@ -963,7 +1005,7 @@
    "Blues Traveler",
    "On Tour Forever"
   ],
-  "latency": 3.16
+  "latency": 2.49
  },
  {
   "id": "5ae1925a554299492dc91b48",
@@ -974,6 +1016,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.4,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Kinnaird Castle, Brechin",
@@ -986,7 +1029,7 @@
    "Kinnaird Castle, Brechin",
    "Lady Charlotte Elliot"
   ],
-  "latency": 3.11
+  "latency": 2.38
  },
  {
   "id": "5ae1443855429920d5234362",
@@ -997,6 +1040,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Alexander Nikolayev",
@@ -1009,7 +1053,7 @@
    "Alexander Nikolayev",
    "Battle of Berlin"
   ],
-  "latency": 2.98
+  "latency": 2.2
  },
  {
   "id": "5ac54c435542993e66e822d1",
@@ -1020,6 +1064,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.8,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Cale Gundy",
@@ -1032,17 +1077,18 @@
    "Cale Gundy",
    "Mike Gundy"
   ],
-  "latency": 2.68
+  "latency": 97.57
  },
  {
   "id": "5a7a77425542995eb53be83e",
   "type": "comparison",
   "question": "Who has released more solo albums, Nick Carter or Brady Seals?",
   "gold": "Brady Seals",
-  "pred": "Brady Seals",
+  "pred": "Nick Carter",
   "model": "gemini-3.1-flash-lite",
-  "em": 1,
-  "f1": 1.0,
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Brady Seals",
@@ -1055,7 +1101,7 @@
    "Brady Seals",
    "Nick Carter (musician)"
   ],
-  "latency": 2.51
+  "latency": 4.15
  },
  {
   "id": "5a7153d05542994082a3e7dc",
@@ -1066,6 +1112,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Nusretiye Mosque",
@@ -1078,7 +1125,7 @@
    "Bayezid II Mosque",
    "Nusretiye Mosque"
   ],
-  "latency": 1.81
+  "latency": 3.71
  },
  {
   "id": "5ae361805542992e3233c3c9",
@@ -1089,6 +1136,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Dennis Rodman",
@@ -1101,7 +1149,7 @@
    "Dennis Rodman",
    "Greg Monroe"
   ],
-  "latency": 2.69
+  "latency": 3.48
  },
  {
   "id": "5a72688c5542997f827839b2",
@@ -1112,6 +1160,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Atik Valide Mosque",
@@ -1124,7 +1173,7 @@
    "Atik Valide Mosque",
    "Valens Aqueduct"
   ],
-  "latency": 2.29
+  "latency": 2.46
  },
  {
   "id": "5a7ce0ce554299452d57ba92",
@@ -1135,6 +1184,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Temple of Music",
@@ -1147,17 +1197,18 @@
    "Assassination of James A. Garfield",
    "Assassination of William McKinley"
   ],
-  "latency": 2.25
+  "latency": 2.27
  },
  {
   "id": "5a83411655429966c78a6b5d",
   "type": "bridge",
   "question": "Who created the NBC sitcom that Johnny Pemberton appears in as the character Bo Thompson?",
   "gold": "Justin Spitzer",
-  "pred": "Unknown",
+  "pred": "unknown",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 0,
   "retrieved": [
    "Johnny Pemberton",
@@ -1170,17 +1221,18 @@
    "Johnny Pemberton",
    "Superstore (TV series)"
   ],
-  "latency": 2.87
+  "latency": 1.62
  },
  {
   "id": "5a877dd65542993e715abf79",
   "type": "comparison",
   "question": "Were Halld\u00f3r Laxness and Timothy Leary from the same country?",
   "gold": "no",
-  "pred": "No.",
+  "pred": "No",
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Halld\u00f3r Laxness (album)",
@@ -1193,17 +1245,18 @@
    "Halld\u00f3r Laxness",
    "Timothy Leary"
   ],
-  "latency": 4.14
+  "latency": 2.76
  },
  {
   "id": "5ab6087a554299110f2199be",
   "type": "comparison",
   "question": "Do both Korematsu v. United States and Chaplinsky v. New Hampshire cases regard the rights of U. S. citizens?",
   "gold": "yes",
-  "pred": "Unknown.",
+  "pred": "Unknown",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Chaplinsky v. New Hampshire",
@@ -1216,7 +1269,7 @@
    "Chaplinsky v. New Hampshire",
    "Korematsu v. United States"
   ],
-  "latency": 2.2
+  "latency": 4.54
  },
  {
   "id": "5adbd70c55429947ff173843",
@@ -1227,6 +1280,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Black and White Ball",
@@ -1239,17 +1293,18 @@
    "Black and White Ball",
    "Katharine Graham"
   ],
-  "latency": 32.67
+  "latency": 3.85
  },
  {
   "id": "5a7796e05542992a6e59df0f",
   "type": "bridge",
   "question": "What country is the theme park served by the Huis Ten Bosch train service themed on?",
   "gold": "Netherlands",
-  "pred": "The Netherlands",
+  "pred": "Netherlands",
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Huis Ten Bosch (train)",
@@ -1262,7 +1317,7 @@
    "Huis Ten Bosch (theme park)",
    "Huis Ten Bosch (train)"
   ],
-  "latency": 3.18
+  "latency": 2.24
  },
  {
   "id": "5abc030e554299642a094bdc",
@@ -1273,6 +1328,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Distribution of Industry Act 1950",
@@ -1285,7 +1341,7 @@
    "Clement Attlee",
    "Distribution of Industry Act 1950"
   ],
-  "latency": 3.18
+  "latency": 5.94
  },
  {
   "id": "5a7bb7f2554299042af8f7b6",
@@ -1296,6 +1352,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Gweilo",
@@ -1308,7 +1365,7 @@
    "Ghosts (2006 film)",
    "Gweilo"
   ],
-  "latency": 2.45
+  "latency": 2.43
  },
  {
   "id": "5a8b3de95542997f31a41cc3",
@@ -1319,6 +1376,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Po Lin Monastery",
@@ -1331,7 +1389,7 @@
    "Buddhism in Hong Kong",
    "Tian Tan Buddha"
   ],
-  "latency": 2.63
+  "latency": 2.48
  },
  {
   "id": "5ab3bfd3554299233954ff99",
@@ -1342,6 +1400,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.8,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Nike Hoop Summit",
@@ -1354,7 +1413,7 @@
    "Dirk Nowitzki",
    "Nike Hoop Summit"
   ],
-  "latency": 3.11
+  "latency": 2.35
  },
  {
   "id": "5ab9b7d555429970cfb8eb7a",
@@ -1365,6 +1424,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Final Recipe",
@@ -1377,17 +1437,18 @@
    "Final Recipe",
    "Henry Lau"
   ],
-  "latency": 2.11
+  "latency": 4.03
  },
  {
   "id": "5ab6bf6d55429953192ad372",
   "type": "comparison",
   "question": "Are Phlebodium and Pieris both species of ferns?",
   "gold": "no",
-  "pred": "No.",
+  "pred": "No",
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Phlebodium",
@@ -1400,17 +1461,18 @@
    "Phlebodium",
    "Pieris (plant)"
   ],
-  "latency": 2.75
+  "latency": 2.21
  },
  {
   "id": "5ae7cb9b5542994a481bbde2",
   "type": "bridge",
   "question": "Who was the great grandfather of Franklin Seaver Pratt's wife?",
   "gold": "Kalokuokamaile",
-  "pred": "Unknown",
+  "pred": "unknown",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Franklin Seaver Pratt",
@@ -1423,17 +1485,18 @@
    "Elizabeth Kekaaniau",
    "Franklin Seaver Pratt"
   ],
-  "latency": 2.29
+  "latency": 2.0
  },
  {
   "id": "5ab1d6545542997061209588",
   "type": "bridge",
   "question": "At what age did Cieli di Toscana's singer become blind?",
   "gold": "Bocelli became completely blind at the age of 12",
-  "pred": "At the age of 12.",
+  "pred": "12",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
-  "f1": 0.6666666666666666,
+  "f1": 0.2222222222222222,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Cieli di Toscana",
@@ -1446,7 +1509,7 @@
    "Andrea Bocelli",
    "Cieli di Toscana"
   ],
-  "latency": 2.65
+  "latency": 2.3
  },
  {
   "id": "5addcb215542997dc7907033",
@@ -1457,6 +1520,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.8,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Nasty Girl (The Notorious B.I.G. song)",
@@ -1469,7 +1533,7 @@
    "Naomi Campbell",
    "Nasty Girl (The Notorious B.I.G. song)"
   ],
-  "latency": 2.57
+  "latency": 2.94
  },
  {
   "id": "5ae528ed5542993aec5ec16e",
@@ -1480,6 +1544,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Revengers Tragedy",
@@ -1492,17 +1557,18 @@
    "Diana Quick",
    "Revengers Tragedy"
   ],
-  "latency": 2.73
+  "latency": 1.67
  },
  {
   "id": "5a8c7ced5542995e66a4761c",
   "type": "comparison",
   "question": "Josh Trank and Mike Valerio both work in what industry?",
   "gold": "entertainment",
-  "pred": "Entertainment industry",
+  "pred": "entertainment",
   "model": "gemini-3.1-flash-lite",
-  "em": 0,
-  "f1": 0.6666666666666666,
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Josh Trank",
@@ -1515,7 +1581,7 @@
    "Josh Trank",
    "Mike Valerio"
   ],
-  "latency": 2.55
+  "latency": 3.25
  },
  {
   "id": "5a72f74a55429901807daf59",
@@ -1526,6 +1592,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Sleepless in Seattle",
@@ -1538,7 +1605,7 @@
    "Rosie O'Donnell",
    "Sleepless in Seattle"
   ],
-  "latency": 2.17
+  "latency": 3.34
  },
  {
   "id": "5ae1d4e8554299234fd04312",
@@ -1549,6 +1616,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.6666666666666666,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Any Questions for Ben?",
@@ -1561,7 +1629,7 @@
    "Any Questions for Ben?",
    "Rob Sitch"
   ],
-  "latency": 2.98
+  "latency": 2.7
  },
  {
   "id": "5a80aeef5542992097ad301a",
@@ -1572,6 +1640,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Jesse Sandoval",
@@ -1584,7 +1653,7 @@
    "Jesse Sandoval",
    "The Shins"
   ],
-  "latency": 1.73
+  "latency": 2.96
  },
  {
   "id": "5a7f66f155429969796c1a33",
@@ -1595,6 +1664,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "SAS Braathens",
@@ -1607,7 +1677,7 @@
    "SAS Braathens",
    "Scandinavian Airlines"
   ],
-  "latency": 2.45
+  "latency": 31.59
  },
  {
   "id": "5abbda84554299642a094b5b",
@@ -1618,6 +1688,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.6666666666666666,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Mach number",
@@ -1630,17 +1701,18 @@
    "Mach number",
    "Saab JAS 39 Gripen"
   ],
-  "latency": 2.15
+  "latency": 93.4
  },
  {
   "id": "5abe3dc65542993f32c2a0c4",
   "type": "bridge",
   "question": "SWX Right Now airs on the station that broadcasts on what channel in Billings, Montana?",
   "gold": "8",
-  "pred": "Channel 11",
+  "pred": "11",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "SWX Right Now",
@@ -1653,7 +1725,7 @@
    "KULR-TV",
    "SWX Right Now"
   ],
-  "latency": 2.73
+  "latency": 5.41
  },
  {
   "id": "5ae489ab5542995ad6573d62",
@@ -1664,6 +1736,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Mookie Blaylock",
@@ -1676,7 +1749,7 @@
    "1995\u201396 Atlanta Hawks season",
    "Mookie Blaylock"
   ],
-  "latency": 2.71
+  "latency": 2.54
  },
  {
   "id": "5a7e1b7155429965cec5ea6c",
@@ -1687,6 +1760,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.4,
+  "contains": 1,
   "recall": 0,
   "retrieved": [
    "Saltillo Engine Plant",
@@ -1699,17 +1773,18 @@
    "Chrysler",
    "Saltillo Engine Plant"
   ],
-  "latency": 2.67
+  "latency": 3.28
  },
  {
   "id": "5a8fae205542997ba9cb32ec",
   "type": "bridge",
   "question": " What type of television show did Dylan Everett star in, in 2015?",
   "gold": "American-Canadian mystery-drama",
-  "pred": "Mystery-drama",
+  "pred": "mystery-drama",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.6666666666666666,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Dylan Everett",
@@ -1722,7 +1797,7 @@
    "Dylan Everett",
    "Open Heart (TV series)"
   ],
-  "latency": 2.95
+  "latency": 43.02
  },
  {
   "id": "5ae588cb55429960a22e0300",
@@ -1733,6 +1808,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Cryptanthus",
@@ -1745,7 +1821,7 @@
    "Chaerophyllum",
    "Cryptanthus"
   ],
-  "latency": 2.73
+  "latency": 2.86
  },
  {
   "id": "5a75e62f5542992d0ec06013",
@@ -1756,6 +1832,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.4,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Johnny Mathis: Wonderful, Wonderful!",
@@ -1768,7 +1845,7 @@
    "Johnny Mathis: Wonderful, Wonderful!",
    "Tropicana Casino &amp; Resort Atlantic City"
   ],
-  "latency": 2.3
+  "latency": 4.41
  },
  {
   "id": "5ac113e2554299294b21909a",
@@ -1779,6 +1856,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.7272727272727273,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Linda Eder",
@@ -1791,7 +1869,7 @@
    "Jekyll &amp; Hyde (musical)",
    "Linda Eder"
   ],
-  "latency": 2.84
+  "latency": 4.56
  },
  {
   "id": "5a82fe5055429966c78a6ad3",
@@ -1802,6 +1880,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "The Company They Keep",
@@ -1814,7 +1893,7 @@
    "Azusa Pacific University",
    "The Company They Keep"
   ],
-  "latency": 2.59
+  "latency": 3.56
  },
  {
   "id": "5a7e05ba5542995f4f402392",
@@ -1825,6 +1904,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "For One Night Only (Irish TV series)",
@@ -1837,7 +1917,7 @@
    "For One Night Only (Irish TV series)",
    "Gay Byrne"
   ],
-  "latency": 3.15
+  "latency": 2.95
  },
  {
   "id": "5a7264ed5542990c210a411a",
@@ -1848,6 +1928,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Lebensraum",
@@ -1860,7 +1941,7 @@
    "Blood and Soil",
    "Lebensraum"
   ],
-  "latency": 2.45
+  "latency": 3.19
  },
  {
   "id": "5a8ed10b5542995085b374a0",
@@ -1871,6 +1952,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Olivia DeJonge",
@@ -1883,7 +1965,7 @@
    "Olivia DeJonge",
    "The Visit (2015 American film)"
   ],
-  "latency": 2.63
+  "latency": 2.64
  },
  {
   "id": "5add8f055542990dbb2f7e6d",
@@ -1894,6 +1976,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Rudolf H\u00f6ss",
@@ -1906,17 +1989,18 @@
    "Gerstein Report",
    "Rudolf H\u00f6ss"
   ],
-  "latency": 1.77
+  "latency": 3.36
  },
  {
   "id": "5a86ab7755429960ec39b6bf",
   "type": "bridge",
   "question": "What genre is the novel from which the fast-food restaurant specializing in seafood derives its name?",
   "gold": "an adventure novel",
-  "pred": "Unknown",
+  "pred": "unknown",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 0,
   "retrieved": [
    "Long John Silver's",
@@ -1929,7 +2013,7 @@
    "Long John Silver's",
    "Treasure Island"
   ],
-  "latency": 32.92
+  "latency": 91.96
  },
  {
   "id": "5a7a112a5542990783324e2b",
@@ -1940,6 +2024,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Jan Axel Blomberg",
@@ -1952,7 +2037,7 @@
    "Jan Axel Blomberg",
    "Mark Gaudet"
   ],
-  "latency": 1.35
+  "latency": 2.37
  },
  {
   "id": "5ab870ee5542990e739ec8f6",
@@ -1963,6 +2048,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "A Wind in the Door",
@@ -1975,17 +2061,18 @@
    "A Wind in the Door",
    "Time Quintet"
   ],
-  "latency": 2.55
+  "latency": 3.05
  },
  {
   "id": "5a8810485542997e5c09a590",
   "type": "bridge",
   "question": "The Airport located next to the A13 handled how many passengers in 2016 ?",
   "gold": "1.6 million passengers",
-  "pred": "Over 1.6 million",
+  "pred": "1.6 million",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
-  "f1": 0.6666666666666666,
+  "f1": 0.8,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "A13 motorway (Netherlands)",
@@ -1998,17 +2085,18 @@
    "A13 motorway (Netherlands)",
    "Rotterdam The Hague Airport"
   ],
-  "latency": 2.03
+  "latency": 6.56
  },
  {
   "id": "5a8208ee5542990a1d231f1e",
   "type": "bridge",
   "question": "The town of Sinclair, West Virginia, is named after the founder of the local oil drilling company. What is on Sinclair Oil's famous logo?",
   "gold": "dinosaur",
-  "pred": "A large green dinosaur.",
+  "pred": "A large green dinosaur",
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.5,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Sinclair, West Virginia",
@@ -2021,7 +2109,7 @@
    "Sinclair Oil Corporation",
    "Sinclair, West Virginia"
   ],
-  "latency": 2.47
+  "latency": 2.74
  },
  {
   "id": "5a86399e5542994775f60733",
@@ -2032,6 +2120,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Jihad: A Story of the Others",
@@ -2044,7 +2133,7 @@
    "Deeyah Khan",
    "Jihad: A Story of the Others"
   ],
-  "latency": 2.39
+  "latency": 1.63
  },
  {
   "id": "5a78e9a2554299148911f995",
@@ -2055,6 +2144,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Athletics Stadium",
@@ -2067,17 +2157,18 @@
    "Athletics Stadium",
    "Bedlam Series"
   ],
-  "latency": 2.75
+  "latency": 3.37
  },
  {
   "id": "5a84995d5542997b5ce3fee4",
   "type": "bridge",
   "question": "Cooperative Living Organization is located in a city that is the county seat of what county in Florida?",
   "gold": "Alachua",
-  "pred": "Alachua County",
+  "pred": "Alachua",
   "model": "gemini-3.1-flash-lite",
-  "em": 0,
-  "f1": 0.6666666666666666,
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Cooperative Living Organization",
@@ -2090,7 +2181,7 @@
    "Cooperative Living Organization",
    "Gainesville, Florida"
   ],
-  "latency": 3.49
+  "latency": 2.06
  },
  {
   "id": "5ab941c2554299743d22ea88",
@@ -2101,6 +2192,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.33333333333333337,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "The Fortress Series",
@@ -2113,7 +2205,7 @@
    "C. J. Cherryh",
    "The Fortress Series"
   ],
-  "latency": 4.35
+  "latency": 1.84
  },
  {
   "id": "5a8e5f1f5542995a26add4d6",
@@ -2124,6 +2216,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Sapsali",
@@ -2136,7 +2229,7 @@
    "Sapsali",
    "Segugio Italiano"
   ],
-  "latency": 4.74
+  "latency": 3.38
  },
  {
   "id": "5abf1ad15542997ec76fd3c2",
@@ -2147,6 +2240,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "The Cellar (Enfield, North Carolina)",
@@ -2159,7 +2253,7 @@
    "Gilbert du Motier, Marquis de Lafayette",
    "The Cellar (Enfield, North Carolina)"
   ],
-  "latency": 2.96
+  "latency": 4.61
  },
  {
   "id": "5ae5cf625542996de7b71a22",
@@ -2170,6 +2264,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Case McCoy",
@@ -2182,7 +2277,7 @@
    "Case McCoy",
    "Colt McCoy"
   ],
-  "latency": 2.08
+  "latency": 6.65
  },
  {
   "id": "5a7c8ae855429935c91b5207",
@@ -2193,6 +2288,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.8,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "Alexander Borodin",
@@ -2205,7 +2301,7 @@
    "Alexander Borodin",
    "The Mighty Handful"
   ],
-  "latency": 2.91
+  "latency": 1.21
  },
  {
   "id": "5a87106555429960ec39b71f",
@@ -2216,6 +2312,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Ghosts of Mississippi",
@@ -2228,7 +2325,7 @@
    "Ghosts of Mississippi",
    "Susanna Thompson"
   ],
-  "latency": 4.33
+  "latency": 5.04
  },
  {
   "id": "5a7f296f55429934daa2fd10",
@@ -2239,6 +2336,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Live Wire Radio",
@@ -2251,7 +2349,7 @@
    "A Prairie Home Companion",
    "Live Wire Radio"
   ],
-  "latency": 2.54
+  "latency": 95.13
  },
  {
   "id": "5ae14b5c55429920d52343aa",
@@ -2262,6 +2360,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 1,
   "f1": 1.0,
+  "contains": 1,
   "recall": 1,
   "retrieved": [
    "Chris Weidman",
@@ -2274,7 +2373,7 @@
    "Chris Weidman",
    "Luke Rockhold"
   ],
-  "latency": 2.81
+  "latency": 3.18
  },
  {
   "id": "5a88b3b4554299206df2b336",
@@ -2285,6 +2384,7 @@
   "model": "gemini-3.1-flash-lite",
   "em": 0,
   "f1": 0.0,
+  "contains": 0,
   "recall": 1,
   "retrieved": [
    "The Consul",
@@ -2297,6 +2397,6 @@
    "Arlecchino (opera)",
    "The Consul"
   ],
-  "latency": 2.47
+  "latency": 1.83
  }
 ]

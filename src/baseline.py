@@ -10,16 +10,19 @@ def retrieve(question, k=5):
     hits = client.query_points("chunks", query=vec, limit=k).points
     return [{"title": h.payload["title"], "text": h.payload["text"]} for h in hits]
 
-def answer(question, k=5):
-    chunks = retrieve(question, k)
+def build_prompt(question, chunks):
     context = "\n\n".join(f'[{c["title"]}] {c["text"]}' for c in chunks)
-    prompt = (
-        "Answer the question using only the context below. "
-        "Reply with a short answer only (a few words, no explanation). "
-        "If the context is not enough, reply: unknown.\n\n"
+    return (
+        "Answer the question using the context below. "
+        "Reply with only the shortest answer: just the name, number, date or yes/no, "
+        "with no explanation. Use your best judgement from the context. "
+        "Only reply 'unknown' if the context has no relevant information.\n\n"
         f"Context:\n{context}\n\nQuestion: {question}\nAnswer:"
     )
-    out = ask(ANSWER_MODEL, prompt)
+
+def answer(question, k=5):
+    chunks = retrieve(question, k)
+    out = ask(ANSWER_MODEL, build_prompt(question, chunks))
     return out["text"].strip(), chunks, out["model"]
 
 if __name__ == "__main__":
@@ -29,5 +32,4 @@ if __name__ == "__main__":
         print("Q:", q["question"])
         print("Correct:", q["answer"], "| Predicted:", pred)
         print("Needed:", q["supporting"])
-        print("Retrieved:", [c["title"] for c in chunks])
-        print("Model:", model, "\n")
+        print("Retrieved:", [c["title"] for c in chunks], "\n")
