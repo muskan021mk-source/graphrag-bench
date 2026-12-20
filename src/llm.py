@@ -73,6 +73,7 @@ def embed(texts):
             )
         db.commit()
         print(f"Embedded {min(i + batch_size, len(missing))}/{len(missing)}")
-        time.sleep(15)
+        if len(missing) > 1:
+            time.sleep(15)
 
     return [vecs[t] for t in texts]
