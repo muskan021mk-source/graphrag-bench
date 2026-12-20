@@ -4,6 +4,13 @@ from config import EMBED_MODEL
 db = sqlite3.connect("llm_cache.db")
 db.execute("CREATE TABLE IF NOT EXISTS c (k TEXT PRIMARY KEY, v TEXT)")
 
+RETRY_ERRORS = (
+    litellm.RateLimitError,
+    litellm.ServiceUnavailableError,
+    litellm.Timeout,
+    litellm.APIConnectionError,
+)
+
 
 def _key(*parts):
     return hashlib.sha256("|".join(map(str, parts)).encode()).hexdigest()
@@ -26,8 +33,8 @@ def ask(model, prompt, max_tokens=1024):
                 messages=[{"role": "user", "content": prompt}],
             )
             break
-        except litellm.RateLimitError:
-            print("Rate limit hit, waiting 30 seconds...")
+        except RETRY_ERRORS as e:
+            print(f"{type(e).__name__}, waiting 30 seconds...")
             time.sleep(30)
 
     out = {"text": r.choices[0].message.content or "", "model": r.model}
@@ -54,8 +61,8 @@ def embed(texts):
             try:
                 r = litellm.embedding(model=EMBED_MODEL, input=batch, timeout=60)
                 break
-            except litellm.RateLimitError:
-                print("Rate limit hit, waiting 30 seconds...")
+            except RETRY_ERRORS as e:
+                print(f"{type(e).__name__}, waiting 30 seconds...")
                 time.sleep(30)
 
         for t, d in zip(batch, r.data):
