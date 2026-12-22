@@ -1,0 +1,2696 @@
+[
+ {
+  "id": "5ae143ed55429920d5234360",
+  "type": "bridge",
+  "question": "In what year was the university where Sergei Aleksandrovich Tokarev was a professor founded?",
+  "gold": "1755",
+  "pred": "1755",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Sergei Aleksandrovich Tokarev",
+   "Moscow State University",
+   "Ural State Mining University",
+   "Sergei Aleksandrovich Kudryavtsev",
+   "Sergei Sholokhov",
+   "Russian School of Private Law",
+   "Grand Duke Sergei Alexandrovich of Russia",
+   "Charles Sydney Gibbes"
+  ],
+  "supporting": [
+   "Moscow State University",
+   "Sergei Aleksandrovich Tokarev"
+  ],
+  "latency": 6.44
+ },
+ {
+  "id": "5abc19705542993a06baf86e",
+  "type": "bridge",
+  "question": "Black Book starred the actress and writer of what heritage?",
+  "gold": "Dutch",
+  "pred": "Dutch",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Black Book (film)",
+   "Black Book (novel)",
+   "Black Book (World War II)",
+   "Halina Reijn",
+   "Black Book (non-standard disc format)",
+   "Books of Clanranald",
+   "Blood and Soil",
+   "Yair Qedar"
+  ],
+  "supporting": [
+   "Black Book (film)",
+   "Halina Reijn"
+  ],
+  "latency": 2.01
+ },
+ {
+  "id": "5ac3e0f7554299194317388b",
+  "type": "bridge",
+  "question": "Which actor does American Beauty and American Beauty have in common?",
+  "gold": "Kevin Spacey",
+  "pred": "unknown",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "American Beauty (1999 film)",
+   "American Beauty (soundtrack)",
+   "American Beauty (1927 film)",
+   "List of accolades received by American Beauty",
+   "Miss American Beauty 1963",
+   "American Beauty/American Psycho Tour",
+   "Christopher Greenbury",
+   "Searchers 2.0"
+  ],
+  "supporting": [
+   "American Beauty (1999 film)",
+   "American Beauty (soundtrack)"
+  ],
+  "latency": 4.4
+ },
+ {
+  "id": "5ae518655542993aec5ec139",
+  "type": "bridge",
+  "question": "Ken Pruitt  was a Republican member of an upper house of the legislature with how many members ?",
+  "gold": "40 members",
+  "pred": "40",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Ken Pruitt",
+   "Florida Senate",
+   "Nevada Legislature",
+   "Alaska Legislature",
+   "Upper house",
+   "Wisconsin Legislature",
+   "List of counties in Florida",
+   "Senate of Burkina Faso"
+  ],
+  "supporting": [
+   "Florida Senate",
+   "Ken Pruitt"
+  ],
+  "latency": 4.4
+ },
+ {
+  "id": "5ab985eb554299131ca42360",
+  "type": "comparison",
+  "question": "Between Greyia and Calibanus, which genus contains more species?",
+  "gold": "Greyia",
+  "pred": "Greyia",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Greyia",
+   "Calibanus",
+   "Calyptocephalellidae",
+   "Banksiamyces",
+   "Cryptanthus",
+   "Megalurus",
+   "Ceratozamia",
+   "Dongo"
+  ],
+  "supporting": [
+   "Calibanus",
+   "Greyia"
+  ],
+  "latency": 41.68
+ },
+ {
+  "id": "5a8753d95542994846c1cd63",
+  "type": "comparison",
+  "question": "Did John Updike and Tom Clancy both publish more than 15 bestselling novels?",
+  "gold": "yes",
+  "pred": "No",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "John Updike",
+   "Tom Clancy",
+   "Tom Clancy's Net Force Explorers: Gameprey",
+   "Tom Clancy's Net Force Explorers: Deathworld",
+   "Tom Clancy's Rainbow 6: Patriots",
+   "Tom Clancy's Net Force Explorers: Death Match",
+   "Tom Clancy's Net Force Explorers: Safe House",
+   "Tom Clancy's Net Force Explorers: High Wire"
+  ],
+  "supporting": [
+   "John Updike",
+   "Tom Clancy"
+  ],
+  "latency": 79.67
+ },
+ {
+  "id": "5ab97d0a5542996be202051e",
+  "type": "bridge",
+  "question": "Who was hung for assisting the attempted surrender of a defector from the American Continental Army to the British Army?",
+  "gold": "John Andr\u00e9",
+  "pred": "John Andr\u00e9",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "John Andr\u00e9",
+   "Benedict Arnold",
+   "Benjamin Lincoln",
+   "Board of War",
+   "James Hogun",
+   "John Hamilton (American Revolution)",
+   "Siege of Yorktown",
+   "1st Virginia State Regiment"
+  ],
+  "supporting": [
+   "Benedict Arnold",
+   "John Andr\u00e9"
+  ],
+  "latency": 95.58
+ },
+ {
+  "id": "5adef1b35542993a75d263af",
+  "type": "bridge",
+  "question": "which Mexican and American film actress is Ethel Houbiers  French voice of ",
+  "gold": "Salma Hayek Pinault",
+  "pred": "Salma Hayek",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.8,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Ethel Houbiers",
+   "Doroth\u00e9e Jemma",
+   "Lisette Dufour",
+   "Virginie Ledieu",
+   "Salma Hayek",
+   "Roger Carel",
+   "Emmanuel Curtil",
+   "Bernard Alane"
+  ],
+  "supporting": [
+   "Ethel Houbiers",
+   "Salma Hayek"
+  ],
+  "latency": 5.95
+ },
+ {
+  "id": "5a73b55855429978a71e9086",
+  "type": "bridge",
+  "question": "Which major international airport in south-east England ranks as the 8th busiest airport in Europe and replaced Croydon Airport?",
+  "gold": "Gatwick Airport",
+  "pred": "Gatwick Airport",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Gatwick Airport",
+   "Croydon Airport",
+   "Heathrow Airport",
+   "International air travel from the United Kingdom",
+   "Grantley Adams International Airport",
+   "Dublin Airport",
+   "Athens International Airport",
+   "Exeter Airport"
+  ],
+  "supporting": [
+   "Croydon Airport",
+   "Gatwick Airport"
+  ],
+  "latency": 39.27
+ },
+ {
+  "id": "5ae80919554299540e5a56f6",
+  "type": "bridge",
+  "question": "Isabella Kelly was born at a ruined castle characterized as one of the most isolated fortifications in Britain by who?",
+  "gold": "The Changing Scottish Landscape",
+  "pred": "\"The Changing Scottish Landscape\"",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Isabella Kelly",
+   "Cairnburgh Castle",
+   "Abergairn Castle",
+   "Kilmory Castle, Bute",
+   "Castle Sinclair Girnigoe",
+   "Megginch Castle",
+   "Lady Charlotte Elliot",
+   "Dundas Castle"
+  ],
+  "supporting": [
+   "Cairnburgh Castle",
+   "Isabella Kelly"
+  ],
+  "latency": 3.29
+ },
+ {
+  "id": "5ae361605542994393b9e69b",
+  "type": "bridge",
+  "question": "The facility where Robert Croft worked as a navy instructor was also known as?",
+  "gold": "\"Home of the Submarine Force\"",
+  "pred": "submarine escape training tank",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.25,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Robert Croft (diver)",
+   "RAF Croft",
+   "Naval Consolidated Brig, Miramar",
+   "Supermarine Seafire",
+   "Naval Submarine Base New London",
+   "Sierra Academy of Aeronautics",
+   "Jack Baer",
+   "Croydon Airport"
+  ],
+  "supporting": [
+   "Naval Submarine Base New London",
+   "Robert Croft (diver)"
+  ],
+  "latency": 38.16
+ },
+ {
+  "id": "5ac3a76e554299741d48a2be",
+  "type": "bridge",
+  "question": "Who released the song \"With or Without You\" first, Jai McDowall or U2?",
+  "gold": "U2",
+  "pred": "U2",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "With or Without You",
+   "Believe (Jai McDowall album)",
+   "U218 Singles",
+   "Bill Grainer",
+   "The Fly (song)",
+   "Heartbeat (The Fray song)",
+   "Wild Mountain Thyme",
+   "A Pair of Brown Eyes"
+  ],
+  "supporting": [
+   "Believe (Jai McDowall album)",
+   "With or Without You"
+  ],
+  "latency": 7.9
+ },
+ {
+  "id": "5a7557d75542992d0ec05f68",
+  "type": "bridge",
+  "question": "Which \"Roseanne\" star is in Scream 2?",
+  "gold": "Laurie Metcalf",
+  "pred": "Laurie Metcalf",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Scream 2",
+   "Laurie Metcalf",
+   "Bobby Gaylor",
+   "Gale Weathers",
+   "List of Scream characters",
+   "Sidney Prescott",
+   "Scream (franchise)",
+   "Kottonmouth Kings"
+  ],
+  "supporting": [
+   "Laurie Metcalf",
+   "Scream 2"
+  ],
+  "latency": 3.07
+ },
+ {
+  "id": "5a8d12ca5542994ba4e3dbe2",
+  "type": "bridge",
+  "question": "In what city is the company that Fastjet Tanzania was originally founded as a part of prior to rebranding based?",
+  "gold": "Nairobi, Kenya",
+  "pred": "Nairobi",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Fastjet Tanzania",
+   "Fly540",
+   "Futura International Airways",
+   "Aerocondor",
+   "List of Braathens destinations",
+   "History of Braathens (1994\u20132004)",
+   "Braathens",
+   "SAS Braathens"
+  ],
+  "supporting": [
+   "Fastjet Tanzania",
+   "Fly540"
+  ],
+  "latency": 188.21
+ },
+ {
+  "id": "5ab7f6d35542993667794070",
+  "type": "bridge",
+  "question": "What is the name of the Australian specialist electronic music magazine that features avant-rock, experimental sound art, and experimental hip hop?",
+  "gold": "Cyclic Defrost",
+  "pred": "Cyclic Defrost",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Cyclic Defrost",
+   "Experimental hip hop",
+   "Industrialnation",
+   "List of sound artists",
+   "Hip hop",
+   "Mista Savona",
+   "Inside Film Awards",
+   "Lloyd Dunn"
+  ],
+  "supporting": [
+   "Cyclic Defrost",
+   "Experimental hip hop"
+  ],
+  "latency": 77.83
+ },
+ {
+  "id": "5ac3d9135542995c82c4ac4c",
+  "type": "bridge",
+  "question": "What is the population of the city that Munsonville is in the northwest corner of?",
+  "gold": "729 at the 2010 census",
+  "pred": "729",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.4,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Munsonville, New Hampshire",
+   "Nelson, New Hampshire",
+   "Mount Vernon, Indiana",
+   "Buchanan Township, Atchison County, Missouri",
+   "Gainesville, Florida",
+   "Randolph, New Hampshire",
+   "Bennetts Bayou",
+   "Black Crescent Mountain"
+  ],
+  "supporting": [
+   "Munsonville, New Hampshire",
+   "Nelson, New Hampshire"
+  ],
+  "latency": 2083.66
+ },
+ {
+  "id": "5ae129115542990adbacf722",
+  "type": "bridge",
+  "question": "A Pair of Brown Eyes and Wild Mountain Thyme is based from what artists song?",
+  "gold": "Francis McPeake",
+  "pred": "Robert Tannahill",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "A Pair of Brown Eyes",
+   "Wild Mountain Thyme",
+   "Beautiful Brown Eyes",
+   "A Spanner in the Works",
+   "Brown Eyes (song)",
+   "Brown Eyes (band)",
+   "Halloween, Alaska",
+   "International House (1933 film)"
+  ],
+  "supporting": [
+   "A Pair of Brown Eyes",
+   "Wild Mountain Thyme"
+  ],
+  "latency": 6.54
+ },
+ {
+  "id": "5a86769c5542994775f60776",
+  "type": "bridge",
+  "question": "Armageddon in Retrospect was written by the author who was best known for what 1969 satire novel?",
+  "gold": "Slaughterhouse-Five",
+  "pred": "Slaughterhouse-Five",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Armageddon in Retrospect",
+   "Kurt Vonnegut",
+   "Little Big Man (novel)",
+   "The Magic Christian (novel)",
+   "Joanna Russ",
+   "Hugh Gallagher (humorist)",
+   "Peter L. Berger",
+   "Franklin Street Presbyterian Church and Parsonage"
+  ],
+  "supporting": [
+   "Armageddon in Retrospect",
+   "Kurt Vonnegut"
+  ],
+  "latency": 6.89
+ },
+ {
+  "id": "5ab31864554299233954ff06",
+  "type": "bridge",
+  "question": "What class of instrument does Apatim Majumdar play?",
+  "gold": "strings",
+  "pred": "Sarod",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Apratim Majumdar",
+   "Chander Bari",
+   "Sarod",
+   "Udaka vadya",
+   "Experimental musical instrument",
+   "Prithipal Singh",
+   "Ghosts in Bengali culture",
+   "Govinda Jaya Jaya"
+  ],
+  "supporting": [
+   "Apratim Majumdar",
+   "Sarod"
+  ],
+  "latency": 8.6
+ },
+ {
+  "id": "5a7b1023554299042af8f6c2",
+  "type": "comparison",
+  "question": " Which movie did Disney produce first,  The Many Adventures of Winnie the Pooh or Ride a Wild Pony?",
+  "gold": "Ride a Wild Pony",
+  "pred": "Ride a Wild Pony",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Ride a Wild Pony",
+   "The Many Adventures of Winnie the Pooh",
+   "Winnie the Pooh and the Blustery Day",
+   "Up, Down and Touch the Ground",
+   "Winnie the Pooh (song)",
+   "The Wonderful Thing About Tiggers",
+   "Little Black Rain Cloud",
+   "A Valentine for You"
+  ],
+  "supporting": [
+   "Ride a Wild Pony",
+   "The Many Adventures of Winnie the Pooh"
+  ],
+  "latency": 2.78
+ },
+ {
+  "id": "5ac19f405542991316484b5b",
+  "type": "comparison",
+  "question": "Pandikona and Berger Blanc Suisse are both what kinds of animals?",
+  "gold": "dogs",
+  "pred": "dog",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Berger Blanc Suisse",
+   "Pandikona",
+   "Pieris canidia",
+   "Bakhmull",
+   "Dongo",
+   "Segugio Italiano",
+   "Pieris (butterfly)",
+   "Pieris (plant)"
+  ],
+  "supporting": [
+   "Berger Blanc Suisse",
+   "Pandikona"
+  ],
+  "latency": 4.1
+ },
+ {
+  "id": "5ae382ee5542992e3233c430",
+  "type": "bridge",
+  "question": "The Prussian General Carl von Clausewitz is associated with what type of realism?",
+  "gold": "Modern thinkers associated with classical realism are Carl von Clausewitz",
+  "pred": "Classical realism",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.33333333333333337,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Carl von Clausewitz",
+   "Classical realism (international relations)",
+   "Panzer Division Clausewitz",
+   "Absolute war",
+   "On War",
+   "Christopher Bassford",
+   "Charles Roberts Awards Hall of Fame",
+   "August Otto R\u00fchle von Lilienstern"
+  ],
+  "supporting": [
+   "Carl von Clausewitz",
+   "Classical realism (international relations)"
+  ],
+  "latency": 14.54
+ },
+ {
+  "id": "5adcdf455542994ed6169c11",
+  "type": "bridge",
+  "question": "What where both Hawker Hurricane and No. 1455 Flight apart of?",
+  "gold": "Royal Air Force",
+  "pred": "RAF",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "No. 1455 Flight RAF",
+   "Hawker Hurricane",
+   "No. 1300 Flight RAF",
+   "Flying Legend Hawker Hurricane Replica",
+   "Sindlinger Hawker Hurricane",
+   "Hawker Hurricane in Yugoslav service",
+   "Hawker Typhoon",
+   "Hawker Tornado"
+  ],
+  "supporting": [
+   "Hawker Hurricane",
+   "No. 1455 Flight RAF"
+  ],
+  "latency": 3.76
+ },
+ {
+  "id": "5ac35a7e554299741d48a257",
+  "type": "bridge",
+  "question": "what language did the ethnic group which Torstein Ellingsen was its drumer  speaks ",
+  "gold": "Norwegian language",
+  "pred": "Norwegian",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Torstein Ellingsen",
+   "Norwegians",
+   "Jan Axel Blomberg",
+   "Steinar Sverd Johnsen",
+   "The Real Thing (Norwegian band)",
+   "Mezzerschmitt",
+   "The Forsaken (album)",
+   "Mark Gaudet"
+  ],
+  "supporting": [
+   "Norwegians",
+   "Torstein Ellingsen"
+  ],
+  "latency": 5.53
+ },
+ {
+  "id": "5ab2659e554299340b5254b2",
+  "type": "bridge",
+  "question": "From March 631 to April 631, Farrukhzad Khosrau V was the king of an empire that succeeded which empire?",
+  "gold": "the Parthian Empire",
+  "pred": "Parthian Empire",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Farrukhzad Khosrow V",
+   "Sasanian Empire",
+   "Khosrow IV",
+   "Hormizd VI",
+   "Ashur-etil-ilani",
+   "Teispes",
+   "Hindu Jarrals in Jammu",
+   "Azerbaijanis"
+  ],
+  "supporting": [
+   "Farrukhzad Khosrow V",
+   "Sasanian Empire"
+  ],
+  "latency": 6.26
+ },
+ {
+  "id": "5adcbb815542994ed6169bde",
+  "type": "bridge",
+  "question": "Beer Wars covers the differences between large corporate breweries, and small breweries, such as what brewery that is headquartered in Escondido, california?",
+  "gold": "Stone Brewing",
+  "pred": "Stone Brewing Co.",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.8,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Beer Wars",
+   "Stone Brewing Co.",
+   "List of breweries in California",
+   "Microbrewery",
+   "List of breweries and wineries in South Dakota",
+   "List of microbreweries",
+   "Naval Consolidated Brig, Miramar",
+   "Totally Games"
+  ],
+  "supporting": [
+   "Beer Wars",
+   "Stone Brewing Co."
+  ],
+  "latency": 2.04
+ },
+ {
+  "id": "5a74f8bd5542993748c8976a",
+  "type": "bridge",
+  "question": "Which head coach has led their team for a longer period of time, Tim Cluess or Steve Prohm?",
+  "gold": "Tim Cluess",
+  "pred": "Tim Cluess",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "2015\u201316 Iowa State Cyclones men's basketball team",
+   "2015\u201316 Iona Gaels men's basketball team",
+   "2012\u201313 Murray State Racers men's basketball team",
+   "2010\u201311 Iona Gaels men's basketball team",
+   "2011\u201312 Iona Gaels men's basketball team",
+   "David Hobbs (basketball)",
+   "2014\u201315 Iona Gaels men's basketball team",
+   "2013\u201314 Iona Gaels men's basketball team"
+  ],
+  "supporting": [
+   "2015\u201316 Iona Gaels men's basketball team",
+   "2015\u201316 Iowa State Cyclones men's basketball team"
+  ],
+  "latency": 2.13
+ },
+ {
+  "id": "5ade25ed5542997c77aded70",
+  "type": "bridge",
+  "question": "During what war were the Russia-United Kingdom relations in a state of rivalry after the abdication of Emperor Nicholas II? ",
+  "gold": "the Cold War (1947\u201391)",
+  "pred": "unknown",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Russia\u2013United Kingdom relations",
+   "Russian Revolution",
+   "Nicholas II of Russia",
+   "Charles Sydney Gibbes",
+   "October Manifesto",
+   "Grand Duke Vladimir Alexandrovich of Russia",
+   "Grand Duke Sergei Alexandrovich of Russia",
+   "Ural State Mining University"
+  ],
+  "supporting": [
+   "Russian Revolution",
+   "Russia\u2013United Kingdom relations"
+  ],
+  "latency": 4.3
+ },
+ {
+  "id": "5a78ae8b5542990784727730",
+  "type": "bridge",
+  "question": "How far from Sacramento is the flight school in Atwater?",
+  "gold": "about 115 miles (185 km)",
+  "pred": "unknown",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Sierra Academy of Aeronautics",
+   "Castle Air Force Base",
+   "American Flyers (flight school)",
+   "ATP Flight School",
+   "North American Institute of Aviation",
+   "Huffman Aviation",
+   "Boise Airport",
+   "Jeremiah Atwater"
+  ],
+  "supporting": [
+   "Castle Air Force Base",
+   "Sierra Academy of Aeronautics"
+  ],
+  "latency": 4.92
+ },
+ {
+  "id": "5ae12a4b55429920d52342df",
+  "type": "bridge",
+  "question": "Baraki Barak District is situated in the western part of a province whose capital is what?",
+  "gold": "Puli Alam",
+  "pred": "Puli Alam",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Baraki Barak District",
+   "Baraki Barak",
+   "Logar Province",
+   "Baraki Rajan",
+   "Forward Operating Base Shank",
+   "Baraki Barak airstrike",
+   "Mahsud",
+   "Bakhmull"
+  ],
+  "supporting": [
+   "Baraki Barak District",
+   "Logar Province"
+  ],
+  "latency": 96.86
+ },
+ {
+  "id": "5ae22eae554299495565da30",
+  "type": "bridge",
+  "question": "What was the 2010 population of the town where Black Crescent Mountain was located? ",
+  "gold": "310",
+  "pred": "310",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Black Crescent Mountain",
+   "Crescent Range",
+   "Mount Crescent",
+   "Randolph, New Hampshire",
+   "Crescent Mills, California",
+   "Nelson, New Hampshire",
+   "Dade County, Georgia",
+   "New York State Route 418"
+  ],
+  "supporting": [
+   "Black Crescent Mountain",
+   "Randolph, New Hampshire"
+  ],
+  "latency": 7.58
+ },
+ {
+  "id": "5ab6aa4c55429953192ad359",
+  "type": "bridge",
+  "question": "In the NASA mission where Moon trees were taken into space, what was the nickname of the Command Module?",
+  "gold": "\"Kitty Hawk\"",
+  "pred": "Kitty Hawk",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Moon tree",
+   "Apollo 9",
+   "Apollo (spacecraft)",
+   "Apollo 8",
+   "Apollo 12",
+   "Stuart Roosa",
+   "Moon Machines",
+   "Apollo 16"
+  ],
+  "supporting": [
+   "Moon tree",
+   "Stuart Roosa"
+  ],
+  "latency": 2.15
+ },
+ {
+  "id": "5adf3e835542993a75d26442",
+  "type": "bridge",
+  "question": "Which comic series involves characters such as Nick Fury and Baron von Strucker?",
+  "gold": "Marvel",
+  "pred": "unknown",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "List of Nick Fury comics",
+   "Fenris (comics)",
+   "Nick Fury, Agent of S.H.I.E.L.D. (feature)",
+   "Nick Fury (2017 comic book)",
+   "Nick Fury vs. S.H.I.E.L.D.",
+   "Ultimate Nick Fury",
+   "Nick Fury: Agent of S.H.I.E.L.D. (film)",
+   "Nick Fury, Agent of S.H.I.E.L.D.: Empyre"
+  ],
+  "supporting": [
+   "Fenris (comics)",
+   "Nick Fury: Agent of S.H.I.E.L.D. (film)"
+  ],
+  "latency": 1.94
+ },
+ {
+  "id": "5a8ee3a755429917b4a5be02",
+  "type": "bridge",
+  "question": "College Humor is a 1933 American pre-Code musical comedy film that starred what American singer and actor who has a trademark warm bass-baritone voice?",
+  "gold": "Harry Lillis \"Bing\" Crosby Jr.",
+  "pred": "Bing Crosby",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.5714285714285715,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Bing Crosby",
+   "College Humor (film)",
+   "Hello, Everybody!",
+   "Hallelujah, I'm a Bum (film)",
+   "Melody Cruise (film)",
+   "International House (1933 film)",
+   "My Lips Betray",
+   "Girl Without a Room"
+  ],
+  "supporting": [
+   "Bing Crosby",
+   "College Humor (film)"
+  ],
+  "latency": 1.73
+ },
+ {
+  "id": "5ac0dcf25542996f0d89cc2c",
+  "type": "bridge",
+  "question": "Who is writing a book about the Koch family who control the second-largest privately owned company in the United States?",
+  "gold": "Jane Mayer",
+  "pred": "Jane Mayer",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Koch family",
+   "Koch family foundations",
+   "Fred C. Koch",
+   "David Koch",
+   "Dark Money (book)",
+   "SemGroup",
+   "Stephen Halbrook",
+   "Chrysler"
+  ],
+  "supporting": [
+   "Dark Money (book)",
+   "Koch family"
+  ],
+  "latency": 2.67
+ },
+ {
+  "id": "5a7e618155429949594199b0",
+  "type": "bridge",
+  "question": "New York State Route 9R rejoins its parent in a hamlet located  in what New York County?",
+  "gold": "Albany",
+  "pred": "Albany County",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "New York State Route 9R",
+   "Boght Corners, New York",
+   "New York State Route 9N",
+   "New York State Route 9G",
+   "Prospect Mountain Veterans Memorial Highway",
+   "New York State Route 418",
+   "New York State Route 157A",
+   "New York State Route 9B"
+  ],
+  "supporting": [
+   "Boght Corners, New York",
+   "New York State Route 9R"
+  ],
+  "latency": 5.62
+ },
+ {
+  "id": "5ab916e155429919ba4e23a4",
+  "type": "bridge",
+  "question": "12 Years a Slave starred what British actor born 10 July 1977)",
+  "gold": "Chiwetel Ejiofor",
+  "pred": "Chiwetel Ejiofor",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Chiwetel Ejiofor",
+   "12 Years a Slave (score)",
+   "Solomon Northup",
+   "Sinan Tuzcu",
+   "Schapelle Corby",
+   "Clayton Watson",
+   "Antony and Cleopatra (1974 TV drama)",
+   "Any Questions for Ben?"
+  ],
+  "supporting": [
+   "12 Years a Slave (score)",
+   "Chiwetel Ejiofor"
+  ],
+  "latency": 91.65
+ },
+ {
+  "id": "5a713b325542994082a3e6b5",
+  "type": "bridge",
+  "question": "What was the capital of India when the Taj Mahal was commissioned?",
+  "gold": "Agra",
+  "pred": "Agra",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Taj Mahal",
+   "Taj Mahal Bangladesh",
+   "Agra Fort",
+   "Black Taj Mahal",
+   "Taj Mahal (1963 film)",
+   "Taj Mahal, Bulandshahar",
+   "Taj corridor case",
+   "The Taj Mahal Palace Hotel"
+  ],
+  "supporting": [
+   "Agra Fort",
+   "Taj Mahal"
+  ],
+  "latency": 4.19
+ },
+ {
+  "id": "5a87c13f5542996e4f30890c",
+  "type": "bridge",
+  "question": "In what city did the \"Prince of tenors\" star in a film based on an opera by Giacomo Puccini?",
+  "gold": "Rome",
+  "pred": "Rome",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Franco Corelli",
+   "Tosca (1956 film)",
+   "Festival Puccini",
+   "La Boh\u00e8me (1988 film)",
+   "Gianni Schicchi",
+   "La fanciulla del West",
+   "O mio babbino caro",
+   "Ron Bottcher"
+  ],
+  "supporting": [
+   "Franco Corelli",
+   "Tosca (1956 film)"
+  ],
+  "latency": 6.14
+ },
+ {
+  "id": "5a8843cd5542994846c1ce75",
+  "type": "bridge",
+  "question": "What river can a  large African bovine be seen bathing in in the Mwabvi Wildlife Reserve?",
+  "gold": "Buffalo",
+  "pred": "Mwabvi river",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Mwabvi Wildlife Reserve",
+   "Project African Wilderness",
+   "African buffalo",
+   "Katonga Wildlife Reserve",
+   "Sir Bani Yas",
+   "Ewe people",
+   "Fly540",
+   "Girolamo da Montesarchio"
+  ],
+  "supporting": [
+   "African buffalo",
+   "Mwabvi Wildlife Reserve"
+  ],
+  "latency": 9.21
+ },
+ {
+  "id": "5ab90d8955429916710eb0f1",
+  "type": "bridge",
+  "question": "Jalen Jones plays basketball for an NBA team that plays their home games in what arena?",
+  "gold": "Smoothie King Center",
+  "pred": "Smoothie King Center",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Jalen Jones",
+   "New Orleans Pelicans",
+   "Tyus Jones",
+   "Detroit Pistons",
+   "Portland Trail Blazers",
+   "Erie BayHawks (2017\u2013)",
+   "Washington NBA G League team",
+   "Greg Monroe"
+  ],
+  "supporting": [
+   "Jalen Jones",
+   "New Orleans Pelicans"
+  ],
+  "latency": 2.87
+ },
+ {
+  "id": "5ae788fa55429952e35ea964",
+  "type": "bridge",
+  "question": "The On Tour Forever album gave Blues Traveler the opportunity to display what musical trademark?",
+  "gold": "extensive use of segues",
+  "pred": "unknown",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "On Tour Forever",
+   "Travelers and Thieves",
+   "Blues Traveler (album)",
+   "Blues Traveler",
+   "Travelogue: Blues Traveler Classics",
+   "Bridge (Blues Traveler album)",
+   "North Hollywood Shootout",
+   "Blues Brothers 2000 (soundtrack)"
+  ],
+  "supporting": [
+   "Blues Traveler",
+   "On Tour Forever"
+  ],
+  "latency": 7.67
+ },
+ {
+  "id": "5ae1925a554299492dc91b48",
+  "type": "bridge",
+  "question": "Which Victorian poet was born in a 15th-century castle home to the Earl of Southesk?",
+  "gold": "Charlotte Carnegie",
+  "pred": "Lady Charlotte Elliot",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.4,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Kinnaird Castle, Brechin",
+   "Lady Charlotte Elliot",
+   "Megginch Castle",
+   "Dundas Castle",
+   "Kilmory Castle, Bute",
+   "Castle Sinclair Girnigoe",
+   "Abergairn Castle",
+   "Fra Lippo Lippi (poem)"
+  ],
+  "supporting": [
+   "Kinnaird Castle, Brechin",
+   "Lady Charlotte Elliot"
+  ],
+  "latency": 7.07
+ },
+ {
+  "id": "5ae1443855429920d5234362",
+  "type": "bridge",
+  "question": "Alexander Petrovich Nikolayev received the title Hero of the Soviet Union and the Order of Lenin for his actions during the   the final major offensive of the European theatre of what war?",
+  "gold": "World War II",
+  "pred": "World War II",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Alexander Nikolayev",
+   "Battle of Berlin",
+   "Georgy Vasilyevich Ivanov",
+   "Anatoly Petrakovsky",
+   "Bahatdin Mirzayev",
+   "Boris Vladimirov",
+   "Mikhail Linnik",
+   "Vladimir Fedorovich Vladimirov"
+  ],
+  "supporting": [
+   "Alexander Nikolayev",
+   "Battle of Berlin"
+  ],
+  "latency": 12.43
+ },
+ {
+  "id": "5ac54c435542993e66e822d1",
+  "type": "bridge",
+  "question": "Where did Cale Gundy's brother play football in college?",
+  "gold": "Oklahoma State University",
+  "pred": "Oklahoma State",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.8,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Cale Gundy",
+   "Mike Gundy",
+   "Case McCoy",
+   "Bedlam Series",
+   "David Neill",
+   "Jack Baer",
+   "Josh Holliday",
+   "Colt McCoy"
+  ],
+  "supporting": [
+   "Cale Gundy",
+   "Mike Gundy"
+  ],
+  "latency": 3.24
+ },
+ {
+  "id": "5a7a77425542995eb53be83e",
+  "type": "comparison",
+  "question": "Who has released more solo albums, Nick Carter or Brady Seals?",
+  "gold": "Brady Seals",
+  "pred": "Nick Carter",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Brady Seals",
+   "Nick Carter (musician)",
+   "Brady Seals (album)",
+   "Thompson Street (album)",
+   "Another You, Another Me",
+   "The Truth (Brady Seals album)",
+   "My Love (Little Texas song)",
+   "Nick Carter and Red Club"
+  ],
+  "supporting": [
+   "Brady Seals",
+   "Nick Carter (musician)"
+  ],
+  "latency": 8.19
+ },
+ {
+  "id": "5a7153d05542994082a3e7dc",
+  "type": "comparison",
+  "question": "Which Istanbul mosque is unique for retaining a Baroque style of architecture, the Bayezid II Mosque or the Nusretiye Mosque?",
+  "gold": "Nusretiye Mosque",
+  "pred": "Nusretiye Mosque",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Nusretiye Mosque",
+   "Bayezid II Mosque",
+   "Nusretiye Clock Tower",
+   "Bayezid II Mosque (Amasya)",
+   "Gazi Atik Ali Pasha Mosque",
+   "Beyaz\u0131t Square",
+   "Y\u0131ld\u0131z Hamidiye Mosque",
+   "King Mosque, Berat"
+  ],
+  "supporting": [
+   "Bayezid II Mosque",
+   "Nusretiye Mosque"
+  ],
+  "latency": 5.33
+ },
+ {
+  "id": "5ae361805542992e3233c3c9",
+  "type": "bridge",
+  "question": "What university did the last Detroit Pistons player to wear the number retired in honor of a player nicknamed \"The Worm\" attend?",
+  "gold": "Georgetown University",
+  "pred": "Georgetown University",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Dennis Rodman",
+   "Greg Monroe",
+   "Detroit Pistons",
+   "Jerome Williams (basketball)",
+   "Chauncey Billups",
+   "2005\u201306 Detroit Pistons season",
+   "Reggie Harding",
+   "George T. Johnson"
+  ],
+  "supporting": [
+   "Dennis Rodman",
+   "Greg Monroe"
+  ],
+  "latency": 4.81
+ },
+ {
+  "id": "5a72688c5542997f827839b2",
+  "type": "comparison",
+  "question": "The Atik Valide Mosque and Valens Aqueduct are found in what country?",
+  "gold": "Turkey",
+  "pred": "Turkey",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Atik Valide Mosque",
+   "Valens Aqueduct",
+   "Yeni Valide Mosque",
+   "Atik Ali Pasha Mosque",
+   "New Mosque (Istanbul)",
+   "Vasat Atik Ali Pasha Mosque",
+   "Pertevniyal Valide Sultan Mosque",
+   "Gazi Atik Ali Pasha Mosque"
+  ],
+  "supporting": [
+   "Atik Valide Mosque",
+   "Valens Aqueduct"
+  ],
+  "latency": 7.48
+ },
+ {
+  "id": "5a7ce0ce554299452d57ba92",
+  "type": "bridge",
+  "question": "Which of the four US Presidents who have been assinated was shot on the grounds of the Pan-American Exposition at the Temple of Music in Buffalo, New York?",
+  "gold": "William McKinley",
+  "pred": "William McKinley",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Temple of Music",
+   "Assassination of William McKinley",
+   "Pan-American Exposition",
+   "Assassination of James A. Garfield",
+   "1901 State of the Union Address",
+   "Alice Russell Glenny",
+   "Put Me Off at Buffalo",
+   "Rose C. Davison"
+  ],
+  "supporting": [
+   "Assassination of James A. Garfield",
+   "Assassination of William McKinley"
+  ],
+  "latency": 5.31
+ },
+ {
+  "id": "5a83411655429966c78a6b5d",
+  "type": "bridge",
+  "question": "Who created the NBC sitcom that Johnny Pemberton appears in as the character Bo Thompson?",
+  "gold": "Justin Spitzer",
+  "pred": "Justin Spitzer",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Johnny Pemberton",
+   "Bo Brady",
+   "Son of Zorn",
+   "Nick Zano",
+   "Bobby Gaylor",
+   "Superstore (TV series)",
+   "Lea Thompson",
+   "Drake &amp; Josh"
+  ],
+  "supporting": [
+   "Johnny Pemberton",
+   "Superstore (TV series)"
+  ],
+  "latency": 1.89
+ },
+ {
+  "id": "5a877dd65542993e715abf79",
+  "type": "comparison",
+  "question": "Were Halld\u00f3r Laxness and Timothy Leary from the same country?",
+  "gold": "no",
+  "pred": "No",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Halld\u00f3r Laxness (album)",
+   "Halld\u00f3r Laxness",
+   "Timothy Leary",
+   "The Fish Can Sing",
+   "Memoir of Halld\u00f3r Laxness",
+   "Au\u00f0ur Laxness",
+   "Gu\u00f0n\u00fd Halld\u00f3rsd\u00f3ttir",
+   "Independent People"
+  ],
+  "supporting": [
+   "Halld\u00f3r Laxness",
+   "Timothy Leary"
+  ],
+  "latency": 2.01
+ },
+ {
+  "id": "5ab6087a554299110f2199be",
+  "type": "comparison",
+  "question": "Do both Korematsu v. United States and Chaplinsky v. New Hampshire cases regard the rights of U. S. citizens?",
+  "gold": "yes",
+  "pred": "Yes",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Chaplinsky v. New Hampshire",
+   "Korematsu v. United States",
+   "Ex parte Endo",
+   "Duncan v. Kahanamoku",
+   "Dale Minami",
+   "Eric Yamamoto",
+   "Freedom of movement under United States law",
+   "Criminal law in the Waite Court"
+  ],
+  "supporting": [
+   "Chaplinsky v. New Hampshire",
+   "Korematsu v. United States"
+  ],
+  "latency": 3.57
+ },
+ {
+  "id": "5adbd70c55429947ff173843",
+  "type": "bridge",
+  "question": " What is the title of the memoir written by the honoree of the Black and White Ball?",
+  "gold": "Personal History",
+  "pred": "Personal History",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Black and White Ball",
+   "Memoir of Halld\u00f3r Laxness",
+   "Blackballing",
+   "Black Book (novel)",
+   "Katharine Graham",
+   "Black Book (film)",
+   "Black Book (non-standard disc format)",
+   "Books of Clanranald"
+  ],
+  "supporting": [
+   "Black and White Ball",
+   "Katharine Graham"
+  ],
+  "latency": 2.86
+ },
+ {
+  "id": "5a7796e05542992a6e59df0f",
+  "type": "bridge",
+  "question": "What country is the theme park served by the Huis Ten Bosch train service themed on?",
+  "gold": "Netherlands",
+  "pred": "Netherlands",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Huis Ten Bosch (train)",
+   "Huis Ten Bosch (theme park)",
+   "Huis Ten Bosch Station",
+   "Huis ten Bosch (disambiguation)",
+   "Huis ten Bosch palace",
+   "Cornelis Sebille Roos",
+   "Oranjezaal",
+   "A13 motorway (Netherlands)"
+  ],
+  "supporting": [
+   "Huis Ten Bosch (theme park)",
+   "Huis Ten Bosch (train)"
+  ],
+  "latency": 6.05
+ },
+ {
+  "id": "5abc030e554299642a094bdc",
+  "type": "bridge",
+  "question": "The Distribution of Industry act was passed by a man who was prime minister when? ",
+  "gold": "1945 to 1951",
+  "pred": "1945\u20131951",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Distribution of Industry Act 1950",
+   "Industry Act 1975",
+   "Clement Attlee",
+   "Prime Minister of Northern Ireland",
+   "Honours (Prevention of Abuses) Act 1925",
+   "Letters of last resort",
+   "Deputy prime minister",
+   "Tread Softly Stranger"
+  ],
+  "supporting": [
+   "Clement Attlee",
+   "Distribution of Industry Act 1950"
+  ],
+  "latency": 6.95
+ },
+ {
+  "id": "5a7bb7f2554299042af8f7b6",
+  "type": "bridge",
+  "question": "What Cantonese slang term can mean both \"ghost man\" and to refer to Westerners?",
+  "gold": "Gweilo",
+  "pred": "Gweilo",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Gweilo",
+   "Ghosts (2006 film)",
+   "Cantonese slang",
+   "Ghosts in Bengali culture",
+   "Ugly Way",
+   "Nei Lak Shan",
+   "Kathiawar Agency",
+   "International air travel from the United Kingdom"
+  ],
+  "supporting": [
+   "Ghosts (2006 film)",
+   "Gweilo"
+  ],
+  "latency": 1.43
+ },
+ {
+  "id": "5a8b3de95542997f31a41cc3",
+  "type": "bridge",
+  "question": "In what year was the most famous statute at Po Lin Monastery built?",
+  "gold": "Tian Tan Buddha",
+  "pred": "1993",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Po Lin Monastery",
+   "Tian Tan Buddha",
+   "Buddhism in Hong Kong",
+   "Ngong Ping",
+   "Nei Lak Shan",
+   "Ngong Ping 360",
+   "Bagaya Monastery",
+   "Lenggu Monastery"
+  ],
+  "supporting": [
+   "Buddhism in Hong Kong",
+   "Tian Tan Buddha"
+  ],
+  "latency": 5.74
+ },
+ {
+  "id": "5ab3bfd3554299233954ff99",
+  "type": "bridge",
+  "question": " The Nike Hoop Summit has had many current NBA players as former participants, including what German player from the Dallas Mavericks?",
+  "gold": "Dirk Werner Nowitzki",
+  "pred": "Dirk Nowitzki",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.8,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Nike Hoop Summit",
+   "Dirk Nowitzki",
+   "2011 NBA Finals",
+   "2010\u201311 Dallas Mavericks season",
+   "Terrance Ferguson",
+   "Seth Curry",
+   "Keijuro Matsui",
+   "1980 NBA Expansion Draft"
+  ],
+  "supporting": [
+   "Dirk Nowitzki",
+   "Nike Hoop Summit"
+  ],
+  "latency": 2.35
+ },
+ {
+  "id": "5ab9b7d555429970cfb8eb7a",
+  "type": "bridge",
+  "question": "Which actor from the South Korean-Thai drama film Final Recipe debuted as a member of Super Junior-M in 2008?",
+  "gold": "Henry Lau",
+  "pred": "Henry Lau",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Final Recipe",
+   "Henry Lau",
+   "Lee Sung-min (singer)",
+   "Lee Donghae",
+   "Eunhyuk",
+   "Kim Ryeowook",
+   "Cho Kyuhyun",
+   "Super Show"
+  ],
+  "supporting": [
+   "Final Recipe",
+   "Henry Lau"
+  ],
+  "latency": 5.54
+ },
+ {
+  "id": "5ab6bf6d55429953192ad372",
+  "type": "comparison",
+  "question": "Are Phlebodium and Pieris both species of ferns?",
+  "gold": "no",
+  "pred": "No",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Phlebodium",
+   "Pieris (plant)",
+   "Phlebodium aureum",
+   "Pieris floribunda",
+   "Pieris (butterfly)",
+   "Stephanitis takeyai",
+   "Sinopieris",
+   "Pieris canidia"
+  ],
+  "supporting": [
+   "Phlebodium",
+   "Pieris (plant)"
+  ],
+  "latency": 4.2
+ },
+ {
+  "id": "5ae7cb9b5542994a481bbde2",
+  "type": "bridge",
+  "question": "Who was the great grandfather of Franklin Seaver Pratt's wife?",
+  "gold": "Kalokuokamaile",
+  "pred": "unknown",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Franklin Seaver Pratt",
+   "Elizabeth Kekaaniau",
+   "Franklin Street Presbyterian Church and Parsonage",
+   "Nigel Loring (surgeon)",
+   "Thomas Howard, 2nd Duke of Norfolk",
+   "Benjamin Lincoln",
+   "Randolph, New Hampshire",
+   "John Andr\u00e9"
+  ],
+  "supporting": [
+   "Elizabeth Kekaaniau",
+   "Franklin Seaver Pratt"
+  ],
+  "latency": 5.87
+ },
+ {
+  "id": "5ab1d6545542997061209588",
+  "type": "bridge",
+  "question": "At what age did Cieli di Toscana's singer become blind?",
+  "gold": "Bocelli became completely blind at the age of 12",
+  "pred": "12",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.2222222222222222,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Cieli di Toscana",
+   "Andrea Bocelli",
+   "Tuscan Skies",
+   "Melodramma (song)",
+   "Mille Lune Mille Onde",
+   "Italian classical music",
+   "Tosca (1956 film)",
+   "Giro di Toscana"
+  ],
+  "supporting": [
+   "Andrea Bocelli",
+   "Cieli di Toscana"
+  ],
+  "latency": 5.39
+ },
+ {
+  "id": "5addcb215542997dc7907033",
+  "type": "bridge",
+  "question": "Which late 1980s and 1990s English super model was featured in the song nasty girl by The Notorious B.I.G.?",
+  "gold": "Naomi Elaine Campbell",
+  "pred": "Naomi Campbell",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.8,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Nasty Girl (The Notorious B.I.G. song)",
+   "Naomi Campbell",
+   "Duets: The Final Chapter",
+   "Vanity (singer)",
+   "Project Funk da World",
+   "Total (group)",
+   "Mo Money Mo Problems",
+   "Victory (Puff Daddy song)"
+  ],
+  "supporting": [
+   "Naomi Campbell",
+   "Nasty Girl (The Notorious B.I.G. song)"
+  ],
+  "latency": 5.43
+ },
+ {
+  "id": "5ae528ed5542993aec5ec16e",
+  "type": "bridge",
+  "question": "What is the name of the film directed by Alex Cox  adapted from a 1606 play starring Diana Quick as the Dutchess?",
+  "gold": "Revengers Tragedy",
+  "pred": "Revengers Tragedy",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Revengers Tragedy",
+   "Diana Quick",
+   "Antony and Cleopatra (1974 TV drama)",
+   "King Lear (1916 film)",
+   "Repo Chick",
+   "Searchers 2.0",
+   "The Orchid House (TV serial)",
+   "Tread Softly Stranger"
+  ],
+  "supporting": [
+   "Diana Quick",
+   "Revengers Tragedy"
+  ],
+  "latency": 8.7
+ },
+ {
+  "id": "5a8c7ced5542995e66a4761c",
+  "type": "comparison",
+  "question": "Josh Trank and Mike Valerio both work in what industry?",
+  "gold": "entertainment",
+  "pred": "entertainment",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Josh Trank",
+   "Mike Valerio",
+   "Chronicle (film)",
+   "Fantastic Four (2015 film)",
+   "James Valerio",
+   "Meet Me There",
+   "List of microbreweries",
+   "Nick Fury, Agent of S.H.I.E.L.D.: Empyre"
+  ],
+  "supporting": [
+   "Josh Trank",
+   "Mike Valerio"
+  ],
+  "latency": 5.42
+ },
+ {
+  "id": "5a72f74a55429901807daf59",
+  "type": "bridge",
+  "question": "Which American comedian born on March 21, 1962, appeared in the movie \"Sleepless in Seattle?\"",
+  "gold": "Rosie O'Donnell",
+  "pred": "Rosie O'Donnell",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Sleepless in Seattle",
+   "Rosie O'Donnell",
+   "Rob Sitch",
+   "Bobby Gaylor",
+   "Scream 2",
+   "Laurie Metcalf",
+   "Luke Burbank",
+   "Ghosts of Mississippi"
+  ],
+  "supporting": [
+   "Rosie O'Donnell",
+   "Sleepless in Seattle"
+  ],
+  "latency": 14.75
+ },
+ {
+  "id": "5ae1d4e8554299234fd04312",
+  "type": "bridge",
+  "question": "Any Questions for Ben? was directed by which Australian producer and actor?",
+  "gold": "Robert Ian \"Rob\" Sitch",
+  "pred": "Rob Sitch",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Any Questions for Ben?",
+   "Rob Sitch",
+   "Clayton Watson",
+   "Inside Film Awards",
+   "Trish Lake",
+   "Bad Dreems",
+   "Herbert Finlay",
+   "Scare Campaign"
+  ],
+  "supporting": [
+   "Any Questions for Ben?",
+   "Rob Sitch"
+  ],
+  "latency": 10.44
+ },
+ {
+  "id": "5a80aeef5542992097ad301a",
+  "type": "bridge",
+  "question": "What American indie rock group first had Jesse Sandoval as the drummer and now has Jon Sortland on drums?",
+  "gold": "The Shins",
+  "pred": "The Shins",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Jesse Sandoval",
+   "Jon Sortland",
+   "The Shins",
+   "Broken Bells",
+   "Port of Morrow (album)",
+   "Halloween, Alaska",
+   "Beautiful Eulogy",
+   "Floater (band)"
+  ],
+  "supporting": [
+   "Jesse Sandoval",
+   "The Shins"
+  ],
+  "latency": 1.84
+ },
+ {
+  "id": "5a7f66f155429969796c1a33",
+  "type": "bridge",
+  "question": "What 3 countries are part of the legal name of the airline that merged with Braathens in 2004?",
+  "gold": "Denmark\u2013Norway\u2013Sweden",
+  "pred": "Denmark, Norway, Sweden",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "SAS Braathens",
+   "Scandinavian Airlines",
+   "Braathens",
+   "History of Braathens (1994\u20132004)",
+   "List of Braathens destinations",
+   "Braathens Helikopter",
+   "List of aircraft operated by Braathens",
+   "North American Institute of Aviation"
+  ],
+  "supporting": [
+   "SAS Braathens",
+   "Scandinavian Airlines"
+  ],
+  "latency": 2.46
+ },
+ {
+  "id": "5abbda84554299642a094b5b",
+  "type": "bridge",
+  "question": "What is the ratio of flow velocity past a boundary to the local speed of sound for a Saab JAS 39 Gripen?",
+  "gold": "2",
+  "pred": "Mach 2",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Mach number",
+   "Saab JAS 39 Gripen",
+   "Volvo RM12",
+   "PS-05/A",
+   "Saab 38",
+   "Industrigruppen JAS",
+   "Bombkapsel 90",
+   "Link-ZA"
+  ],
+  "supporting": [
+   "Mach number",
+   "Saab JAS 39 Gripen"
+  ],
+  "latency": 5.53
+ },
+ {
+  "id": "5abe3dc65542993f32c2a0c4",
+  "type": "bridge",
+  "question": "SWX Right Now airs on the station that broadcasts on what channel in Billings, Montana?",
+  "gold": "8",
+  "pred": "11",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "SWX Right Now",
+   "KULR-TV",
+   "KEWF",
+   "KRSQ",
+   "KBXI",
+   "KCTR-FM",
+   "KKBR",
+   "KXMD-TV"
+  ],
+  "supporting": [
+   "KULR-TV",
+   "SWX Right Now"
+  ],
+  "latency": 4.5
+ },
+ {
+  "id": "5ae489ab5542995ad6573d62",
+  "type": "bridge",
+  "question": "Which player, who also played for the New Jersey Nets and the Golden State Warriors, finished third in the league with 231 three-point field goals during the 1995-96 Atlanta Hawks season?",
+  "gold": "Mookie Blaylock",
+  "pred": "Mookie Blaylock",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Mookie Blaylock",
+   "1995\u201396 Atlanta Hawks season",
+   "1996\u201397 Orlando Magic season",
+   "Garry St. Jean",
+   "1990\u201391 Houston Rockets season",
+   "Chris Engler",
+   "George T. Johnson",
+   "Portland Trail Blazers all-time roster"
+  ],
+  "supporting": [
+   "1995\u201396 Atlanta Hawks season",
+   "Mookie Blaylock"
+  ],
+  "latency": 10.55
+ },
+ {
+  "id": "5a7e1b7155429965cec5ea6c",
+  "type": "bridge",
+  "question": "Saltillo Engine is an engine plant in Ramos Arizpe that belongs to the American subsidiary of what company?",
+  "gold": "Fiat Chrysler Automobiles N.V.",
+  "pred": "Fiat Chrysler Automobiles",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.8571428571428571,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Saltillo Engine Plant",
+   "Ramos Arizpe",
+   "Ramos Arizpe Assembly",
+   "Ramos Arizpe Municipality",
+   "Plan de Guadalupe International Airport",
+   "GM High Value engine",
+   "Chrysler",
+   "Ford Romeo Engine Plant"
+  ],
+  "supporting": [
+   "Chrysler",
+   "Saltillo Engine Plant"
+  ],
+  "latency": 6.13
+ },
+ {
+  "id": "5a8fae205542997ba9cb32ec",
+  "type": "bridge",
+  "question": " What type of television show did Dylan Everett star in, in 2015?",
+  "gold": "American-Canadian mystery-drama",
+  "pred": "mystery-drama",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Dylan Everett",
+   "Open Heart (TV series)",
+   "Wingin' It",
+   "Dean Winchester",
+   "The Roy Files",
+   "Neil Smith (writer)",
+   "Frenemies (film)",
+   "Karaoke Star Jr."
+  ],
+  "supporting": [
+   "Dylan Everett",
+   "Open Heart (TV series)"
+  ],
+  "latency": 1.52
+ },
+ {
+  "id": "5ae588cb55429960a22e0300",
+  "type": "comparison",
+  "question": "Which plant, the Chaerophyllum or the Cryptanthus, can be found in various places across the world?",
+  "gold": "Chaerophyllum",
+  "pred": "Chaerophyllum",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Cryptanthus",
+   "Chaerophyllum",
+   "Chaerophyllum elegans",
+   "Ceratozamia",
+   "Consul fabius",
+   "Calibanus",
+   "Pieris (plant)",
+   "Phlebodium aureum"
+  ],
+  "supporting": [
+   "Chaerophyllum",
+   "Cryptanthus"
+  ],
+  "latency": 3.69
+ },
+ {
+  "id": "5a75e62f5542992d0ec06013",
+  "type": "bridge",
+  "question": "Johnny Mathis: Wonderful Wonderful aired at what luxury hotel, casino and spa resort located in Atlantic City, New Jersey?",
+  "gold": "Tropicana Casino & Resort",
+  "pred": "Tropicana Hotel",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.4,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Johnny Mathis: Wonderful, Wonderful!",
+   "Tropicana Casino &amp; Resort Atlantic City",
+   "Caesars Atlantic City",
+   "Borgata",
+   "MGM Grand Atlantic City",
+   "TEN Atlantic City",
+   "The Atlantic Club Casino Hotel",
+   "Wonderful Wonderful (Johnny Mathis album)"
+  ],
+  "supporting": [
+   "Johnny Mathis: Wonderful, Wonderful!",
+   "Tropicana Casino &amp; Resort Atlantic City"
+  ],
+  "latency": 3.58
+ },
+ {
+  "id": "5ac113e2554299294b21909a",
+  "type": "bridge",
+  "question": "Who wrote the lyrics for Linda Eder's Broadway debut?",
+  "gold": "Wildhorn, Bricusse and Cuden",
+  "pred": "Frank Wildhorn, Leslie Bricusse and Steve Cuden",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.7272727272727273,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Linda Eder",
+   "In His Eyes",
+   "Jekyll &amp; Hyde (musical)",
+   "Bill Grainer",
+   "Rebecca Spencer (singer)",
+   "Cobb Energy Performing Arts Centre",
+   "Sam Levene",
+   "Anne Cochran"
+  ],
+  "supporting": [
+   "Jekyll &amp; Hyde (musical)",
+   "Linda Eder"
+  ],
+  "latency": 6.96
+ },
+ {
+  "id": "5a82fe5055429966c78a6ad3",
+  "type": "bridge",
+  "question": "The Company They Keep is a book written by Diana Pavlac Glyer, who is a professor at a university in Azusa, California, that was founded in 1899, and is under the auspices of what religion?",
+  "gold": "evangelical Christian",
+  "pred": "Evangelical Christian",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "The Company They Keep",
+   "Azusa Pacific University",
+   "John Culp",
+   "Diana Pavlac Glyer",
+   "Amir Hussain",
+   "Graham Schweig",
+   "List of breweries in California",
+   "Mary Hanford Ford"
+  ],
+  "supporting": [
+   "Azusa Pacific University",
+   "The Company They Keep"
+  ],
+  "latency": 5.52
+ },
+ {
+  "id": "5a7e05ba5542995f4f402392",
+  "type": "bridge",
+  "question": "For One Night Only was hosted by the man most well-known for hosting what show from 1962 until 1999?",
+  "gold": "The Late Late Show",
+  "pred": "The Late Late Show",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "For One Night Only (Irish TV series)",
+   "One Night Only (TV series)",
+   "Gay Byrne",
+   "Elton John One Night Only \u2013 The Greatest Hits",
+   "Johnny Mathis: Wonderful, Wonderful!",
+   "One Night (ELO Part II album)",
+   "Wonderful Wonderful (Johnny Mathis album)",
+   "A Prairie Home Companion"
+  ],
+  "supporting": [
+   "For One Night Only (Irish TV series)",
+   "Gay Byrne"
+  ],
+  "latency": 7.07
+ },
+ {
+  "id": "5a7264ed5542990c210a411a",
+  "type": "bridge",
+  "question": "What was the slogan  that came about from the idea of Lebensraum which had its most extreme form supported by the Nazi Party until the end of World War II?",
+  "gold": "Blood and soil",
+  "pred": "unknown",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Lebensraum",
+   "Blood and Soil",
+   "Betriebsobmann",
+   "Nazi Germany",
+   "Nazi Party of Costa Rica",
+   "Martin Heidegger and Nazism",
+   "Otto Strasser",
+   "Der St\u00fcrmer"
+  ],
+  "supporting": [
+   "Blood and Soil",
+   "Lebensraum"
+  ],
+  "latency": 5.32
+ },
+ {
+  "id": "5a8ed10b5542995085b374a0",
+  "type": "bridge",
+  "question": "Olivia DeJonge starred in an American horror film directed by Shyamalan called what",
+  "gold": "The Visit",
+  "pred": "The Visit",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Olivia DeJonge",
+   "The Visit (2015 American film)",
+   "Scare Campaign",
+   "The Village (2004 film)",
+   "Signs (film)",
+   "The Houses October Built",
+   "Clayton Watson",
+   "Josh Schuberth"
+  ],
+  "supporting": [
+   "Olivia DeJonge",
+   "The Visit (2015 American film)"
+  ],
+  "latency": 10.14
+ },
+ {
+  "id": "5add8f055542990dbb2f7e6d",
+  "type": "bridge",
+  "question": "Who conducted the negotiations  with the owners and the longest serving commandant of Auschwitz concentration and extermination camp?",
+  "gold": "Rudolf H\u00f6ss",
+  "pred": "Kurt Gerstein and Rudolf H\u00f6ss",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.5714285714285715,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Rudolf H\u00f6ss",
+   "Auschwitz concentration camp",
+   "SS command of Auschwitz concentration camp",
+   "Majdanek concentration camp",
+   "Gerstein Report",
+   "Monowitz concentration camp",
+   "Carl Clauberg",
+   "Birkenau (disambiguation)"
+  ],
+  "supporting": [
+   "Gerstein Report",
+   "Rudolf H\u00f6ss"
+  ],
+  "latency": 4.09
+ },
+ {
+  "id": "5a86ab7755429960ec39b6bf",
+  "type": "bridge",
+  "question": "What genre is the novel from which the fast-food restaurant specializing in seafood derives its name?",
+  "gold": "an adventure novel",
+  "pred": "Adventure",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.6666666666666666,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Long John Silver's",
+   "Nordsee",
+   "Oyster bar",
+   "The Crab Cooker",
+   "List of oyster bars",
+   "Treasure Island",
+   "Marty Belafsky",
+   "Jekyll &amp; Hyde (musical)"
+  ],
+  "supporting": [
+   "Long John Silver's",
+   "Treasure Island"
+  ],
+  "latency": 7.58
+ },
+ {
+  "id": "5a7a112a5542990783324e2b",
+  "type": "bridge",
+  "question": "What kind of musicians are Mark Gaudet and Jan Axel Blomberg?",
+  "gold": "drummer",
+  "pred": "Drummers",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Jan Axel Blomberg",
+   "Mark Gaudet",
+   "The Forsaken (album)",
+   "Steinar Sverd Johnsen",
+   "Darkness \u2192 Light",
+   "Mezzerschmitt",
+   "Elevator (band)",
+   "Torstein Ellingsen"
+  ],
+  "supporting": [
+   "Jan Axel Blomberg",
+   "Mark Gaudet"
+  ],
+  "latency": 8.52
+ },
+ {
+  "id": "5ab870ee5542990e739ec8f6",
+  "type": "bridge",
+  "question": "A Wind in the Door is part of a series written by who?",
+  "gold": "Madeleine L'Engle",
+  "pred": "Madeleine L'Engle",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "A Wind in the Door",
+   "Time Quintet",
+   "The Fortress Series",
+   "C. J. Cherryh",
+   "The Four Winds of Love"
+  ],
+  "supporting": [
+   "A Wind in the Door",
+   "Time Quintet"
+  ],
+  "latency": 0.05
+ },
+ {
+  "id": "5a8810485542997e5c09a590",
+  "type": "bridge",
+  "question": "The Airport located next to the A13 handled how many passengers in 2016 ?",
+  "gold": "1.6 million passengers",
+  "pred": "1.6 million",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.8,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "A13 motorway (Netherlands)",
+   "Exeter Airport",
+   "Heathrow Airport",
+   "Rotterdam The Hague Airport",
+   "Dublin Airport",
+   "Gatwick Airport",
+   "Chennai International Airport",
+   "Lahad Datu Airport"
+  ],
+  "supporting": [
+   "A13 motorway (Netherlands)",
+   "Rotterdam The Hague Airport"
+  ],
+  "latency": 11.48
+ },
+ {
+  "id": "5a8208ee5542990a1d231f1e",
+  "type": "bridge",
+  "question": "The town of Sinclair, West Virginia, is named after the founder of the local oil drilling company. What is on Sinclair Oil's famous logo?",
+  "gold": "dinosaur",
+  "pred": "A large green dinosaur",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.5,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Sinclair, West Virginia",
+   "Sinclair Oil Corporation",
+   "Harry Ford Sinclair",
+   "R. E. Hoy No. 1 Oil Well",
+   "Castle Sinclair Girnigoe",
+   "Fred M. Manning",
+   "Kinnaird Castle, Brechin",
+   "Dundas Castle"
+  ],
+  "supporting": [
+   "Sinclair Oil Corporation",
+   "Sinclair, West Virginia"
+  ],
+  "latency": 4.52
+ },
+ {
+  "id": "5a86399e5542994775f60733",
+  "type": "bridge",
+  "question": "Jihad: A Story of the Others is a documentary by the director who is of what descent?",
+  "gold": "Punjabi/Pashtun",
+  "pred": "Punjabi/Pashtun",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Jihad: A Story of the Others",
+   "Deeyah Khan",
+   "A Jihad for Love",
+   "Sandi Simcha DuBowski",
+   "A Sinner in Mecca",
+   "Oku people (Sierra Leone)",
+   "Amir Hussain",
+   "Maya Gallus"
+  ],
+  "supporting": [
+   "Deeyah Khan",
+   "Jihad: A Story of the Others"
+  ],
+  "latency": 2.24
+ },
+ {
+  "id": "5a78e9a2554299148911f995",
+  "type": "bridge",
+  "question": "Minor league baseball games that were played between the rivalling teams of the Sooners and the Cowboys were played at the stadium formerly known as what?",
+  "gold": "Drillers Stadium",
+  "pred": "Drillers Stadium",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Athletics Stadium",
+   "Bedlam Series",
+   "Dr Pepper Ballpark",
+   "Josh Holliday",
+   "Jack Baer",
+   "Rowdy (Dallas Cowboys)",
+   "MiLBY Awards",
+   "Cale Gundy"
+  ],
+  "supporting": [
+   "Athletics Stadium",
+   "Bedlam Series"
+  ],
+  "latency": 7.17
+ },
+ {
+  "id": "5a84995d5542997b5ce3fee4",
+  "type": "bridge",
+  "question": "Cooperative Living Organization is located in a city that is the county seat of what county in Florida?",
+  "gold": "Alachua",
+  "pred": "Alachua",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Cooperative Living Organization",
+   "Gainesville, Florida",
+   "List of counties in Florida",
+   "Tampa\u2013Hillsborough County Public Library System",
+   "Florida Senate",
+   "Florida's 16th congressional district",
+   "Mason, Michigan",
+   "ATP Flight School"
+  ],
+  "supporting": [
+   "Cooperative Living Organization",
+   "Gainesville, Florida"
+  ],
+  "latency": 6.25
+ },
+ {
+  "id": "5ab941c2554299743d22ea88",
+  "type": "bridge",
+  "question": "What is the pen name of author Carolyn Janice Cherry, who wrote the Fortress Series?",
+  "gold": "Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",
+  "pred": "C. J. Cherryh",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.33333333333333337,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "The Fortress Series",
+   "C. J. Cherryh",
+   "Carolyn Zane",
+   "Rosemary Edghill",
+   "Pen name"
+  ],
+  "supporting": [
+   "C. J. Cherryh",
+   "The Fortress Series"
+  ],
+  "latency": 0.03
+ },
+ {
+  "id": "5a8e5f1f5542995a26add4d6",
+  "type": "comparison",
+  "question": "Which dog is believed to dispel ghosts and evil spirits, Segugio Italiano or Sapsali?",
+  "gold": "Sapsali",
+  "pred": "Sapsali",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Sapsali",
+   "Segugio Italiano",
+   "Bakhmull",
+   "Kukeri",
+   "Shisa",
+   "Berger Blanc Suisse",
+   "Zips",
+   "Ottaviano de' Medici (b. 1957)"
+  ],
+  "supporting": [
+   "Sapsali",
+   "Segugio Italiano"
+  ],
+  "latency": 6.32
+ },
+ {
+  "id": "5abf1ad15542997ec76fd3c2",
+  "type": "bridge",
+  "question": "Which French aristocrat and military officer who fought in the American Revolutionary War visited this historic home located at Enfield, Halifax County, North Carolina, known as The Cellar?",
+  "gold": "Marquis de Lafayette",
+  "pred": "Marquis de Lafayette",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "The Cellar (Enfield, North Carolina)",
+   "Gilbert du Motier, Marquis de Lafayette",
+   "Bell-Sherrod House",
+   "Halifax, North Carolina",
+   "James Hogun",
+   "Enfield, North Carolina",
+   "John Hamilton (American Revolution)",
+   "Siege of Yorktown"
+  ],
+  "supporting": [
+   "Gilbert du Motier, Marquis de Lafayette",
+   "The Cellar (Enfield, North Carolina)"
+  ],
+  "latency": 2.15
+ },
+ {
+  "id": "5ae5cf625542996de7b71a22",
+  "type": "bridge",
+  "question": "What sports team included both of the brothers Case McCoy and Colt McCoy during different years?",
+  "gold": "University of Texas Longhorns",
+  "pred": "University of Texas Longhorns",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Case McCoy",
+   "Colt McCoy",
+   "David Neill",
+   "Walter Camp Award",
+   "Cale Gundy",
+   "Chris Rubio",
+   "Josh Holliday",
+   "Bob Adams (American football)"
+  ],
+  "supporting": [
+   "Case McCoy",
+   "Colt McCoy"
+  ],
+  "latency": 6.86
+ },
+ {
+  "id": "5a7c8ae855429935c91b5207",
+  "type": "bridge",
+  "question": "Which member of The New Russian School was both a doctor and a chemist besides being a composer?",
+  "gold": "Alexander Porfiryevich Borodin",
+  "pred": "Alexander Borodin",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.8,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "Alexander Borodin",
+   "The Mighty Handful",
+   "Novgorod School",
+   "Russian School Defense Staff",
+   "Moscow State University",
+   "Sergei Aleksandrovich Tokarev",
+   "Prince Andrew Romanov",
+   "Ekaterina Semenikhin"
+  ],
+  "supporting": [
+   "Alexander Borodin",
+   "The Mighty Handful"
+  ],
+  "latency": 6.65
+ },
+ {
+  "id": "5a87106555429960ec39b71f",
+  "type": "bridge",
+  "question": "Susanna Thompson appeared in the courtroom drama film Ghosts of Mississippi, directed by who?",
+  "gold": "Rob Reiner",
+  "pred": "Rob Reiner",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Ghosts of Mississippi",
+   "Susanna Thompson",
+   "Ghosts (2006 film)",
+   "Lea Thompson",
+   "Shaurya",
+   "Sleepless in Seattle",
+   "The Ballad of Jack and Rose",
+   "Laurie Metcalf"
+  ],
+  "supporting": [
+   "Ghosts of Mississippi",
+   "Susanna Thompson"
+  ],
+  "latency": 15.57
+ },
+ {
+  "id": "5a7f296f55429934daa2fd10",
+  "type": "bridge",
+  "question": "Live Wire Radio will possibly be considered as a replacement for a variety show created in what year?",
+  "gold": "1974",
+  "pred": "1974",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Live Wire Radio",
+   "Livewire",
+   "A Prairie Home Companion",
+   "Luke Burbank",
+   "Desde Gayola",
+   "Too Beautiful to Live",
+   "Jekyll &amp; Hyde (musical)",
+   "Halloween, Alaska"
+  ],
+  "supporting": [
+   "A Prairie Home Companion",
+   "Live Wire Radio"
+  ],
+  "latency": 3.89
+ },
+ {
+  "id": "5ae14b5c55429920d52343aa",
+  "type": "bridge",
+  "question": "Luke Rockhold defeated the MMA fighter who was the first to earn a win against which champion in the UFC?",
+  "gold": "Anderson Silva",
+  "pred": "Anderson Silva",
+  "model": "gemini-3.1-flash-lite",
+  "em": 1,
+  "f1": 1.0,
+  "contains": 1,
+  "recall": 1,
+  "retrieved": [
+   "Chris Weidman",
+   "Luke Rockhold",
+   "Dan Henderson",
+   "Demetrious Johnson (fighter)",
+   "Jamill Kelly",
+   "Skip Hall (MMA)",
+   "KHK MMA",
+   "Championship Fighting Alliance"
+  ],
+  "supporting": [
+   "Chris Weidman",
+   "Luke Rockhold"
+  ],
+  "latency": 2.25
+ },
+ {
+  "id": "5a88b3b4554299206df2b336",
+  "type": "comparison",
+  "question": "What type of art does The Consul and Arlecchino have in common?",
+  "gold": "music",
+  "pred": "Opera",
+  "model": "gemini-3.1-flash-lite",
+  "em": 0,
+  "f1": 0.0,
+  "contains": 0,
+  "recall": 1,
+  "retrieved": [
+   "The Consul",
+   "Arlecchino (opera)",
+   "Gianni Schicchi",
+   "O mio babbino caro",
+   "Consul fabius",
+   "Tosca (1956 film)",
+   "La Boh\u00e8me (1988 film)",
+   "Ron Bottcher"
+  ],
+  "supporting": [
+   "Arlecchino (opera)",
+   "The Consul"
+  ],
+  "latency": 3.48
+ }
+]
