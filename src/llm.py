@@ -1,7 +1,7 @@
 import litellm, hashlib, json, sqlite3, time
 from config import EMBED_MODEL
 
-db = sqlite3.connect("llm_cache.db")
+db = sqlite3.connect("llm_cache.db", check_same_thread=False)
 db.execute("CREATE TABLE IF NOT EXISTS c (k TEXT PRIMARY KEY, v TEXT)")
 
 RETRY_ERRORS = (
