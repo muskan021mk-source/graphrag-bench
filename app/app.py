@@ -1,65 +1,122 @@
-import sys
+import sys, uuid
 sys.path.insert(0, "src")
 import streamlit as st
-import streamlit.components.v1 as components
-from pyvis.network import Network
-from pipeline import add_document, answer, graph_edges
 
 st.set_page_config(page_title="GraphRAG Document Q&A", layout="wide")
 st.title("GraphRAG Document Q&A")
-st.caption("Upload a document, and ask questions whose answers are spread across it.")
+state = st.session_state
 
+try:
+    import db
+    from pipeline import add_document, delete_document, answer
+    import llm
+    llm.MAX_TRIES = 3          # show an error instead of loading forever
+except Exception as e:
+    st.error(f"The app could not start. Check that Docker (Neo4j, Qdrant) is running. Details: {e}")
+    st.stop()
+
+# ---------- login / signup ----------
+if "user" not in state:
+    tab_in, tab_up = st.tabs(["Log in", "Sign up"])
+    with tab_in, st.form("login"):
+        u = st.text_input("Email or username").strip()
+        u = u.lower() if "@" in u else u      # old usernames still work
+        p = st.text_input("Password", type="password")
+        if st.form_submit_button("Log in"):
+            if db.login(u, p):
+                state.user = u
+                st.rerun()
+            st.error("Wrong email, username or password.")
+    with tab_up, st.form("signup"):
+        u = st.text_input("Email").strip().lower()
+        p = st.text_input("Choose a password (8+ characters)", type="password")
+        if st.form_submit_button("Create account"):
+            if db.signup(u, p):
+                st.success("Account created. Now log in.")
+            else:
+                st.error("Invalid email, email already used, or password too short.")
+    st.stop()
+
+# ---------- sidebar: new chat, old chats ----------
+mine = dict(db.chats(state.user))          # only this user's chats
 with st.sidebar:
-    st.header("1. Upload")
-    f = st.file_uploader("PDF or text file", type=["pdf", "txt", "md"])
+    st.write(f"Logged in as **{state.user}**")
+    if st.button("Log out"):
+        state.clear()
+        st.rerun()
+
+    st.header("New chat")
+    f = st.file_uploader("PDF or text file", type=["pdf", "txt", "md"],
+                         key=f"up{state.get('up', 0)}")
     if f and st.button("Process document", type="primary"):
+        chat_id = uuid.uuid4().hex[:12]
         box = st.status("Processing...", expanded=True)
         try:
-            st.session_state.doc_id = add_document(f.getvalue(), f.name, log=box.write)
-            st.session_state.doc_name = f.name
-            box.update(label="Document ready", state="complete")
+            add_document(f.getvalue(), f.name, chat_id, log=box.write)
+            try:
+                db.new_chat(chat_id, state.user, f.name)
+            except Exception:
+                delete_document(chat_id)     # no orphaned data
+                raise
         except Exception as e:
             box.update(label=f"Failed: {e}", state="error")
-    st.header("2. Retrieval mode")
-    mode = st.radio("Mode", ["graph", "vector"],
-                    help="Graph = vector search plus chunks linked through shared entities. "
-                         "Vector = plain similarity search with the same number of chunks.")
-    if "doc_id" in st.session_state:
-        st.success(f"Active: {st.session_state.doc_name}")
+        else:
+            state.chat = chat_id
+            state.up = state.get("up", 0) + 1      # empties the upload box
+            st.rerun()
+
+    st.header("Your chats")
+    for cid, pdf in mine.items():
+        mark = "▶ " if cid == state.get("chat") else ""
+        if st.button(mark + pdf, key=cid):
+            state.chat = cid
+            st.rerun()
+
+    mode = st.radio("Retrieval mode", ["graph", "vector"])
+
+# ---------- the open chat ----------
+chat = state.get("chat")
+if chat not in mine:
+    st.info("Upload a document, or open one of your chats.")
+    st.stop()
+
+left, right = st.columns([4, 1])
+left.subheader(mine[chat])
+with right.popover("Delete chat"):
+    st.write("This removes the chat and its document.")
+    if st.button("Yes, delete"):
+        try:
+            delete_document(chat)
+            db.delete_chat(chat, state.user)
+        except Exception as e:
+            st.error(f"Could not delete: {e}")
+        else:
+            del state.chat
+            st.rerun()
 
 
-def draw(doc_id, chunks):
-    cids = [c["cid"] for c in chunks]
-    via = {c["cid"]: c["via"] for c in chunks}
-    net = Network(height="380px", width="100%", bgcolor="#0e1117", font_color="white")
-    for c in cids:
-        net.add_node(f"c{c}", label=f"Section {c + 1}", shape="box",
-                     color="#2e86de" if via[c] == "vector" else "#e67e22")
-    seen = set()
-    for c, ent in graph_edges(doc_id, cids):
-        if ent not in seen:
-            net.add_node(f"e{ent}", label=ent, color="#27ae60")
-            seen.add(ent)
-        net.add_edge(f"c{c}", f"e{ent}")
-    components.html(net.generate_html(), height=400)
-
-
-if "doc_id" not in st.session_state:
-    st.info("Upload and process a document in the sidebar to start.")
-else:
-    q = st.chat_input("Ask a question about your document")
-    if q:
-        st.chat_message("user").write(q)
-        with st.chat_message("assistant"):
-            with st.spinner("Searching..."):
-                ans, chunks = answer(st.session_state.doc_id, q, mode)
-            st.write(ans)
-            n_graph = sum(c["via"] != "vector" for c in chunks)
-            st.caption(f"Mode: {mode} | {len(chunks)} chunks used | "
-                       f"{n_graph} added through graph links")
+def show(role, text, sources):
+    with st.chat_message(role):
+        st.write(text)
+        if sources:
             with st.expander("Sources"):
-                for c in chunks:
+                for c in sources:
                     st.markdown(f"**Section {c['cid'] + 1}** ({c['via']})")
                     st.write(c["text"])
-            with st.expander("Graph used (blue = vector, orange = graph link, green = entity)"):
-                draw(st.session_state.doc_id, chunks)
+
+
+for role, text, sources in db.messages(chat):
+    show(role, text, sources)
+
+q = st.chat_input("Ask a question about this document")
+if q:
+    show("user", q, [])
+    try:
+        with st.spinner("Searching..."):
+            ans, chunks = answer(chat, q, mode)
+        db.add_message(chat, "user", q)          # saved only when an answer exists
+        db.add_message(chat, "assistant", ans, chunks)
+    except Exception as e:
+        st.error(f"Could not answer: {e}")
+    else:
+        show("assistant", ans, chunks)

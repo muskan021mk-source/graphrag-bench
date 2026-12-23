@@ -3,3 +3,6 @@
 llm_cache.db
 qdrant_data/
 __pycache__/
+
+app.db
+llm_cache.db

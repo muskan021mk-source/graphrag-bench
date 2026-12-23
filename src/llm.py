@@ -11,6 +11,21 @@ RETRY_ERRORS = (
     litellm.APIConnectionError,
 )
 
+MAX_TRIES = None  # None means retry forever, for benchmarks
+
+
+def retry(call):
+    tries = 0
+    while True:
+        try:
+            return call()
+        except RETRY_ERRORS as e:
+            tries += 1
+            if MAX_TRIES and tries >= MAX_TRIES:
+                raise
+            print(f"{type(e).__name__}, waiting 30 seconds...")
+            time.sleep(30)
+
 
 def _key(*parts):
     return hashlib.sha256("|".join(map(str, parts)).encode()).hexdigest()
@@ -22,20 +37,14 @@ def ask(model, prompt, max_tokens=1024):
     if row:
         return json.loads(row[0])
 
-    while True:
-        try:
-            r = litellm.completion(
-                model=model,
-                temperature=0,
-                max_tokens=max_tokens,
-                reasoning_effort="low",
-                timeout=60,
-                messages=[{"role": "user", "content": prompt}],
-            )
-            break
-        except RETRY_ERRORS as e:
-            print(f"{type(e).__name__}, waiting 30 seconds...")
-            time.sleep(30)
+    r = retry(lambda: litellm.completion(
+        model=model,
+        temperature=0,
+        max_tokens=max_tokens,
+        reasoning_effort="low",
+        timeout=60,
+        messages=[{"role": "user", "content": prompt}],
+    ))
 
     out = {"text": r.choices[0].message.content or "", "model": r.model}
     db.execute("INSERT OR REPLACE INTO c VALUES (?,?)", (k, json.dumps(out)))
@@ -57,13 +66,7 @@ def embed(texts):
     batch_size = 20
     for i in range(0, len(missing), batch_size):
         batch = missing[i:i + batch_size]
-        while True:
-            try:
-                r = litellm.embedding(model=EMBED_MODEL, input=batch, timeout=60)
-                break
-            except RETRY_ERRORS as e:
-                print(f"{type(e).__name__}, waiting 30 seconds...")
-                time.sleep(30)
+        r = retry(lambda: litellm.embedding(model=EMBED_MODEL, input=batch, timeout=60))
 
         for t, d in zip(batch, r.data):
             vecs[t] = d["embedding"]
