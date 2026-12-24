@@ -1,4 +1,4 @@
-﻿.env
+.env
 .venv/
 llm_cache.db
 qdrant_data/
@@ -6,3 +6,5 @@ __pycache__/
 
 app.db
 llm_cache.db
+node_modules/
+_backup/

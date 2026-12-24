@@ -32,17 +32,34 @@ def _hash(password, salt):
     return hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 200_000)
 
 
-def signup(email, password, name=""):
-    email = email.strip().lower()
-    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", email) or len(password) < 8:
-        return False
+def delete_user(username):
+    run("DELETE FROM chats WHERE username=?", (username,))     # messages go with them
+    run("DELETE FROM users WHERE username=?", (username,))
+
+
+def valid_email(email):
+    return len(email) <= 254 and bool(re.fullmatch(r"[^@\s,;<>]+@[^@\s,;<>]+\.[^@\s,;<>]+", email))
+
+
+def exists(username):
+    return bool(run("SELECT 1 FROM users WHERE username=?", (username,)))
+
+
+def make_password(password):
     salt = os.urandom(16)
+    return salt, _hash(password, salt)
+
+
+def create_user(email, salt, pw, name=""):
     try:
-        run("INSERT INTO users(username, salt, pw, name) VALUES(?,?,?,?)",
-            (email, salt, _hash(password, salt), name.strip()))
+        run("INSERT INTO users(username, salt, pw, name) VALUES(?,?,?,?)", (email, salt, pw, name))
         return True
     except sqlite3.IntegrityError:      # email already used
         return False
+
+
+def set_password(username, password):
+    run("UPDATE users SET salt=?, pw=? WHERE username=?", (*make_password(password), username))
 
 
 def login(username, password):

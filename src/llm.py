@@ -12,6 +12,7 @@ RETRY_ERRORS = (
 )
 
 MAX_TRIES = None  # None means retry forever, for benchmarks
+CACHE = True      # the app turns this off so document data is not saved
 
 
 def retry(call):
@@ -33,7 +34,7 @@ def _key(*parts):
 
 def ask(model, prompt, max_tokens=1024):
     k = _key("chat", model, max_tokens, "low", prompt)
-    row = db.execute("SELECT v FROM c WHERE k=?", (k,)).fetchone()
+    row = CACHE and db.execute("SELECT v FROM c WHERE k=?", (k,)).fetchone()
     if row:
         return json.loads(row[0])
 
@@ -47,15 +48,16 @@ def ask(model, prompt, max_tokens=1024):
     ))
 
     out = {"text": r.choices[0].message.content or "", "model": r.model}
-    db.execute("INSERT OR REPLACE INTO c VALUES (?,?)", (k, json.dumps(out)))
-    db.commit()
+    if CACHE:
+        db.execute("INSERT OR REPLACE INTO c VALUES (?,?)", (k, json.dumps(out)))
+        db.commit()
     return out
 
 
 def embed(texts):
     vecs, missing = {}, []
     for t in texts:
-        row = db.execute(
+        row = CACHE and db.execute(
             "SELECT v FROM c WHERE k=?", (_key("emb", EMBED_MODEL, t),)
         ).fetchone()
         if row:
@@ -70,10 +72,11 @@ def embed(texts):
 
         for t, d in zip(batch, r.data):
             vecs[t] = d["embedding"]
-            db.execute(
-                "INSERT OR REPLACE INTO c VALUES (?,?)",
-                (_key("emb", EMBED_MODEL, t), json.dumps(d["embedding"])),
-            )
+            if CACHE:
+                db.execute(
+                    "INSERT OR REPLACE INTO c VALUES (?,?)",
+                    (_key("emb", EMBED_MODEL, t), json.dumps(d["embedding"])),
+                )
         db.commit()
         print(f"Embedded {min(i + batch_size, len(missing))}/{len(missing)}")
         if len(missing) > 1:

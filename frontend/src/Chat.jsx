@@ -19,50 +19,79 @@ function toTurns(messages) {
   return turns.map((t) => ({ ...t, answers: [t.answers.find((a) => a.mode === "graph") || t.answers[0]].filter(Boolean) }));
 }
 
-export default function Chat({ chat, name, onDelete }) {
+// Kept outside the component, so a question keeps running when you open another chat.
+const jobs = {};       // chat id -> question being answered
+const failed = {};     // chat id -> question and error to show on return
+
+function startJob(chatId, question) {
+  const job = { id: crypto.randomUUID(), abort: new AbortController(), question };
+  jobs[chatId] = job;
+  delete failed[chatId];
+  job.done = api(`/chats/${chatId}/ask`, { method: "POST", signal: job.abort.signal,
+                                           body: { question, request_id: job.id } })
+    .catch((err) => { if (!job.abort.signal.aborted) failed[chatId] = { question, error: err.message }; })
+    .finally(() => { if (jobs[chatId] === job) delete jobs[chatId]; });
+  return job;
+}
+
+export default function Chat({ chat, name }) {
   const [turns, setTurns] = useState([]);
   const [question, setQuestion] = useState("");
-  const [pending, setPending] = useState("");
+  const [pending, setPending] = useState(jobs[chat.id]?.question || "");
   const [error, setError] = useState("");
-  const [confirming, setConfirming] = useState(false);
   const end = useRef(null);
   const box = useRef(null);
-  const running = useRef(null);            // the question that can be stopped
+  const alive = useRef(true);
+
+  const load = () =>
+    api(`/chats/${chat.id}/messages`)
+      .then((m) => { if (alive.current) setTurns(toTurns(m)); })
+      .catch((e) => { if (alive.current) setError(e.message); });
+
+  function showFailure() {
+    const f = failed[chat.id];
+    if (!f) return;
+    delete failed[chat.id];
+    setError(f.error);
+    setQuestion((typed) => typed || f.question);     // put it back so it can be sent again
+  }
+
+  async function follow(job) {
+    await job.done;
+    if (!alive.current || job.abort.signal.aborted) return;
+    await load();
+    if (!alive.current || jobs[chat.id]) return;
+    setPending("");
+    showFailure();
+  }
 
   useEffect(() => {
-    api(`/chats/${chat.id}/messages`).then((m) => setTurns(toTurns(m))).catch((e) => setError(e.message));
+    alive.current = true;
+    load();
+    if (jobs[chat.id]) follow(jobs[chat.id]);
+    else showFailure();
+    return () => { alive.current = false; };
   }, []);
   useEffect(() => { if (turns.length || pending) end.current?.scrollIntoView(); }, [turns, pending]);
 
-  async function ask(e) {
+  function ask(e) {
     e?.preventDefault();
     const q = question.trim();
-    if (!q || running.current) return;
-    const run = { id: crypto.randomUUID(), abort: new AbortController() };
-    running.current = run;
+    if (!q || jobs[chat.id]) return;
+    setQuestion("");                                   // empty the box as soon as it is sent
     setPending(q);
     setError("");
-    try {
-      const r = await api(`/chats/${chat.id}/ask`, { method: "POST", signal: run.abort.signal,
-                                                     body: { question: q, request_id: run.id } });
-      setTurns((t) => [...t, { question: q, answers: [r.graph] }]);
-      setQuestion("");
-    } catch (err) {
-      if (!run.abort.signal.aborted) setError(err.message);
-    }
-    if (running.current === run) {
-      running.current = null;
-      setPending("");
-    }
+    follow(startJob(chat.id, q));
   }
 
   function stop() {
-    const run = running.current;
-    if (!run) return;
-    api(`/cancel/${run.id}`, { method: "POST" }).catch(() => {});   // so it is not saved
-    run.abort.abort();
-    running.current = null;
-    setPending("");                          // the typed question stays in the box
+    const job = jobs[chat.id];
+    if (!job) return;
+    api(`/cancel/${job.id}`, { method: "POST" }).catch(() => {});   // so it is not saved
+    job.abort.abort();
+    delete jobs[chat.id];
+    setPending("");
+    setQuestion(job.question);                         // stopped: give the question back
   }
 
   const empty = !turns.length && !pending;
@@ -71,12 +100,6 @@ export default function Chat({ chat, name, onDelete }) {
     <section className="chat">
         <header>
           <strong className="clip">▤ {chat.name}</strong>
-          {confirming ? (
-            <span>
-              <button className="danger" onClick={() => onDelete(chat.id).catch((e) => setError(e.message))}>Confirm delete</button>
-              <button onClick={() => setConfirming(false)}>Keep</button>
-            </span>
-          ) : <button onClick={() => setConfirming(true)}>Delete</button>}
         </header>
 
       <div className="scroll">
@@ -109,7 +132,7 @@ export default function Chat({ chat, name, onDelete }) {
           onChange={(e) => setQuestion(e.target.value)}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) ask(e); }} />
         <div className="row">
-          <small>Graph search</small>
+          <small>Graph search reads up to 9 passages per question, so a summary of a long document covers only part of it.</small>
           {pending ? (
             <button type="button" key="stop" className="send" onClick={stop} aria-label="Stop">■</button>
           ) : (

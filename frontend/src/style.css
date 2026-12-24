@@ -78,6 +78,13 @@ summary { cursor:pointer; color:var(--soft); }
 .drop:focus-within { outline:2px solid var(--violet); outline-offset:3px; }
 .drop input { position:absolute; opacity:0; width:1px; height:1px; }
 .overlay { position:fixed; inset:0; display:grid; place-items:center; background:#17123a66; padding:20px; z-index:10; }
-.dialog { background:#fff; border-radius:22px; padding:24px; max-width:360px; text-align:center; }
-.dialog h2 { margin:0; }
-.dialog button { margin:0 4px; }
+.dialog { background:#fff; border-radius:22px; padding:28px; width:min(380px,100%); display:grid; grid-template-columns:1fr 1fr; gap:14px; text-align:center; }
+.dialog > * { grid-column:1 / -1; }
+.dialog h2, .dialog p { margin:0; }
+.dialog > button { grid-column:auto; margin:0; }
+
+.menu { position:relative; }
+.menu summary { list-style:none; cursor:pointer; width:36px; height:36px; display:grid; place-items:center; border:1px solid var(--line); border-radius:50%; background:#fff; font-size:20px; }
+.menu summary::-webkit-details-marker { display:none; }
+.menu > div { position:absolute; right:0; bottom:44px; z-index:5; width:190px; display:grid; gap:2px; padding:6px; background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:0 12px 40px #5a3fd133; }
+.menu > div button { border:0; text-align:left; margin:0; }
