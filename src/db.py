@@ -17,6 +17,9 @@ def run(sql, args=()):
 # The "username" column now holds the email for new accounts.
 run("""CREATE TABLE IF NOT EXISTS users(
        username TEXT PRIMARY KEY, salt BLOB, pw BLOB)""")
+if "name" not in [c[1] for c in run("PRAGMA table_info(users)")]:   # upgrade old databases
+    run("ALTER TABLE users ADD COLUMN name TEXT")
+
 run("""CREATE TABLE IF NOT EXISTS chats(
        id TEXT PRIMARY KEY, username TEXT, pdf TEXT,
        created TEXT DEFAULT CURRENT_TIMESTAMP)""")
@@ -29,13 +32,14 @@ def _hash(password, salt):
     return hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 200_000)
 
 
-def signup(email, password):
+def signup(email, password, name=""):
     email = email.strip().lower()
     if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", email) or len(password) < 8:
         return False
     salt = os.urandom(16)
     try:
-        run("INSERT INTO users VALUES(?,?,?)", (email, salt, _hash(password, salt)))
+        run("INSERT INTO users(username, salt, pw, name) VALUES(?,?,?,?)",
+            (email, salt, _hash(password, salt), name.strip()))
         return True
     except sqlite3.IntegrityError:      # email already used
         return False
@@ -68,3 +72,16 @@ def messages(chat_id):
 
 def delete_chat(chat_id, username):
     run("DELETE FROM chats WHERE id=? AND username=?", (chat_id, username))
+
+
+def rename_chat(chat_id, username, name):
+    run("UPDATE chats SET pdf=? WHERE id=? AND username=?", (name, chat_id, username))
+
+
+def get_name(username):
+    row = run("SELECT name FROM users WHERE username=?", (username,))
+    return (row and row[0][0]) or username.split("@")[0]
+
+
+def set_name(username, name):
+    run("UPDATE users SET name=? WHERE username=?", (name, username))
