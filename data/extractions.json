@@ -1,0 +1,4313 @@
+{
+ "Moscow State University": {
+  "entities": [
+   {
+    "name": "Moscow State University",
+    "type": "University"
+   },
+   {
+    "name": "Lomonosov Moscow State University",
+    "type": "University"
+   },
+   {
+    "name": "MSU",
+    "type": "Abbreviation"
+   },
+   {
+    "name": "\u041c\u0413\u0423",
+    "type": "Abbreviation"
+   },
+   {
+    "name": "Moscow",
+    "type": "City"
+   },
+   {
+    "name": "Russia",
+    "type": "Country"
+   },
+   {
+    "name": "January 25, 1755",
+    "type": "Date"
+   },
+   {
+    "name": "Mikhail Lomonosov",
+    "type": "Person"
+   },
+   {
+    "name": "1940",
+    "type": "Date"
+   },
+   {
+    "name": "Lomonosov University",
+    "type": "Name"
+   },
+   {
+    "name": "tallest educational building in the world",
+    "type": "Building"
+   },
+   {
+    "name": "Viktor Sadovnichiy",
+    "type": "Person"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Moscow State University",
+    "relation": "is",
+    "target": "Lomonosov Moscow State University"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "abbreviated as",
+    "target": "MSU"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "abbreviated as",
+    "target": "\u041c\u0413\u0423"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "located in",
+    "target": "Moscow"
+   },
+   {
+    "source": "Moscow",
+    "relation": "located in",
+    "target": "Russia"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "founded on",
+    "target": "January 25, 1755"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "founded by",
+    "target": "Mikhail Lomonosov"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "renamed in",
+    "target": "1940"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "known as",
+    "target": "Lomonosov University"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "houses",
+    "target": "tallest educational building in the world"
+   },
+   {
+    "source": "Lomonosov Moscow State University",
+    "relation": "rector is",
+    "target": "Viktor Sadovnichiy"
+   }
+  ]
+ },
+ "Sergei Roshchin": {
+  "entities": [
+   {
+    "name": "Sergei Roshchin",
+    "type": "Person"
+   },
+   {
+    "name": "Sergei Aleksandrovich Roshchin",
+    "type": "Person"
+   },
+   {
+    "name": "January 28, 1989",
+    "type": "Date"
+   },
+   {
+    "name": "Russian",
+    "type": "Nationality"
+   },
+   {
+    "name": "football defender",
+    "type": "Occupation"
+   },
+   {
+    "name": "FC Znamya Truda Orekhovo-Zuyevo",
+    "type": "Organization"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Roshchin",
+    "relation": "is",
+    "target": "Sergei Aleksandrovich Roshchin"
+   },
+   {
+    "source": "Sergei Aleksandrovich Roshchin",
+    "relation": "born on",
+    "target": "January 28, 1989"
+   },
+   {
+    "source": "Sergei Aleksandrovich Roshchin",
+    "relation": "is",
+    "target": "Russian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Roshchin",
+    "relation": "is a",
+    "target": "football defender"
+   },
+   {
+    "source": "Sergei Aleksandrovich Roshchin",
+    "relation": "played for",
+    "target": "FC Znamya Truda Orekhovo-Zuyevo"
+   }
+  ]
+ },
+ "Sergei Kornilenko": {
+  "entities": [
+   {
+    "name": "Sergei Kornilenko",
+    "type": "Person"
+   },
+   {
+    "name": "Sergei Aleksandrovich Kornilenko",
+    "type": "Person"
+   },
+   {
+    "name": "14 June 1983",
+    "type": "Date"
+   },
+   {
+    "name": "Belarusian",
+    "type": "Nationality"
+   },
+   {
+    "name": "footballer",
+    "type": "Profession"
+   },
+   {
+    "name": "striker",
+    "type": "Position"
+   },
+   {
+    "name": "FC Krylia Sovetov Samara",
+    "type": "Organization"
+   },
+   {
+    "name": "Russian Premier League",
+    "type": "Organization"
+   },
+   {
+    "name": "Belarus",
+    "type": "Location"
+   },
+   {
+    "name": "Belarusian",
+    "type": "Language"
+   },
+   {
+    "name": "Russian",
+    "type": "Language"
+   },
+   {
+    "name": "Syarhey Karnilenka",
+    "type": "Name Variant"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Kornilenko",
+    "relation": "full name",
+    "target": "Sergei Aleksandrovich Kornilenko"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kornilenko",
+    "relation": "born on",
+    "target": "14 June 1983"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kornilenko",
+    "relation": "is",
+    "target": "Belarusian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kornilenko",
+    "relation": "is",
+    "target": "footballer"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kornilenko",
+    "relation": "plays as",
+    "target": "striker"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kornilenko",
+    "relation": "plays for",
+    "target": "FC Krylia Sovetov Samara"
+   },
+   {
+    "source": "FC Krylia Sovetov Samara",
+    "relation": "part of",
+    "target": "Russian Premier League"
+   },
+   {
+    "source": "Belarus",
+    "relation": "official language",
+    "target": "Belarusian"
+   },
+   {
+    "source": "Belarus",
+    "relation": "official language",
+    "target": "Russian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kornilenko",
+    "relation": "alternative spelling",
+    "target": "Syarhey Karnilenka"
+   }
+  ]
+ },
+ "Sergei Chikildin": {
+  "entities": [
+   {
+    "name": "Sergei Chikildin",
+    "type": "Person"
+   },
+   {
+    "name": "Sergei Aleksandrovich Chikildin",
+    "type": "Person"
+   },
+   {
+    "name": "January 25, 1991",
+    "type": "Date"
+   },
+   {
+    "name": "Russian",
+    "type": "Nationality"
+   },
+   {
+    "name": "football goalkeeper",
+    "type": "Occupation"
+   },
+   {
+    "name": "FC Kavkaztransgaz-2005 Ryzdvyany",
+    "type": "Organization"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Chikildin",
+    "relation": "is",
+    "target": "Sergei Aleksandrovich Chikildin"
+   },
+   {
+    "source": "Sergei Aleksandrovich Chikildin",
+    "relation": "born on",
+    "target": "January 25, 1991"
+   },
+   {
+    "source": "Sergei Aleksandrovich Chikildin",
+    "relation": "is",
+    "target": "Russian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Chikildin",
+    "relation": "is",
+    "target": "football goalkeeper"
+   },
+   {
+    "source": "Sergei Aleksandrovich Chikildin",
+    "relation": "played for",
+    "target": "FC Kavkaztransgaz-2005 Ryzdvyany"
+   }
+  ]
+ },
+ "Sergei Sholokhov": {
+  "entities": [
+   {
+    "name": "Sergei Sholokhov",
+    "type": "Person"
+   },
+   {
+    "name": "Sergei Aleksandrovich Sholokhov",
+    "type": "Person"
+   },
+   {
+    "name": "September 6, 1980",
+    "type": "Date"
+   },
+   {
+    "name": "Russian",
+    "type": "Nationality"
+   },
+   {
+    "name": "professional football player",
+    "type": "Occupation"
+   },
+   {
+    "name": "August 2009",
+    "type": "Date"
+   },
+   {
+    "name": "Russian Second Division",
+    "type": "League"
+   },
+   {
+    "name": "FC Avangard Kursk",
+    "type": "Football Club"
+   },
+   {
+    "name": "2004",
+    "type": "Date"
+   },
+   {
+    "name": "Sergei Kocherga",
+    "type": "Person"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "full name",
+    "target": "Sergei Aleksandrovich Sholokhov"
+   },
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "born on",
+    "target": "September 6, 1980"
+   },
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "nationality",
+    "target": "Russian"
+   },
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "occupation",
+    "target": "professional football player"
+   },
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "plays in",
+    "target": "Russian Second Division"
+   },
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "plays for",
+    "target": "FC Avangard Kursk"
+   },
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "as of",
+    "target": "August 2009"
+   },
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "known as",
+    "target": "Sergei Kocherga"
+   },
+   {
+    "source": "Sergei Sholokhov",
+    "relation": "known as before",
+    "target": "2004"
+   }
+  ]
+ },
+ "Sergei Panchin": {
+  "entities": [
+   {
+    "name": "Sergei Panchin",
+    "type": "Person"
+   },
+   {
+    "name": "Sergei Aleksandrovich Panchin",
+    "type": "Person"
+   },
+   {
+    "name": "15 December 1993",
+    "type": "Date"
+   },
+   {
+    "name": "Russian",
+    "type": "Nationality"
+   },
+   {
+    "name": "football goalkeeper",
+    "type": "Occupation"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Panchin",
+    "relation": "is",
+    "target": "Sergei Aleksandrovich Panchin"
+   },
+   {
+    "source": "Sergei Aleksandrovich Panchin",
+    "relation": "born on",
+    "target": "15 December 1993"
+   },
+   {
+    "source": "Sergei Aleksandrovich Panchin",
+    "relation": "is",
+    "target": "Russian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Panchin",
+    "relation": "is a",
+    "target": "football goalkeeper"
+   }
+  ]
+ },
+ "Sergei Kosarev": {
+  "entities": [
+   {
+    "name": "Sergei Kosarev",
+    "type": "Person"
+   },
+   {
+    "name": "Sergei Aleksandrovich Kosarev",
+    "type": "Person"
+   },
+   {
+    "name": "January 29, 1993",
+    "type": "Date"
+   },
+   {
+    "name": "Russian",
+    "type": "Nationality"
+   },
+   {
+    "name": "football midfielder",
+    "type": "Occupation"
+   },
+   {
+    "name": "FC MITOS Novocherkassk",
+    "type": "Organization"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Kosarev",
+    "relation": "is",
+    "target": "Sergei Aleksandrovich Kosarev"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kosarev",
+    "relation": "born on",
+    "target": "January 29, 1993"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kosarev",
+    "relation": "is",
+    "target": "Russian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kosarev",
+    "relation": "is a",
+    "target": "football midfielder"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kosarev",
+    "relation": "plays for",
+    "target": "FC MITOS Novocherkassk"
+   }
+  ]
+ },
+ "Sergei Dmitrochenko": {
+  "entities": [
+   {
+    "name": "Sergei Dmitrochenko",
+    "type": "Person"
+   },
+   {
+    "name": "Sergei Aleksandrovich Dmitrochenko",
+    "type": "Person"
+   },
+   {
+    "name": "June 21, 1993",
+    "type": "Date"
+   },
+   {
+    "name": "Russian",
+    "type": "Nationality"
+   },
+   {
+    "name": "football midfielder",
+    "type": "Occupation"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Dmitrochenko",
+    "relation": "full name",
+    "target": "Sergei Aleksandrovich Dmitrochenko"
+   },
+   {
+    "source": "Sergei Aleksandrovich Dmitrochenko",
+    "relation": "born on",
+    "target": "June 21, 1993"
+   },
+   {
+    "source": "Sergei Aleksandrovich Dmitrochenko",
+    "relation": "nationality",
+    "target": "Russian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Dmitrochenko",
+    "relation": "occupation",
+    "target": "football midfielder"
+   }
+  ]
+ },
+ "Sergei Aleksandrovich Tokarev": {
+  "entities": [
+   {
+    "name": "Sergei Aleksandrovich Tokarev",
+    "type": "Person"
+   },
+   {
+    "name": "29 December 1899",
+    "type": "Date"
+   },
+   {
+    "name": "19 April 1985",
+    "type": "Date"
+   },
+   {
+    "name": "Russian",
+    "type": "Nationality"
+   },
+   {
+    "name": "scholar",
+    "type": "Profession"
+   },
+   {
+    "name": "ethnographer",
+    "type": "Profession"
+   },
+   {
+    "name": "historian",
+    "type": "Profession"
+   },
+   {
+    "name": "researcher of religious beliefs",
+    "type": "Profession"
+   },
+   {
+    "name": "doctor of historical sciences",
+    "type": "Degree/Title"
+   },
+   {
+    "name": "professor",
+    "type": "Profession"
+   },
+   {
+    "name": "Moscow State University",
+    "type": "Organization"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "born on",
+    "target": "29 December 1899"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "died on",
+    "target": "19 April 1985"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "is",
+    "target": "Russian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "is a",
+    "target": "scholar"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "is an",
+    "target": "ethnographer"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "is a",
+    "target": "historian"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "is a",
+    "target": "researcher of religious beliefs"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "holds",
+    "target": "doctor of historical sciences"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "is a",
+    "target": "professor"
+   },
+   {
+    "source": "Sergei Aleksandrovich Tokarev",
+    "relation": "professor at",
+    "target": "Moscow State University"
+   }
+  ]
+ },
+ "Sergei Aleksandrovich Kudryavtsev": {
+  "entities": [
+   {
+    "name": "Sergei Aleksandrovich Kudryavtsev",
+    "type": "Person"
+   },
+   {
+    "name": "1903",
+    "type": "Date"
+   },
+   {
+    "name": "April 25, 1938",
+    "type": "Date"
+   },
+   {
+    "name": "Ukrainian communist Soviet politician",
+    "type": "Occupation"
+   },
+   {
+    "name": "Kharkiv",
+    "type": "Location"
+   },
+   {
+    "name": "Great Purge",
+    "type": "Event"
+   },
+   {
+    "name": "October 13, 1937",
+    "type": "Date"
+   },
+   {
+    "name": "firing squad",
+    "type": "Method of execution"
+   },
+   {
+    "name": "Joseph Stalin",
+    "type": "Person"
+   },
+   {
+    "name": "1956",
+    "type": "Date"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sergei Aleksandrovich Kudryavtsev",
+    "relation": "born in",
+    "target": "1903"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kudryavtsev",
+    "relation": "died on",
+    "target": "April 25, 1938"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kudryavtsev",
+    "relation": "is a",
+    "target": "Ukrainian communist Soviet politician"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kudryavtsev",
+    "relation": "born in",
+    "target": "Kharkiv"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kudryavtsev",
+    "relation": "arrested during",
+    "target": "Great Purge"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kudryavtsev",
+    "relation": "arrested on",
+    "target": "October 13, 1937"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kudryavtsev",
+    "relation": "executed by",
+    "target": "firing squad"
+   },
+   {
+    "source": "Sergei Aleksandrovich Kudryavtsev",
+    "relation": "rehabilitated in",
+    "target": "1956"
+   },
+   {
+    "source": "Joseph Stalin",
+    "relation": "death of",
+    "target": "Joseph Stalin"
+   }
+  ]
+ },
+ "Black Book of the Admiralty": {
+  "entities": [
+   {
+    "name": "Black Book of the Admiralty",
+    "type": "Book"
+   },
+   {
+    "name": "English admiralty law",
+    "type": "Subject"
+   },
+   {
+    "name": "High Court of Admiralty",
+    "type": "Organization"
+   },
+   {
+    "name": "Rolls of Ol\u00e9ron",
+    "type": "Document"
+   },
+   {
+    "name": "c. 1160",
+    "type": "Date"
+   },
+   {
+    "name": "Eleanor of Aquitaine",
+    "type": "Person"
+   },
+   {
+    "name": "Edward I",
+    "type": "Person"
+   },
+   {
+    "name": "1272\u20131307",
+    "type": "Date"
+   },
+   {
+    "name": "Edward III",
+    "type": "Person"
+   },
+   {
+    "name": "c. 1360",
+    "type": "Date"
+   },
+   {
+    "name": "Liber memorandorum",
+    "type": "Document"
+   },
+   {
+    "name": "1338",
+    "type": "Date"
+   },
+   {
+    "name": "City of London",
+    "type": "Location"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Black Book of the Admiralty",
+    "relation": "compilation of",
+    "target": "English admiralty law"
+   },
+   {
+    "source": "Black Book of the Admiralty",
+    "relation": "includes",
+    "target": "High Court of Admiralty"
+   },
+   {
+    "source": "Black Book of the Admiralty",
+    "relation": "starts with",
+    "target": "Rolls of Ol\u00e9ron"
+   },
+   {
+    "source": "Rolls of Ol\u00e9ron",
+    "relation": "promulgated in",
+    "target": "c. 1160"
+   },
+   {
+    "source": "Rolls of Ol\u00e9ron",
+    "relation": "promulgated by",
+    "target": "Eleanor of Aquitaine"
+   },
+   {
+    "source": "High Court of Admiralty",
+    "relation": "established during reign of",
+    "target": "Edward I"
+   },
+   {
+    "source": "Edward I",
+    "relation": "reigned",
+    "target": "1272\u20131307"
+   },
+   {
+    "source": "High Court of Admiralty",
+    "relation": "established in",
+    "target": "c. 1360"
+   },
+   {
+    "source": "High Court of Admiralty",
+    "relation": "established during reign of",
+    "target": "Edward III"
+   },
+   {
+    "source": "Black Book of the Admiralty",
+    "relation": "refers to",
+    "target": "Liber memorandorum"
+   },
+   {
+    "source": "Liber memorandorum",
+    "relation": "dated",
+    "target": "1338"
+   },
+   {
+    "source": "Liber memorandorum",
+    "relation": "located in",
+    "target": "City of London"
+   }
+  ]
+ },
+ "Black Book (World War II)": {
+  "entities": [
+   {
+    "name": "Black Book (World War II)",
+    "type": "Book"
+   },
+   {
+    "name": "The Black Book: The Ruthless Murder of Jews by German-Fascist Invaders Throughout the Temporarily-Occupied Regions of the Soviet Union and in the German Nazi Death Camps established on occupied Polish soil during the War 1941\u20131945",
+    "type": "Full Title"
+   },
+   {
+    "name": "The Black Book of the Holocaust",
+    "type": "Alternative Title"
+   },
+   {
+    "name": "The Black Book",
+    "type": "Short Title"
+   },
+   {
+    "name": "\u0427\u0451\u0440\u043d\u0430\u044f \u041a\u043d\u0438\u0433\u0430",
+    "type": "Russian Title"
+   },
+   {
+    "name": "Dos shvartse bukh",
+    "type": "Yiddish Title"
+   },
+   {
+    "name": "Jewish Anti-Fascist Committee (JAC)",
+    "type": "Organization"
+   },
+   {
+    "name": "American Jewish community",
+    "type": "Group"
+   },
+   {
+    "name": "Holocaust",
+    "type": "Event"
+   },
+   {
+    "name": "World War II",
+    "type": "Event"
+   },
+   {
+    "name": "1941\u20131945",
+    "type": "Date"
+   },
+   {
+    "name": "Soviet Union",
+    "type": "Location"
+   },
+   {
+    "name": "occupied Polish soil",
+    "type": "Location"
+   },
+   {
+    "name": "Nazis",
+    "type": "Group"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Black Book (World War II)",
+    "relation": "has full title",
+    "target": "The Black Book: The Ruthless Murder of Jews by German-Fascist Invaders Throughout the Temporarily-Occupied Regions of the Soviet Union and in the German Nazi Death Camps established on occupied Polish soil during the War 1941\u20131945"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "has alternative title",
+    "target": "The Black Book of the Holocaust"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "has short title",
+    "target": "The Black Book"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "has Russian title",
+    "target": "\u0427\u0451\u0440\u043d\u0430\u044f \u041a\u043d\u0438\u0433\u0430"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "has Yiddish title",
+    "target": "Dos shvartse bukh"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "result of collaborative effort by",
+    "target": "Jewish Anti-Fascist Committee (JAC)"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "result of collaborative effort by",
+    "target": "American Jewish community"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "documents",
+    "target": "Holocaust"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "documents",
+    "target": "World War II"
+   },
+   {
+    "source": "Black Book (World War II)",
+    "relation": "covers period",
+    "target": "1941\u20131945"
+   },
+   {
+    "source": "Jewish Anti-Fascist Committee (JAC)",
+    "relation": "documented crimes in",
+    "target": "Soviet Union"
+   },
+   {
+    "source": "Jewish Anti-Fascist Committee (JAC)",
+    "relation": "documented crimes in",
+    "target": "occupied Polish soil"
+   }
+  ]
+ },
+ "Books of Clanranald": {
+  "entities": [
+   {
+    "name": "Books of Clanranald",
+    "type": "Manuscript"
+   },
+   {
+    "name": "two paper manuscripts",
+    "type": "Object"
+   },
+   {
+    "name": "early 18th century",
+    "type": "Date"
+   },
+   {
+    "name": "Classical Gaelic",
+    "type": "Language"
+   },
+   {
+    "name": "Clan Donald",
+    "type": "Clan"
+   },
+   {
+    "name": "Red Book",
+    "type": "Manuscript"
+   },
+   {
+    "name": "Black Book",
+    "type": "Manuscript"
+   },
+   {
+    "name": "South Uist",
+    "type": "Location"
+   },
+   {
+    "name": "Red Book of MacMhuirich",
+    "type": "Manuscript"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Books of Clanranald",
+    "relation": "are",
+    "target": "two paper manuscripts"
+   },
+   {
+    "source": "Books of Clanranald",
+    "relation": "date to",
+    "target": "early 18th century"
+   },
+   {
+    "source": "Books of Clanranald",
+    "relation": "written in",
+    "target": "Classical Gaelic"
+   },
+   {
+    "source": "Books of Clanranald",
+    "relation": "account of",
+    "target": "Clan Donald"
+   },
+   {
+    "source": "Books of Clanranald",
+    "relation": "referred to as",
+    "target": "Red Book"
+   },
+   {
+    "source": "Books of Clanranald",
+    "relation": "referred to as",
+    "target": "Black Book"
+   },
+   {
+    "source": "Gaelic tradition",
+    "relation": "notes",
+    "target": "Red Book of MacMhuirich"
+   },
+   {
+    "source": "Gaelic tradition",
+    "relation": "located in",
+    "target": "South Uist"
+   },
+   {
+    "source": "Red Book",
+    "relation": "may be derived from",
+    "target": "Red Book of MacMhuirich"
+   },
+   {
+    "source": "Black Book",
+    "relation": "distinguished from",
+    "target": "Red Book"
+   }
+  ]
+ },
+ "Black Book (novel)": {
+  "entities": [
+   {
+    "name": "Black Book (novel)",
+    "type": "novel"
+   },
+   {
+    "name": "Zwartboek",
+    "type": "title"
+   },
+   {
+    "name": "Dutch-language",
+    "type": "language"
+   },
+   {
+    "name": "2006",
+    "type": "date"
+   },
+   {
+    "name": "thriller",
+    "type": "genre"
+   },
+   {
+    "name": "Laurens Abbink Spaink",
+    "type": "author"
+   },
+   {
+    "name": "Black Book",
+    "type": "film"
+   },
+   {
+    "name": "Rachel Stein",
+    "type": "character"
+   },
+   {
+    "name": "Jewish woman",
+    "type": "character description"
+   },
+   {
+    "name": "Second World War",
+    "type": "event"
+   },
+   {
+    "name": "Paul Verhoeven",
+    "type": "person"
+   },
+   {
+    "name": "Gerard Soeteman",
+    "type": "person"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Black Book (novel)",
+    "relation": "also known as",
+    "target": "Zwartboek"
+   },
+   {
+    "source": "Black Book (novel)",
+    "relation": "written in",
+    "target": "Dutch-language"
+   },
+   {
+    "source": "Black Book (novel)",
+    "relation": "published in",
+    "target": "2006"
+   },
+   {
+    "source": "Black Book (novel)",
+    "relation": "genre",
+    "target": "thriller"
+   },
+   {
+    "source": "Black Book (novel)",
+    "relation": "written by",
+    "target": "Laurens Abbink Spaink"
+   },
+   {
+    "source": "Black Book (novel)",
+    "relation": "novelization of",
+    "target": "Black Book"
+   },
+   {
+    "source": "Black Book",
+    "relation": "released in",
+    "target": "2006"
+   },
+   {
+    "source": "Black Book (novel)",
+    "relation": "features",
+    "target": "Rachel Stein"
+   },
+   {
+    "source": "Rachel Stein",
+    "relation": "is a",
+    "target": "Jewish woman"
+   },
+   {
+    "source": "Rachel Stein",
+    "relation": "struggled during",
+    "target": "Second World War"
+   },
+   {
+    "source": "Black Book (novel)",
+    "relation": "has afterword by",
+    "target": "Paul Verhoeven"
+   },
+   {
+    "source": "Black Book (novel)",
+    "relation": "has afterword by",
+    "target": "Gerard Soeteman"
+   }
+  ]
+ },
+ "Black Book (non-standard disc format)": {
+  "entities": [
+   {
+    "name": "Black Book (non-standard disc format)",
+    "type": "Concept"
+   },
+   {
+    "name": "Black Book",
+    "type": "Concept"
+   },
+   {
+    "name": "optical disc (OD) formats",
+    "type": "Category"
+   },
+   {
+    "name": "CD",
+    "type": "Standard"
+   },
+   {
+    "name": "DVD",
+    "type": "Standard"
+   },
+   {
+    "name": "HD DVD",
+    "type": "Standard"
+   },
+   {
+    "name": "Blu-ray Discs",
+    "type": "Standard"
+   },
+   {
+    "name": "video games",
+    "type": "Application"
+   },
+   {
+    "name": "Digital Rights Management",
+    "type": "Application"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Black Book (non-standard disc format)",
+    "relation": "is",
+    "target": "Black Book"
+   },
+   {
+    "source": "Black Book",
+    "relation": "is a type of",
+    "target": "optical disc (OD) formats"
+   },
+   {
+    "source": "Black Book",
+    "relation": "defies",
+    "target": "CD"
+   },
+   {
+    "source": "Black Book",
+    "relation": "defies",
+    "target": "DVD"
+   },
+   {
+    "source": "Black Book",
+    "relation": "defies",
+    "target": "HD DVD"
+   },
+   {
+    "source": "Black Book",
+    "relation": "defies",
+    "target": "Blu-ray Discs"
+   },
+   {
+    "source": "Black Book",
+    "relation": "used for",
+    "target": "video games"
+   },
+   {
+    "source": "Black Book",
+    "relation": "used for",
+    "target": "Digital Rights Management"
+   }
+  ]
+ },
+ "Le Livre noir du capitalisme": {
+  "entities": [
+   {
+    "name": "Le Livre noir du capitalisme",
+    "type": "Book"
+   },
+   {
+    "name": "1998",
+    "type": "Date"
+   },
+   {
+    "name": "French",
+    "type": "Language/Nationality"
+   },
+   {
+    "name": "The Black Book of Communism",
+    "type": "Book"
+   },
+   {
+    "name": "African slave trade",
+    "type": "Topic"
+   },
+   {
+    "name": "globalization",
+    "type": "Topic"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Le Livre noir du capitalisme",
+    "relation": "published in",
+    "target": "1998"
+   },
+   {
+    "source": "Le Livre noir du capitalisme",
+    "relation": "is a",
+    "target": "French book"
+   },
+   {
+    "source": "Le Livre noir du capitalisme",
+    "relation": "published in reaction to",
+    "target": "The Black Book of Communism"
+   },
+   {
+    "source": "Le Livre noir du capitalisme",
+    "relation": "covers",
+    "target": "African slave trade"
+   },
+   {
+    "source": "Le Livre noir du capitalisme",
+    "relation": "covers",
+    "target": "globalization"
+   }
+  ]
+ },
+ "Black Book (film)": {
+  "entities": [
+   {
+    "name": "Black Book (film)",
+    "type": "Film"
+   },
+   {
+    "name": "Zwartboek",
+    "type": "Title"
+   },
+   {
+    "name": "2006",
+    "type": "Date"
+   },
+   {
+    "name": "Dutch",
+    "type": "Nationality"
+   },
+   {
+    "name": "thriller",
+    "type": "Genre"
+   },
+   {
+    "name": "Paul Verhoeven",
+    "type": "Person"
+   },
+   {
+    "name": "Carice van Houten",
+    "type": "Person"
+   },
+   {
+    "name": "Sebastian Koch",
+    "type": "Person"
+   },
+   {
+    "name": "Thom Hoffman",
+    "type": "Person"
+   },
+   {
+    "name": "Halina Reijn",
+    "type": "Person"
+   },
+   {
+    "name": "Netherlands",
+    "type": "Location"
+   },
+   {
+    "name": "World War II",
+    "type": "Event"
+   },
+   {
+    "name": "1 September 2006",
+    "type": "Date"
+   },
+   {
+    "name": "Venice Film Festival",
+    "type": "Event"
+   },
+   {
+    "name": "14 September 2006",
+    "type": "Date"
+   },
+   {
+    "name": "The Fourth Man",
+    "type": "Film"
+   },
+   {
+    "name": "1983",
+    "type": "Date"
+   },
+   {
+    "name": "United States",
+    "type": "Location"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Black Book (film)",
+    "relation": "also known as",
+    "target": "Zwartboek"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "released in",
+    "target": "2006"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "is a",
+    "target": "Dutch"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "is a",
+    "target": "thriller"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "directed by",
+    "target": "Paul Verhoeven"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "co-written by",
+    "target": "Paul Verhoeven"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "stars",
+    "target": "Carice van Houten"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "stars",
+    "target": "Sebastian Koch"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "stars",
+    "target": "Thom Hoffman"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "stars",
+    "target": "Halina Reijn"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "set in",
+    "target": "Netherlands"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "set during",
+    "target": "World War II"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "world premiere on",
+    "target": "1 September 2006"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "premiered at",
+    "target": "Venice Film Festival"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "public release on",
+    "target": "14 September 2006"
+   },
+   {
+    "source": "Black Book (film)",
+    "relation": "public release in",
+    "target": "Netherlands"
+   },
+   {
+    "source": "Paul Verhoeven",
+    "relation": "directed",
+    "target": "The Fourth Man"
+   },
+   {
+    "source": "The Fourth Man",
+    "relation": "made in",
+    "target": "1983"
+   },
+   {
+    "source": "Paul Verhoeven",
+    "relation": "moved to",
+    "target": "United States"
+   }
+  ]
+ },
+ "Yazidi Book of Revelation": {
+  "entities": [
+   {
+    "name": "Yazidi Book of Revelation",
+    "type": "Book"
+   },
+   {
+    "name": "Kit\u00eaba Cilwe",
+    "type": "Name"
+   },
+   {
+    "name": "Kitab Al Jilwah",
+    "type": "Name"
+   },
+   {
+    "name": "Yazidi religion",
+    "type": "Religion"
+   },
+   {
+    "name": "Kurmanji dialect",
+    "type": "Language"
+   },
+   {
+    "name": "Northern Kurdish language",
+    "type": "Language"
+   },
+   {
+    "name": "Yazidi Black Book",
+    "type": "Book"
+   },
+   {
+    "name": "Mishefa Re\u015f",
+    "type": "Name"
+   },
+   {
+    "name": "Ba'idn",
+    "type": "Location"
+   },
+   {
+    "name": "Qasr 'tzz at-Din",
+    "type": "Location"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Yazidi Book of Revelation",
+    "relation": "also known as",
+    "target": "Kit\u00eaba Cilwe"
+   },
+   {
+    "source": "Yazidi Book of Revelation",
+    "relation": "also known as",
+    "target": "Kitab Al Jilwah"
+   },
+   {
+    "source": "Yazidi Book of Revelation",
+    "relation": "about",
+    "target": "Yazidi religion"
+   },
+   {
+    "source": "Yazidi Book of Revelation",
+    "relation": "written in",
+    "target": "Kurmanji dialect"
+   },
+   {
+    "source": "Kurmanji dialect",
+    "relation": "part of",
+    "target": "Northern Kurdish language"
+   },
+   {
+    "source": "Yazidi Book of Revelation",
+    "relation": "related to",
+    "target": "Yazidi Black Book"
+   },
+   {
+    "source": "Yazidi Black Book",
+    "relation": "also known as",
+    "target": "Mishefa Re\u015f"
+   },
+   {
+    "source": "Yazidi Black Book",
+    "relation": "about",
+    "target": "Yazidi religion"
+   },
+   {
+    "source": "Yazidi Book of Revelation",
+    "relation": "kept in",
+    "target": "Ba'idn"
+   },
+   {
+    "source": "Yazidi Black Book",
+    "relation": "kept in",
+    "target": "Qasr 'tzz at-Din"
+   }
+  ]
+ },
+ "Halina Reijn": {
+  "entities": [
+   {
+    "name": "Halina Reijn",
+    "type": "Person"
+   },
+   {
+    "name": "10 November 1975",
+    "type": "Date"
+   },
+   {
+    "name": "Dutch",
+    "type": "Nationality"
+   },
+   {
+    "name": "actress",
+    "type": "Profession"
+   },
+   {
+    "name": "writer",
+    "type": "Profession"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Halina Reijn",
+    "relation": "born on",
+    "target": "10 November 1975"
+   },
+   {
+    "source": "Halina Reijn",
+    "relation": "nationality",
+    "target": "Dutch"
+   },
+   {
+    "source": "Halina Reijn",
+    "relation": "is an",
+    "target": "actress"
+   },
+   {
+    "source": "Halina Reijn",
+    "relation": "is a",
+    "target": "writer"
+   }
+  ]
+ },
+ "Neil Smith (writer)": {
+  "entities": [
+   {
+    "name": "Neil Smith (writer)",
+    "type": "Person"
+   },
+   {
+    "name": "Montreal",
+    "type": "Location"
+   },
+   {
+    "name": "Boo",
+    "type": "Book"
+   },
+   {
+    "name": "May 2015",
+    "type": "Date"
+   },
+   {
+    "name": "Random House",
+    "type": "Publisher"
+   },
+   {
+    "name": "America",
+    "type": "Location"
+   },
+   {
+    "name": "Britain",
+    "type": "Location"
+   },
+   {
+    "name": "Canada",
+    "type": "Location"
+   },
+   {
+    "name": "Oliver Dalrymple",
+    "type": "Character"
+   },
+   {
+    "name": "13-year-olds",
+    "type": "Age Group"
+   },
+   {
+    "name": "English",
+    "type": "Language"
+   },
+   {
+    "name": "traditional Chinese",
+    "type": "Language"
+   },
+   {
+    "name": "Czech",
+    "type": "Language"
+   },
+   {
+    "name": "Dutch",
+    "type": "Language"
+   },
+   {
+    "name": "French",
+    "type": "Language"
+   },
+   {
+    "name": "German",
+    "type": "Language"
+   },
+   {
+    "name": "Portuguese",
+    "type": "Language"
+   },
+   {
+    "name": "Publishers Weekly",
+    "type": "Publication"
+   },
+   {
+    "name": "Booklist",
+    "type": "Publication"
+   },
+   {
+    "name": "Quill & Quire",
+    "type": "Publication"
+   },
+   {
+    "name": "Hugh MacLennan Prize for Fiction",
+    "type": "Award"
+   },
+   {
+    "name": "Sunburst Award",
+    "type": "Award"
+   },
+   {
+    "name": "Alex Award",
+    "type": "Award"
+   },
+   {
+    "name": "Canadian Library Association Young Adult Book Award",
+    "type": "Award"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Neil Smith (writer)",
+    "relation": "lives in",
+    "target": "Montreal"
+   },
+   {
+    "source": "Neil Smith (writer)",
+    "relation": "born in",
+    "target": "Montreal"
+   },
+   {
+    "source": "Neil Smith (writer)",
+    "relation": "wrote",
+    "target": "Boo"
+   },
+   {
+    "source": "Boo",
+    "relation": "published in",
+    "target": "May 2015"
+   },
+   {
+    "source": "Boo",
+    "relation": "published by",
+    "target": "Random House"
+   },
+   {
+    "source": "Random House",
+    "relation": "imprints in",
+    "target": "America"
+   },
+   {
+    "source": "Random House",
+    "relation": "imprints in",
+    "target": "Britain"
+   },
+   {
+    "source": "Random House",
+    "relation": "imprints in",
+    "target": "Canada"
+   },
+   {
+    "source": "Boo",
+    "relation": "narrated by",
+    "target": "Oliver Dalrymple"
+   },
+   {
+    "source": "Oliver Dalrymple",
+    "relation": "is a",
+    "target": "13-year-olds"
+   },
+   {
+    "source": "Boo",
+    "relation": "published in",
+    "target": "English"
+   },
+   {
+    "source": "Boo",
+    "relation": "published in",
+    "target": "traditional Chinese"
+   },
+   {
+    "source": "Boo",
+    "relation": "published in",
+    "target": "Czech"
+   },
+   {
+    "source": "Boo",
+    "relation": "published in",
+    "target": "Dutch"
+   },
+   {
+    "source": "Boo",
+    "relation": "published in",
+    "target": "French"
+   },
+   {
+    "source": "Boo",
+    "relation": "published in",
+    "target": "German"
+   },
+   {
+    "source": "Boo",
+    "relation": "published in",
+    "target": "Portuguese"
+   },
+   {
+    "source": "Publishers Weekly",
+    "relation": "reviewed",
+    "target": "Boo"
+   },
+   {
+    "source": "Booklist",
+    "relation": "reviewed",
+    "target": "Boo"
+   },
+   {
+    "source": "Quill & Quire",
+    "relation": "reviewed",
+    "target": "Boo"
+   },
+   {
+    "source": "Boo",
+    "relation": "won",
+    "target": "Hugh MacLennan Prize for Fiction"
+   },
+   {
+    "source": "Boo",
+    "relation": "nominated for",
+    "target": "Sunburst Award"
+   },
+   {
+    "source": "Boo",
+    "relation": "nominated for",
+    "target": "Alex Award"
+   },
+   {
+    "source": "Boo",
+    "relation": "nominated for",
+    "target": "Canadian Library Association Young Adult Book Award"
+   }
+  ]
+ },
+ "American Beauty (1927 film)": {
+  "entities": [
+   {
+    "name": "American Beauty (1927 film)",
+    "type": "Film"
+   },
+   {
+    "name": "1927",
+    "type": "Date"
+   },
+   {
+    "name": "American",
+    "type": "Nationality"
+   },
+   {
+    "name": "silent film",
+    "type": "Genre"
+   },
+   {
+    "name": "romantic drama",
+    "type": "Genre"
+   },
+   {
+    "name": "First National Pictures",
+    "type": "Production Company"
+   },
+   {
+    "name": "Richard Wallace",
+    "type": "Person"
+   },
+   {
+    "name": "Billie Dove",
+    "type": "Person"
+   },
+   {
+    "name": "American Beauty",
+    "type": "Short Story"
+   },
+   {
+    "name": "Wallace Irwin",
+    "type": "Person"
+   },
+   {
+    "name": "Walter McGrail",
+    "type": "Person"
+   },
+   {
+    "name": "Margaret Livingston",
+    "type": "Person"
+   }
+  ],
+  "relations": [
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "released in",
+    "target": "1927"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "is",
+    "target": "American"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "is",
+    "target": "silent film"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "is",
+    "target": "romantic drama"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "produced by",
+    "target": "First National Pictures"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "distributed by",
+    "target": "First National Pictures"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "directed by",
+    "target": "Richard Wallace"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "starred",
+    "target": "Billie Dove"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "based on",
+    "target": "American Beauty"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "written by",
+    "target": "Wallace Irwin"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "supported by",
+    "target": "Walter McGrail"
+   },
+   {
+    "source": "American Beauty (1927 film)",
+    "relation": "supported by",
+    "target": "Margaret Livingston"
+   }
+  ]
+ },
+ "Miss American Beauty 1963": {
+  "entities": [
+   {
+    "name": "Miss American Beauty 1963",
+    "type": "Pageant"
+   },
+   {
+    "name": "Miss American Beauty",
+    "type": "Pageant"
+   },
+   {
+    "name": "Miss International",
+    "type": "Pageant"
+   },
+   {
+    "name": "USA",
+    "type": "Country"
+   },
+   {
+    "name": "1963",
+    "type": "Date"
+   },
+   {
+    "name": "1967",
+    "type": "Date"
+   },
+   {
+    "name": "2003",
+    "type": "Date"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Miss American Beauty 1963",
+    "relation": "is edition of",
+    "target": "Miss American Beauty"
+   },
+   {
+    "source": "Miss American Beauty",
+    "relation": "selects representative for",
+    "target": "Miss International"
+   },
+   {
+    "source": "Miss American Beauty",
+    "relation": "held from",
+    "target": "1963"
+   },
+   {
+    "source": "Miss American Beauty",
+    "relation": "held until",
+    "target": "1967"
+   },
+   {
+    "source": "Miss American Beauty",
+    "relation": "used until",
+    "target": "2003"
+   },
+   {
+    "source": "Miss American Beauty",
+    "relation": "selects representative for",
+    "target": "USA"
+   }
+  ]
+ },
+ "Coty, Inc.": {
+  "entities": [
+   {
+    "name": "Coty, Inc.",
+    "type": "Company"
+   },
+   {
+    "name": "North American",
+    "type": "Region"
+   },
+   {
+    "name": "beauty products",
+    "type": "Product Category"
+   },
+   {
+    "name": "New York",
+    "type": "Location"
+   },
+   {
+    "name": "Paris, France",
+    "type": "Location"
+   },
+   {
+    "name": "Fran\u00e7ois Coty",
+    "type": "Person"
+   },
+   {
+    "name": "1904",
+    "type": "Date"
+   },
+   {
+    "name": "fragrances",
+    "type": "Product"
+   },
+   {
+    "name": "colour cosmetics",
+    "type": "Product"
+   },
+   {
+    "name": "skin and body care products",
+    "type": "Product"
+   },
+   {
+    "name": "Calvin Klein",
+    "type": "Brand"
+   },
+   {
+    "name": "Chloe",
+    "type": "Brand"
+   },
+   {
+    "name": "Davidoff",
+    "type": "Brand"
+   },
+   {
+    "name": "y",
+    "type": "Brand"
+   },
+   {
+    "name": "Marc Jacobs",
+    "type": "Brand"
+   },
+   {
+    "name": "Philosophy",
+    "type": "Brand"
+   },
+   {
+    "name": "Adidas",
+    "type": "Brand"
+   },
+   {
+    "name": "Playboy",
+    "type": "Brand"
+   },
+   {
+    "name": "OPI Products",
+    "type": "Brand"
+   },
+   {
+    "name": "Rimmel London",
+    "type": "Brand"
+   },
+   {
+    "name": "Max Factor",
+    "type": "Brand"
+   },
+   {
+    "name": "Sally Hansen",
+    "type": "Brand"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Coty, Inc.",
+    "relation": "is a",
+    "target": "North American beauty products manufacturer"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "based in",
+    "target": "New York"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "founded in",
+    "target": "Paris, France"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "founded by",
+    "target": "Fran\u00e7ois Coty"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "founded in",
+    "target": "1904"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "produces",
+    "target": "fragrances"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "produces",
+    "target": "colour cosmetics"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "produces",
+    "target": "skin and body care products"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Calvin Klein"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Chloe"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Davidoff"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "y"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Marc Jacobs"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Philosophy"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Adidas"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Playboy"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "OPI Products"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Rimmel London"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Max Factor"
+   },
+   {
+    "source": "Coty, Inc.",
+    "relation": "owns",
+    "target": "Sally Hansen"
+   }
+  ]
+ },
+ "La Belle Am\u00e9ricaine": {
+  "entities": [
+   {
+    "name": "La Belle Am\u00e9ricaine",
+    "type": "Film"
+   },
+   {
+    "name": "The American Beauty",
+    "type": "Title"
+   },
+   {
+    "name": "1961",
+    "type": "Date"
+   },
+   {
+    "name": "French",
+    "type": "Nationality"
+   },
+   {
+    "name": "comedy",
+    "type": "Genre"
+   },
+   {
+    "name": "Robert Dh\u00e9ry",
+    "type": "Person"
+   },
+   {
+    "name": "Alfred Adam",
+    "type": "Person"
+   },
+   {
+    "name": "Louis de Fun\u00e8s",
+    "type": "Person"
+   },
+   {
+    "name": "La bella americana",
+    "type": "Title"
+   },
+   {
+    "name": "Italy",
+    "type": "Location"
+   },
+   {
+    "name": "Der tolle Amerikaner",
+    "type": "Title"
+   },
+   {
+    "name": "West Germany",
+    "type": "Location"
+   }
+  ],
+  "relations": [
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "also known as",
+    "target": "The American Beauty"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "released in",
+    "target": "1961"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "is a",
+    "target": "French"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "is a",
+    "target": "comedy"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "directed by",
+    "target": "Robert Dh\u00e9ry"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "written by",
+    "target": "Alfred Adam"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "starring",
+    "target": "Alfred Adam"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "starring",
+    "target": "Louis de Fun\u00e8s"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "known as",
+    "target": "La bella americana"
+   },
+   {
+    "source": "La bella americana",
+    "relation": "used in",
+    "target": "Italy"
+   },
+   {
+    "source": "La Belle Am\u00e9ricaine",
+    "relation": "known as",
+    "target": "Der tolle Amerikaner"
+   },
+   {
+    "source": "Der tolle Amerikaner",
+    "relation": "used in",
+    "target": "West Germany"
+   }
+  ]
+ },
+ "List of accolades received by American Beauty": {
+  "entities": [
+   {
+    "name": "American Beauty",
+    "type": "Film"
+   },
+   {
+    "name": "1999",
+    "type": "Date"
+   },
+   {
+    "name": "American",
+    "type": "Nationality"
+   },
+   {
+    "name": "drama",
+    "type": "Genre"
+   },
+   {
+    "name": "Sam Mendes",
+    "type": "Person"
+   },
+   {
+    "name": "Alan Ball",
+    "type": "Person"
+   },
+   {
+    "name": "Kevin Spacey",
+    "type": "Person"
+   },
+   {
+    "name": "Lester Burnham",
+    "type": "Character"
+   },
+   {
+    "name": "North America",
+    "type": "Location"
+   },
+   {
+    "name": "September 15, 1999",
+    "type": "Date"
+   },
+   {
+    "name": "$350 million",
+    "type": "Number"
+   },
+   {
+    "name": "1999 Academy Awards",
+    "type": "Event"
+   },
+   {
+    "name": "Best Picture",
+    "type": "Award"
+   },
+   {
+    "name": "Best Director",
+    "type": "Award"
+   },
+   {
+    "name": "Best Actor",
+    "type": "Award"
+   },
+   {
+    "name": "Best Original Screenplay",
+    "type": "Award"
+   },
+   {
+    "name": "Best Cinematography",
+    "type": "Award"
+   },
+   {
+    "name": "Conrad Hall",
+    "type": "Person"
+   }
+  ],
+  "relations": [
+   {
+    "source": "American Beauty",
+    "relation": "released in",
+    "target": "1999"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "is",
+    "target": "American"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "is",
+    "target": "drama"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "directed by",
+    "target": "Sam Mendes"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "written by",
+    "target": "Alan Ball"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "stars",
+    "target": "Kevin Spacey"
+   },
+   {
+    "source": "Kevin Spacey",
+    "relation": "plays",
+    "target": "Lester Burnham"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "released in",
+    "target": "North America"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "released on",
+    "target": "September 15, 1999"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "grossed",
+    "target": "$350 million"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "won at",
+    "target": "1999 Academy Awards"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "won",
+    "target": "Best Picture"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "won",
+    "target": "Best Director"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "won",
+    "target": "Best Actor"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "won",
+    "target": "Best Original Screenplay"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "won",
+    "target": "Best Cinematography"
+   },
+   {
+    "source": "Best Actor",
+    "relation": "awarded to",
+    "target": "Kevin Spacey"
+   },
+   {
+    "source": "Best Cinematography",
+    "relation": "awarded to",
+    "target": "Conrad Hall"
+   }
+  ]
+ },
+ "American Beauty/American Psycho Tour": {
+  "entities": [
+   {
+    "name": "American Beauty/American Psycho Tour",
+    "type": "Concert Tour"
+   },
+   {
+    "name": "Fall Out Boy",
+    "type": "Band"
+   },
+   {
+    "name": "American Beauty/American Psycho",
+    "type": "Album"
+   },
+   {
+    "name": "2015",
+    "type": "Date"
+   },
+   {
+    "name": "North America",
+    "type": "Location"
+   },
+   {
+    "name": "Europe",
+    "type": "Location"
+   },
+   {
+    "name": "Wiz Khalifa",
+    "type": "Rapper"
+   },
+   {
+    "name": "The Boys of Zummer",
+    "type": "Concert Tour Leg"
+   },
+   {
+    "name": "fifty-ninth",
+    "type": "Rank"
+   },
+   {
+    "name": "Pollstar's Year End Top 200 North American Tours of 2015",
+    "type": "Chart"
+   },
+   {
+    "name": "$18.2 million",
+    "type": "Revenue"
+   }
+  ],
+  "relations": [
+   {
+    "source": "American Beauty/American Psycho Tour",
+    "relation": "performed by",
+    "target": "Fall Out Boy"
+   },
+   {
+    "source": "American Beauty/American Psycho Tour",
+    "relation": "supports",
+    "target": "American Beauty/American Psycho"
+   },
+   {
+    "source": "American Beauty/American Psycho",
+    "relation": "released in",
+    "target": "2015"
+   },
+   {
+    "source": "American Beauty/American Psycho Tour",
+    "relation": "visited",
+    "target": "North America"
+   },
+   {
+    "source": "American Beauty/American Psycho Tour",
+    "relation": "visited",
+    "target": "Europe"
+   },
+   {
+    "source": "American Beauty/American Psycho Tour",
+    "relation": "occurred in",
+    "target": "2015"
+   },
+   {
+    "source": "The Boys of Zummer",
+    "relation": "co-headlined by",
+    "target": "Wiz Khalifa"
+   },
+   {
+    "source": "The Boys of Zummer",
+    "relation": "part of",
+    "target": "American Beauty/American Psycho Tour"
+   },
+   {
+    "source": "The Boys of Zummer",
+    "relation": "ranked",
+    "target": "fifty-ninth"
+   },
+   {
+    "source": "The Boys of Zummer",
+    "relation": "ranked on",
+    "target": "Pollstar's Year End Top 200 North American Tours of 2015"
+   },
+   {
+    "source": "The Boys of Zummer",
+    "relation": "grossed",
+    "target": "$18.2 million"
+   }
+  ]
+ },
+ "The Kids Aren't Alright (Fall Out Boy song)": {
+  "entities": [
+   {
+    "name": "The Kids Aren't Alright",
+    "type": "Song"
+   },
+   {
+    "name": "Fall Out Boy",
+    "type": "Band"
+   },
+   {
+    "name": "American rock band",
+    "type": "Genre/Description"
+   },
+   {
+    "name": "December 15, 2014",
+    "type": "Date"
+   },
+   {
+    "name": "first promotional single",
+    "type": "Release Type"
+   },
+   {
+    "name": "third release",
+    "type": "Release Order"
+   },
+   {
+    "name": "American Beauty/American Psycho",
+    "type": "Album"
+   },
+   {
+    "name": "sixth studio album",
+    "type": "Album Description"
+   },
+   {
+    "name": "digital download",
+    "type": "Format"
+   },
+   {
+    "name": "Pete Wentz",
+    "type": "Person"
+   },
+   {
+    "name": "Patrick",
+    "type": "Person"
+   }
+  ],
+  "relations": [
+   {
+    "source": "The Kids Aren't Alright",
+    "relation": "song by",
+    "target": "Fall Out Boy"
+   },
+   {
+    "source": "Fall Out Boy",
+    "relation": "is",
+    "target": "American rock band"
+   },
+   {
+    "source": "The Kids Aren't Alright",
+    "relation": "released on",
+    "target": "December 15, 2014"
+   },
+   {
+    "source": "The Kids Aren't Alright",
+    "relation": "is",
+    "target": "first promotional single"
+   },
+   {
+    "source": "The Kids Aren't Alright",
+    "relation": "is",
+    "target": "third release"
+   },
+   {
+    "source": "The Kids Aren't Alright",
+    "relation": "from",
+    "target": "American Beauty/American Psycho"
+   },
+   {
+    "source": "American Beauty/American Psycho",
+    "relation": "is",
+    "target": "sixth studio album"
+   },
+   {
+    "source": "The Kids Aren't Alright",
+    "relation": "released as",
+    "target": "digital download"
+   },
+   {
+    "source": "Pete Wentz",
+    "relation": "member of",
+    "target": "Fall Out Boy"
+   },
+   {
+    "source": "Patrick",
+    "relation": "member of",
+    "target": "Fall Out Boy"
+   },
+   {
+    "source": "Patrick",
+    "relation": "praised",
+    "target": "The Kids Aren't Alright"
+   }
+  ]
+ },
+ "Christopher Greenbury": {
+  "entities": [
+   {
+    "name": "Christopher Greenbury",
+    "type": "Person"
+   },
+   {
+    "name": "September 24, 1951",
+    "type": "Date"
+   },
+   {
+    "name": "January 4, 2007",
+    "type": "Date"
+   },
+   {
+    "name": "British",
+    "type": "Nationality"
+   },
+   {
+    "name": "film editor",
+    "type": "Profession"
+   },
+   {
+    "name": "1979",
+    "type": "Date"
+   },
+   {
+    "name": "The Muppet Movie",
+    "type": "Film"
+   },
+   {
+    "name": "Tariq Anwar",
+    "type": "Person"
+   },
+   {
+    "name": "BAFTA Award for Best Editing",
+    "type": "Award"
+   },
+   {
+    "name": "American Beauty",
+    "type": "Film"
+   },
+   {
+    "name": "1999",
+    "type": "Date"
+   },
+   {
+    "name": "Academy Award for Best Film Editing",
+    "type": "Award"
+   },
+   {
+    "name": "Farrelly brothers",
+    "type": "Person"
+   },
+   {
+    "name": "1994",
+    "type": "Date"
+   },
+   {
+    "name": "Dumb and Dumber",
+    "type": "Film"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Christopher Greenbury",
+    "relation": "born on",
+    "target": "September 24, 1951"
+   },
+   {
+    "source": "Christopher Greenbury",
+    "relation": "died on",
+    "target": "January 4, 2007"
+   },
+   {
+    "source": "Christopher Greenbury",
+    "relation": "nationality",
+    "target": "British"
+   },
+   {
+    "source": "Christopher Greenbury",
+    "relation": "profession",
+    "target": "film editor"
+   },
+   {
+    "source": "Christopher Greenbury",
+    "relation": "first credit",
+    "target": "The Muppet Movie"
+   },
+   {
+    "source": "The Muppet Movie",
+    "relation": "released in",
+    "target": "1979"
+   },
+   {
+    "source": "Christopher Greenbury",
+    "relation": "collaborated with",
+    "target": "Tariq Anwar"
+   },
+   {
+    "source": "Christopher Greenbury",
+    "relation": "won",
+    "target": "BAFTA Award for Best Editing"
+   },
+   {
+    "source": "BAFTA Award for Best Editing",
+    "relation": "for",
+    "target": "American Beauty"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "released in",
+    "target": "1999"
+   },
+   {
+    "source": "Christopher Greenbury",
+    "relation": "nominated for",
+    "target": "Academy Award for Best Film Editing"
+   },
+   {
+    "source": "Academy Award for Best Film Editing",
+    "relation": "for",
+    "target": "American Beauty"
+   },
+   {
+    "source": "Christopher Greenbury",
+    "relation": "edited films by",
+    "target": "Farrelly brothers"
+   },
+   {
+    "source": "Dumb and Dumber",
+    "relation": "released in",
+    "target": "1994"
+   },
+   {
+    "source": "Dumb and Dumber",
+    "relation": "directed by",
+    "target": "Farrelly brothers"
+   }
+  ]
+ },
+ "American Beauty (1999 film)": {
+  "entities": [
+   {
+    "name": "American Beauty (1999 film)",
+    "type": "Film"
+   },
+   {
+    "name": "1999",
+    "type": "Date"
+   },
+   {
+    "name": "American",
+    "type": "Nationality"
+   },
+   {
+    "name": "drama",
+    "type": "Genre"
+   },
+   {
+    "name": "Sam Mendes",
+    "type": "Person"
+   },
+   {
+    "name": "Alan Ball",
+    "type": "Person"
+   },
+   {
+    "name": "Kevin Spacey",
+    "type": "Person"
+   },
+   {
+    "name": "Lester Burnham",
+    "type": "Character"
+   },
+   {
+    "name": "42-year-old",
+    "type": "Age"
+   },
+   {
+    "name": "advertising executive",
+    "type": "Occupation"
+   },
+   {
+    "name": "Angela",
+    "type": "Character"
+   },
+   {
+    "name": "Mena Suvari",
+    "type": "Person"
+   },
+   {
+    "name": "Annette Bening",
+    "type": "Person"
+   },
+   {
+    "name": "Carolyn",
+    "type": "Character"
+   },
+   {
+    "name": "Thora Birch",
+    "type": "Person"
+   },
+   {
+    "name": "Jane",
+    "type": "Character"
+   },
+   {
+    "name": "Wes Bentley",
+    "type": "Person"
+   },
+   {
+    "name": "Chris Cooper",
+    "type": "Person"
+   },
+   {
+    "name": "Allison Janney",
+    "type": "Person"
+   },
+   {
+    "name": "satire",
+    "type": "Genre"
+   },
+   {
+    "name": "American middle-class notions of beauty",
+    "type": "Concept"
+   },
+   {
+    "name": "personal satisfaction",
+    "type": "Concept"
+   },
+   {
+    "name": "romantic love",
+    "type": "Theme"
+   },
+   {
+    "name": "paternal love",
+    "type": "Theme"
+   },
+   {
+    "name": "sexuality",
+    "type": "Theme"
+   },
+   {
+    "name": "beauty",
+    "type": "Theme"
+   },
+   {
+    "name": "materialism",
+    "type": "Theme"
+   },
+   {
+    "name": "self-liberation",
+    "type": "Theme"
+   },
+   {
+    "name": "redemption",
+    "type": "Theme"
+   }
+  ],
+  "relations": [
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "released in",
+    "target": "1999"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "nationality",
+    "target": "American"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "genre",
+    "target": "drama"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "directed by",
+    "target": "Sam Mendes"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "written by",
+    "target": "Alan Ball"
+   },
+   {
+    "source": "Kevin Spacey",
+    "relation": "stars as",
+    "target": "Lester Burnham"
+   },
+   {
+    "source": "Lester Burnham",
+    "relation": "age",
+    "target": "42-year-old"
+   },
+   {
+    "source": "Lester Burnham",
+    "relation": "occupation",
+    "target": "advertising executive"
+   },
+   {
+    "source": "Angela",
+    "relation": "played by",
+    "target": "Mena Suvari"
+   },
+   {
+    "source": "Annette Bening",
+    "relation": "stars as",
+    "target": "Carolyn"
+   },
+   {
+    "source": "Carolyn",
+    "relation": "wife of",
+    "target": "Lester Burnham"
+   },
+   {
+    "source": "Thora Birch",
+    "relation": "plays",
+    "target": "Jane"
+   },
+   {
+    "source": "Jane",
+    "relation": "daughter of",
+    "target": "Lester Burnham"
+   },
+   {
+    "source": "Jane",
+    "relation": "daughter of",
+    "target": "Carolyn"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "features",
+    "target": "Wes Bentley"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "features",
+    "target": "Chris Cooper"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "features",
+    "target": "Allison Janney"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "described as",
+    "target": "satire"
+   },
+   {
+    "source": "satire",
+    "relation": "critiques",
+    "target": "American middle-class notions of beauty"
+   },
+   {
+    "source": "satire",
+    "relation": "critiques",
+    "target": "personal satisfaction"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "explores",
+    "target": "romantic love"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "explores",
+    "target": "paternal love"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "explores",
+    "target": "sexuality"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "explores",
+    "target": "beauty"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "explores",
+    "target": "materialism"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "explores",
+    "target": "self-liberation"
+   },
+   {
+    "source": "American Beauty (1999 film)",
+    "relation": "explores",
+    "target": "redemption"
+   }
+  ]
+ },
+ "American Beauty (soundtrack)": {
+  "entities": [
+   {
+    "name": "American Beauty (soundtrack)",
+    "type": "Album"
+   },
+   {
+    "name": "American Beauty: Music from the Original Motion Picture Soundtrack",
+    "type": "Album"
+   },
+   {
+    "name": "1999",
+    "type": "Date"
+   },
+   {
+    "name": "American Beauty",
+    "type": "Film"
+   },
+   {
+    "name": "Kevin Spacey",
+    "type": "Person"
+   },
+   {
+    "name": "Annette Bening",
+    "type": "Person"
+   }
+  ],
+  "relations": [
+   {
+    "source": "American Beauty (soundtrack)",
+    "relation": "is",
+    "target": "American Beauty: Music from the Original Motion Picture Soundtrack"
+   },
+   {
+    "source": "American Beauty: Music from the Original Motion Picture Soundtrack",
+    "relation": "soundtrack to",
+    "target": "American Beauty"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "released in",
+    "target": "1999"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "stars",
+    "target": "Kevin Spacey"
+   },
+   {
+    "source": "American Beauty",
+    "relation": "stars",
+    "target": "Annette Bening"
+   }
+  ]
+ },
+ "Florida Senate": {
+  "entities": [
+   {
+    "name": "Florida Senate",
+    "type": "Organization"
+   },
+   {
+    "name": "upper house",
+    "type": "Role"
+   },
+   {
+    "name": "legislature",
+    "type": "Organization"
+   },
+   {
+    "name": "U.S. state of Florida",
+    "type": "Location"
+   },
+   {
+    "name": "House of Representatives",
+    "type": "Organization"
+   },
+   {
+    "name": "Florida Legislature",
+    "type": "Organization"
+   },
+   {
+    "name": "40",
+    "type": "Number"
+   },
+   {
+    "name": "single-member district",
+    "type": "Concept"
+   },
+   {
+    "name": "470,000",
+    "type": "Number"
+   },
+   {
+    "name": "State Capitol",
+    "type": "Location"
+   },
+   {
+    "name": "Tallahassee",
+    "type": "Location"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Florida Senate",
+    "relation": "is",
+    "target": "upper house"
+   },
+   {
+    "source": "Florida Senate",
+    "relation": "part of",
+    "target": "legislature"
+   },
+   {
+    "source": "legislature",
+    "relation": "of",
+    "target": "U.S. state of Florida"
+   },
+   {
+    "source": "Florida Senate",
+    "relation": "composes with",
+    "target": "House of Representatives"
+   },
+   {
+    "source": "Florida Senate",
+    "relation": "part of",
+    "target": "Florida Legislature"
+   },
+   {
+    "source": "House of Representatives",
+    "relation": "part of",
+    "target": "Florida Legislature"
+   },
+   {
+    "source": "Florida Senate",
+    "relation": "has",
+    "target": "40"
+   },
+   {
+    "source": "40",
+    "relation": "members of",
+    "target": "Florida Senate"
+   },
+   {
+    "source": "single-member district",
+    "relation": "has population of",
+    "target": "470,000"
+   },
+   {
+    "source": "Florida Senate",
+    "relation": "meets at",
+    "target": "State Capitol"
+   },
+   {
+    "source": "State Capitol",
+    "relation": "located in",
+    "target": "Tallahassee"
+   }
+  ]
+ },
+ "Wisconsin Legislature": {
+  "entities": [
+   {
+    "name": "Wisconsin Legislature",
+    "type": "Organization"
+   },
+   {
+    "name": "Wisconsin",
+    "type": "Location"
+   },
+   {
+    "name": "Wisconsin State Senate",
+    "type": "Organization"
+   },
+   {
+    "name": "Wisconsin State Assembly",
+    "type": "Organization"
+   },
+   {
+    "name": "Republican",
+    "type": "Political Party"
+   },
+   {
+    "name": "January 2011",
+    "type": "Date"
+   },
+   {
+    "name": "132",
+    "type": "Number"
+   },
+   {
+    "name": "state capitol",
+    "type": "Location"
+   },
+   {
+    "name": "Madison",
+    "type": "Location"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Wisconsin Legislature",
+    "relation": "is legislature of",
+    "target": "Wisconsin"
+   },
+   {
+    "source": "Wisconsin Legislature",
+    "relation": "composed of",
+    "target": "Wisconsin State Senate"
+   },
+   {
+    "source": "Wisconsin Legislature",
+    "relation": "composed of",
+    "target": "Wisconsin State Assembly"
+   },
+   {
+    "source": "Wisconsin State Senate",
+    "relation": "has majority",
+    "target": "Republican"
+   },
+   {
+    "source": "Wisconsin State Assembly",
+    "relation": "has majority",
+    "target": "Republican"
+   },
+   {
+    "source": "Republican",
+    "relation": "majority since",
+    "target": "January 2011"
+   },
+   {
+    "source": "Wisconsin Legislature",
+    "relation": "has members",
+    "target": "132"
+   },
+   {
+    "source": "Wisconsin Legislature",
+    "relation": "convenes at",
+    "target": "state capitol"
+   },
+   {
+    "source": "state capitol",
+    "relation": "located in",
+    "target": "Madison"
+   }
+  ]
+ },
+ "Ken Pruitt": {
+  "entities": [
+   {
+    "name": "Ken Pruitt",
+    "type": "Person"
+   },
+   {
+    "name": "January 24, 1957",
+    "type": "Date"
+   },
+   {
+    "name": "Republican",
+    "type": "Political Party"
+   },
+   {
+    "name": "Florida Senate",
+    "type": "Organization"
+   },
+   {
+    "name": "28th District",
+    "type": "Location"
+   },
+   {
+    "name": "2000",
+    "type": "Date"
+   },
+   {
+    "name": "2009",
+    "type": "Date"
+   },
+   {
+    "name": "Indian River",
+    "type": "Location"
+   },
+   {
+    "name": "Martin",
+    "type": "Location"
+   },
+   {
+    "name": "Okeechobee",
+    "type": "Location"
+   },
+   {
+    "name": "Palm Beach",
+    "type": "Location"
+   },
+   {
+    "name": "St. Lucie Counties",
+    "type": "Location"
+   },
+   {
+    "name": "Florida House of Representatives",
+    "type": "Organization"
+   },
+   {
+    "name": "1990",
+    "type": "Date"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Ken Pruitt",
+    "relation": "born on",
+    "target": "January 24, 1957"
+   },
+   {
+    "source": "Ken Pruitt",
+    "relation": "member of",
+    "target": "Republican"
+   },
+   {
+    "source": "Ken Pruitt",
+    "relation": "member of",
+    "target": "Florida Senate"
+   },
+   {
+    "source": "Ken Pruitt",
+    "relation": "represented",
+    "target": "28th District"
+   },
+   {
+    "source": "Ken Pruitt",
+    "relation": "served from",
+    "target": "2000"
+   },
+   {
+    "source": "Ken Pruitt",
+    "relation": "served to",
+    "target": "2009"
+   },
+   {
+    "source": "28th District",
+    "relation": "includes",
+    "target": "Indian River"
+   },
+   {
+    "source": "28th District",
+    "relation": "includes",
+    "target": "Martin"
+   },
+   {
+    "source": "28th District",
+    "relation": "includes",
+    "target": "Okeechobee"
+   },
+   {
+    "source": "28th District",
+    "relation": "includes",
+    "target": "Palm Beach"
+   },
+   {
+    "source": "28th District",
+    "relation": "includes",
+    "target": "St. Lucie Counties"
+   },
+   {
+    "source": "Ken Pruitt",
+    "relation": "member of",
+    "target": "Florida House of Representatives"
+   },
+   {
+    "source": "Ken Pruitt",
+    "relation": "served from",
+    "target": "1990"
+   }
+  ]
+ },
+ "Senate of Burkina Faso": {
+  "entities": [
+   {
+    "name": "Senate of Burkina Faso",
+    "type": "Legislative Body"
+   },
+   {
+    "name": "Burkina Faso",
+    "type": "Country"
+   },
+   {
+    "name": "Constitution of Burkina Faso",
+    "type": "Legal Document"
+   },
+   {
+    "name": "Chamber of Representatives",
+    "type": "Legislative Body"
+   },
+   {
+    "name": "2002",
+    "type": "Date"
+   },
+   {
+    "name": "June 2012",
+    "type": "Date"
+   },
+   {
+    "name": "October 2014",
+    "type": "Date"
+   },
+   {
+    "name": "constitutional crisis",
+    "type": "Event"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Senate of Burkina Faso",
+    "relation": "is in",
+    "target": "Burkina Faso"
+   },
+   {
+    "source": "Senate of Burkina Faso",
+    "relation": "defined by",
+    "target": "Constitution of Burkina Faso"
+   },
+   {
+    "source": "Chamber of Representatives",
+    "relation": "abolished in",
+    "target": "2002"
+   },
+   {
+    "source": "Senate of Burkina Faso",
+    "relation": "planned for",
+    "target": "June 2012"
+   },
+   {
+    "source": "October 2014",
+    "relation": "associated with",
+    "target": "constitutional crisis"
+   },
+   {
+    "source": "Burkina Faso",
+    "relation": "experienced",
+    "target": "constitutional crisis"
+   }
+  ]
+ },
+ "Murtaza Ahmed Khan": {
+  "entities": [
+   {
+    "name": "Murtaza Ahmed Khan",
+    "type": "Person"
+   },
+   {
+    "name": "Murtaza A. Khan",
+    "type": "Person"
+   },
+   {
+    "name": "Member of the Legislative Council",
+    "type": "Position"
+   },
+   {
+    "name": "Jammu and Kashmir",
+    "type": "Location"
+   },
+   {
+    "name": "India",
+    "type": "Location"
+   },
+   {
+    "name": "Narol",
+    "type": "Location"
+   },
+   {
+    "name": "Poonch District",
+    "type": "Location"
+   },
+   {
+    "name": "Aligarh Muslim University",
+    "type": "Organization"
+   },
+   {
+    "name": "USA",
+    "type": "Location"
+   },
+   {
+    "name": "Canada",
+    "type": "Location"
+   },
+   {
+    "name": "North America",
+    "type": "Location"
+   },
+   {
+    "name": "Jammu and Kashmir Peoples Democratic Party",
+    "type": "Organization"
+   },
+   {
+    "name": "Mufti Mohammed Sayeed",
+    "type": "Person"
+   },
+   {
+    "name": "July 1999",
+    "type": "Date"
+   },
+   {
+    "name": "February 2007",
+    "type": "Date"
+   },
+   {
+    "name": "August 2007",
+    "type": "Date"
+   },
+   {
+    "name": "PDP",
+    "type": "Organization"
+   },
+   {
+    "name": "General Secretary",
+    "type": "Position"
+   },
+   {
+    "name": "Punjabi speaking Muslim communities",
+    "type": "Group"
+   },
+   {
+    "name": "Pothwari/Pahari speaking Muslim communities",
+    "type": "Group"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Murtaza Ahmed Khan",
+    "relation": "is",
+    "target": "Murtaza A. Khan"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "is",
+    "target": "Member of the Legislative Council"
+   },
+   {
+    "source": "Member of the Legislative Council",
+    "relation": "located in",
+    "target": "Jammu and Kashmir"
+   },
+   {
+    "source": "Jammu and Kashmir",
+    "relation": "located in",
+    "target": "India"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "born in",
+    "target": "Narol"
+   },
+   {
+    "source": "Narol",
+    "relation": "located in",
+    "target": "Poonch District"
+   },
+   {
+    "source": "Poonch District",
+    "relation": "located in",
+    "target": "Jammu and Kashmir"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "educated at",
+    "target": "Aligarh Muslim University"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "educated at",
+    "target": "USA"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "worked in",
+    "target": "Canada"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "stayed in",
+    "target": "North America"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "joined",
+    "target": "Jammu and Kashmir Peoples Democratic Party"
+   },
+   {
+    "source": "Jammu and Kashmir Peoples Democratic Party",
+    "relation": "headed by",
+    "target": "Mufti Mohammed Sayeed"
+   },
+   {
+    "source": "Jammu and Kashmir Peoples Democratic Party",
+    "relation": "founded in",
+    "target": "July 1999"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "elected in",
+    "target": "February 2007"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "appointed in",
+    "target": "August 2007"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "is",
+    "target": "General Secretary"
+   },
+   {
+    "source": "General Secretary",
+    "relation": "of",
+    "target": "PDP"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "supported by",
+    "target": "Punjabi speaking Muslim communities"
+   },
+   {
+    "source": "Murtaza A. Khan",
+    "relation": "supported by",
+    "target": "Pothwari/Pahari speaking Muslim communities"
+   }
+  ]
+ },
+ "New South Wales Legislative Council": {
+  "entities": [
+   {
+    "name": "New South Wales Legislative Council",
+    "type": "Organization"
+   },
+   {
+    "name": "upper house",
+    "type": "Role"
+   },
+   {
+    "name": "parliament of the Australian state of New South Wales",
+    "type": "Organization"
+   },
+   {
+    "name": "Legislative Assembly",
+    "type": "Organization"
+   },
+   {
+    "name": "lower house",
+    "type": "Role"
+   },
+   {
+    "name": "Parliament House",
+    "type": "Location"
+   },
+   {
+    "name": "Sydney",
+    "type": "Location"
+   },
+   {
+    "name": "42",
+    "type": "Number"
+   },
+   {
+    "name": "eight-year",
+    "type": "Duration"
+   },
+   {
+    "name": "four years",
+    "type": "Duration"
+   }
+  ],
+  "relations": [
+   {
+    "source": "New South Wales Legislative Council",
+    "relation": "is",
+    "target": "upper house"
+   },
+   {
+    "source": "New South Wales Legislative Council",
+    "relation": "is part of",
+    "target": "parliament of the Australian state of New South Wales"
+   },
+   {
+    "source": "Legislative Assembly",
+    "relation": "is part of",
+    "target": "parliament of the Australian state of New South Wales"
+   },
+   {
+    "source": "Legislative Assembly",
+    "relation": "is",
+    "target": "lower house"
+   },
+   {
+    "source": "New South Wales Legislative Council",
+    "relation": "sits at",
+    "target": "Parliament House"
+   },
+   {
+    "source": "Legislative Assembly",
+    "relation": "sits at",
+    "target": "Parliament House"
+   },
+   {
+    "source": "Parliament House",
+    "relation": "located in",
+    "target": "Sydney"
+   },
+   {
+    "source": "New South Wales Legislative Council",
+    "relation": "has",
+    "target": "42"
+   },
+   {
+    "source": "New South Wales Legislative Council",
+    "relation": "members serve",
+    "target": "eight-year"
+   },
+   {
+    "source": "New South Wales Legislative Council",
+    "relation": "election cycle",
+    "target": "four years"
+   }
+  ]
+ },
+ "Nevada Legislature": {
+  "entities": [
+   {
+    "name": "Nevada Legislature",
+    "type": "Organization"
+   },
+   {
+    "name": "Nevada",
+    "type": "Location"
+   },
+   {
+    "name": "U.S. state",
+    "type": "Location"
+   },
+   {
+    "name": "Nevada Assembly",
+    "type": "Organization"
+   },
+   {
+    "name": "42",
+    "type": "Number"
+   },
+   {
+    "name": "Nevada Senate",
+    "type": "Organization"
+   },
+   {
+    "name": "21",
+    "type": "Number"
+   },
+   {
+    "name": "63",
+    "type": "Number"
+   },
+   {
+    "name": "United States",
+    "type": "Location"
+   },
+   {
+    "name": "Alaska Legislature",
+    "type": "Organization"
+   },
+   {
+    "name": "60",
+    "type": "Number"
+   },
+   {
+    "name": "Delaware General Assembly",
+    "type": "Organization"
+   },
+   {
+    "name": "62",
+    "type": "Number"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Nevada Legislature",
+    "relation": "state legislature of",
+    "target": "Nevada"
+   },
+   {
+    "source": "Nevada",
+    "relation": "is a",
+    "target": "U.S. state"
+   },
+   {
+    "source": "Nevada Legislature",
+    "relation": "consists of",
+    "target": "Nevada Assembly"
+   },
+   {
+    "source": "Nevada Legislature",
+    "relation": "consists of",
+    "target": "Nevada Senate"
+   },
+   {
+    "source": "Nevada Assembly",
+    "relation": "has members",
+    "target": "42"
+   },
+   {
+    "source": "Nevada Senate",
+    "relation": "has members",
+    "target": "21"
+   },
+   {
+    "source": "Nevada Legislature",
+    "relation": "has total members",
+    "target": "63"
+   },
+   {
+    "source": "Nevada Legislature",
+    "relation": "is third smallest in",
+    "target": "United States"
+   },
+   {
+    "source": "Alaska Legislature",
+    "relation": "has members",
+    "target": "60"
+   },
+   {
+    "source": "Delaware General Assembly",
+    "relation": "has members",
+    "target": "62"
+   }
+  ]
+ },
+ "Upper house": {
+  "entities": [
+   {
+    "name": "Upper house",
+    "type": "Concept"
+   },
+   {
+    "name": "Senate",
+    "type": "Concept"
+   },
+   {
+    "name": "bicameral legislature",
+    "type": "Concept"
+   },
+   {
+    "name": "tricameral legislature",
+    "type": "Concept"
+   },
+   {
+    "name": "lower house",
+    "type": "Concept"
+   },
+   {
+    "name": "UK",
+    "type": "Country"
+   },
+   {
+    "name": "House of Lords",
+    "type": "Upper house"
+   },
+   {
+    "name": "India",
+    "type": "Country"
+   },
+   {
+    "name": "Rajya Sabha",
+    "type": "Upper house"
+   },
+   {
+    "name": "Russia",
+    "type": "Country"
+   },
+   {
+    "name": "Federation Council",
+    "type": "Upper house"
+   },
+   {
+    "name": "Ireland",
+    "type": "Country"
+   },
+   {
+    "name": "Seanad",
+    "type": "Upper house"
+   },
+   {
+    "name": "Germany",
+    "type": "Country"
+   },
+   {
+    "name": "Bundesrat",
+    "type": "Upper house"
+   },
+   {
+    "name": "United States",
+    "type": "Country"
+   },
+   {
+    "name": "United States Senate",
+    "type": "Upper house"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Upper house",
+    "relation": "also called",
+    "target": "Senate"
+   },
+   {
+    "source": "Upper house",
+    "relation": "is chamber of",
+    "target": "bicameral legislature"
+   },
+   {
+    "source": "Upper house",
+    "relation": "is chamber of",
+    "target": "tricameral legislature"
+   },
+   {
+    "source": "Upper house",
+    "relation": "paired with",
+    "target": "lower house"
+   },
+   {
+    "source": "House of Lords",
+    "relation": "is upper house of",
+    "target": "UK"
+   },
+   {
+    "source": "Rajya Sabha",
+    "relation": "is upper house of",
+    "target": "India"
+   },
+   {
+    "source": "Federation Council",
+    "relation": "is upper house of",
+    "target": "Russia"
+   },
+   {
+    "source": "Seanad",
+    "relation": "is upper house of",
+    "target": "Ireland"
+   },
+   {
+    "source": "Bundesrat",
+    "relation": "is upper house of",
+    "target": "Germany"
+   },
+   {
+    "source": "United States Senate",
+    "relation": "is upper house of",
+    "target": "United States"
+   }
+  ]
+ },
+ "Alaska Legislature": {
+  "entities": [
+   {
+    "name": "Alaska Legislature",
+    "type": "Organization"
+   },
+   {
+    "name": "Alaska",
+    "type": "Location"
+   },
+   {
+    "name": "Alaska House of Representatives",
+    "type": "Organization"
+   },
+   {
+    "name": "40",
+    "type": "Number"
+   },
+   {
+    "name": "Alaska Senate",
+    "type": "Organization"
+   },
+   {
+    "name": "20",
+    "type": "Number"
+   },
+   {
+    "name": "40 House Districts",
+    "type": "Organization"
+   },
+   {
+    "name": "1-40",
+    "type": "Range"
+   },
+   {
+    "name": "20 Senate Districts",
+    "type": "Organization"
+   },
+   {
+    "name": "A-T",
+    "type": "Range"
+   },
+   {
+    "name": "60",
+    "type": "Number"
+   },
+   {
+    "name": "United States",
+    "type": "Location"
+   },
+   {
+    "name": "Nebraska Legislature",
+    "type": "Organization"
+   },
+   {
+    "name": "49",
+    "type": "Number"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Alaska Legislature",
+    "relation": "state legislature of",
+    "target": "Alaska"
+   },
+   {
+    "source": "Alaska Legislature",
+    "relation": "consists of",
+    "target": "Alaska House of Representatives"
+   },
+   {
+    "source": "Alaska Legislature",
+    "relation": "consists of",
+    "target": "Alaska Senate"
+   },
+   {
+    "source": "Alaska House of Representatives",
+    "relation": "has members",
+    "target": "40"
+   },
+   {
+    "source": "Alaska Senate",
+    "relation": "has members",
+    "target": "20"
+   },
+   {
+    "source": "Alaska Legislature",
+    "relation": "has total lawmakers",
+    "target": "60"
+   },
+   {
+    "source": "Alaska Legislature",
+    "relation": "located in",
+    "target": "United States"
+   },
+   {
+    "source": "40 House Districts",
+    "relation": "numbered",
+    "target": "1-40"
+   },
+   {
+    "source": "20 Senate Districts",
+    "relation": "labeled",
+    "target": "A-T"
+   },
+   {
+    "source": "Nebraska Legislature",
+    "relation": "has members",
+    "target": "49"
+   }
+  ]
+ },
+ "Icelandic parliamentary election, 1930": {
+  "entities": [
+   {
+    "name": "Icelandic parliamentary election, 1930",
+    "type": "Event"
+   },
+   {
+    "name": "Upper House of the Althing",
+    "type": "Organization"
+   },
+   {
+    "name": "Iceland",
+    "type": "Location"
+   },
+   {
+    "name": "15 June 1930",
+    "type": "Date"
+   },
+   {
+    "name": "1915",
+    "type": "Date"
+   },
+   {
+    "name": "six seats",
+    "type": "Quantity"
+   },
+   {
+    "name": "monarch",
+    "type": "Person/Role"
+   },
+   {
+    "name": "proportional representation",
+    "type": "Method"
+   },
+   {
+    "name": "D'Hondt method",
+    "type": "Method"
+   },
+   {
+    "name": "eight seats",
+    "type": "Quantity"
+   },
+   {
+    "name": "Lower House",
+    "type": "Organization"
+   },
+   {
+    "name": "1934",
+    "type": "Date"
+   }
+  ],
+  "relations": [
+   {
+    "source": "Icelandic parliamentary election, 1930",
+    "relation": "held on",
+    "target": "15 June 1930"
+   },
+   {
+    "source": "Icelandic parliamentary election, 1930",
+    "relation": "held in",
+    "target": "Iceland"
+   },
+   {
+    "source": "Icelandic parliamentary election, 1930",
+    "relation": "for",
+    "target": "Upper House of the Althing"
+   },
+   {
+    "source": "1915",
+    "relation": "reforms in",
+    "target": "Upper House of the Althing"
+   },
+   {
+    "source": "monarch",
+    "relation": "appointed",
+    "target": "six seats"
+   },
+   {
+    "source": "six seats",
+    "relation": "abolished in",
+    "target": "1915"
+   },
+   {
+    "source": "six seats",
+    "relation": "replaced with",
+    "target": "six elected seats"
+   },
+   {
+    "source": "six elected seats",
+    "relation": "elected by",
+    "target": "proportional representation"
+   },
+   {
+    "source": "proportional representation",
+    "relation": "used",
+    "target": "D'Hondt method"
+   },
+   {
+    "source": "eight seats",
+    "relation": "elected with",
+    "target": "Lower House"
+   },
+   {
+    "source": "1934",
+    "relation": "Upper House members elected with",
+    "target": "Lower House"
+   }
+  ]
+ }
+}
