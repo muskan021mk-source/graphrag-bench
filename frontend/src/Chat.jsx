@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "./api.js";
-import Answer from "./Answer.jsx";
+import Answer, { CopyButton } from "./Answer.jsx";
 
 const IDEAS = [
   ["📝", "Summarise", "Summarise this document"],
@@ -113,6 +113,7 @@ export default function Chat({ chat, name }) {
         {turns.map((t, i) => (
           <div key={i}>
             <p className="question">{t.question}</p>
+            <div className="question-tools"><CopyButton text={t.question} label="Copy question" /></div>
             {t.answers.map((a, j) => <Answer key={j} {...a} />)}
           </div>
         ))}

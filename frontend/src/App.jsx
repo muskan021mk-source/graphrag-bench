@@ -50,6 +50,22 @@ function Workspace({ user, onLogout }) {
     setProgress("Uploading...");
     try {
       const { id } = await api("/chats", { method: "POST", form });
+      const job = { id, name: file.name };
+      sessionStorage.setItem("upload", JSON.stringify(job));     // survives a refresh
+      await follow(job);
+    } catch (err) {
+      setError(err.message);
+      setProgress("");
+    }
+  }
+
+  useEffect(() => {
+    const job = JSON.parse(sessionStorage.getItem("upload") || "null");
+    if (job) { setProgress("Checking your upload..."); follow(job); }
+  }, []);
+
+  async function follow({ id, name: fileName }) {
+    try {
       for (;;) {
         const job = await api(`/uploads/${id}`);
         if (job.status === "failed") throw new Error(job.message);
@@ -58,10 +74,11 @@ function Workspace({ user, onLogout }) {
         await new Promise((r) => setTimeout(r, 2000));
       }
       await load();
-      setOpen((current) => current ?? { id, name: file.name });
+      setOpen((current) => current ?? { id, name: fileName });
     } catch (err) {
       setError(err.message);
     }
+    sessionStorage.removeItem("upload");
     setProgress("");
   }
 

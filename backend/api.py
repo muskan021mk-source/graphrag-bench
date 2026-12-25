@@ -12,10 +12,13 @@ from pydantic import BaseModel
 
 import auth as codes
 import db
+import litellm
 import llm
 from config import ANSWER_MODEL
 from pipeline import add_document, delete_document, answer
 
+LIMIT_MESSAGE = ("Gemini usage limit reached. Wait a minute and try again. "
+                 "If it still fails, today's limit may be used up.")
 llm.MAX_TRIES = 3                      # report an error instead of waiting forever
 llm.CACHE = False                      # never save document data in llm_cache.db
 MAX_BYTES = 20 * 1024 * 1024
@@ -258,6 +261,9 @@ def _process(job_id, data, name, user):
                 delete_document(job_id)                  # no orphaned data
                 raise
             job["status"] = "done"
+        except litellm.RateLimitError as e:
+            print(f"Upload hit the Gemini limit: {e!r}")
+            job.update(status="failed", message=LIMIT_MESSAGE)
         except Exception as e:
             job.update(status="failed", message=str(e))
 
@@ -307,6 +313,8 @@ def _standalone(chat_id, question):
               f"Conversation:\n{talk}\n\nLast question: {question}")
     try:
         return llm.ask(ANSWER_MODEL, prompt, max_tokens=256)["text"].strip() or question
+    except litellm.RateLimitError:
+        raise                                    # do not spend more requests
     except Exception as e:
         print(f"Follow-up rewrite failed: {e!r}")
         return question
@@ -325,6 +333,9 @@ def ask(body: Question, chat_id: str = Depends(own_chat), user: str = Depends(cu
             text, chunks = answer(chat_id, _standalone(chat_id, question), "graph")
     except HTTPException:
         raise
+    except litellm.RateLimitError as e:
+        print(f"Answer hit the Gemini limit: {e!r}")
+        raise HTTPException(429, LIMIT_MESSAGE)
     except Exception as e:
         print(f"Answer failed: {e!r}")
         raise HTTPException(502, "Could not answer. Check the backend terminal and try again.")

@@ -69,7 +69,8 @@ def make_chunks(pages, size=180, overlap=30):
     for course, words in sections:
         for start in range(0, len(words), size - overlap):
             part = words[start:start + size]
-            label = f"page {part[0][1]}" + (f", course {course}" if course else "")
+            first, last = part[0][1], part[-1][1]
+            label = (f"page {first}" if first == last else f"pages {first}-{last}") + (f", course {course}" if course else "")
             chunks.append((label, " ".join(w for w, _ in part)))
             if start + size >= len(words):
                 break
@@ -168,12 +169,14 @@ def app_prompt(question, chunks):
             "4. If any part is not in the context, say which part you could not find "
             "in the retrieved text.\n"
             "5. Do not give a total, maximum or 'most' unless all the needed figures "
-            "are in the context.\n\n"
+            "are in the context.\n"
+            "6. When the context has the figures needed, do the calculation and "
+            "state the final result.\n\n"
             f"Context:\n{context}\n\nQuestion: {question}\nAnswer:")
 
 
 def answer(doc_id, question, mode="graph"):
     chunks = retrieve(doc_id, question, mode)
-    prompt_chunks = [{"title": f"Section {c['cid'] + 1}", "text": c["text"]} for c in chunks]
+    prompt_chunks = [{"title": f"Passage {c['cid'] + 1}", "text": c["text"]} for c in chunks]
     out = ask(ANSWER_MODEL, app_prompt(question, prompt_chunks), max_tokens=1024)
     return out["text"].strip(), chunks
